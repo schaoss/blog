@@ -24,9 +24,13 @@ const kinds = {
 }
 const photos = Array.from(reviews.values()).flatMap((r) => r.images)
 const priorities = join(archiveDir, 'review-priorities.md')
+const proofReport = existsSync(join(archiveDir, 'FRONTEND-ASSETS.md'))
+  ? ['另見[系列校稿的逐圖審查、來源和公開前建議](FRONTEND-ASSETS.md)。', '']
+  : []
 const audit = [
   '# 文章與素材審查',
   '',
+  ...proofReport,
   '這份表只涵蓋本次審查的 ' +
     reviews.size +
     ' 篇草稿，含 ' +
@@ -71,15 +75,15 @@ const lines = [
     missing +
     ' 個，影響 ' +
     affected.length +
-    ' 篇。已下載的素材仍須核對內容、作者、授權、個資與替代文字。',
+    ' 篇。圖檔可用性、替代文字和對外使用權分別核對。',
   '',
-  (missing ? '先處理未備份的文章，再處理圖片說明和來源。' : '圖片已備份，請逐一核對說明和使用權。') +
+  (missing ? '先處理未備份的文章，再處理圖片說明和來源。' : '圖片已備份，公開前請參照各篇的處理建議。') +
     '保留原始網址供追查，點選「本機」只會讀取已備份檔。',
   '',
 ]
 if (affected.length)
   lines.push('## 缺圖的文章', '', ...affected.map((id) => '- [' + id + '](posts/' + id + '.md)'), '')
-lines.push('## 逐篇核對', '')
+lines.push(...proofReport, '## 逐篇核對', '')
 for (const item of items.toSorted(
   (a, b) => Number(affected.includes(b.id)) - Number(affected.includes(a.id)),
 )) {

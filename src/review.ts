@@ -45,33 +45,39 @@ export function reviewPost(raw: string, item: Review) {
     meta.id !== item.id
   )
     throw new Error('Out of scope: ' + meta.id)
+  const updated = replaceImageAlts(body, item.images)
+  const output = formatPost({ meta: { ...meta, summary: item.summary }, body: updated })
+  if (parsePost(output).body !== updated) throw new Error('Unexpected Markdown change: ' + meta.id)
+  return output
+}
+
+export function replaceImageAlts(body: string, images: { alt: string }[]) {
   const before = inspect(body)
-  if (before.errors.length || before.images.length !== item.images.length)
-    throw new Error('Image count or syntax: ' + meta.id)
+  if (before.errors.length || before.images.length !== images.length)
+    throw new Error('Image count or syntax mismatch')
   const ranges: { start: number; end: number; alt: string }[] = []
   visit(parser.parse(body), 'image', (n) => {
     const start = n.position?.start.offset,
       end = n.position?.end.offset
     if (start === undefined || end === undefined) throw new Error('Missing position')
     const match = /^!\[(?:\\.|[^\]])*\](?=\()/.exec(body.slice(start, end))
-    if (!match) throw new Error('Unsupported image notation: ' + meta.id)
+    if (!match) throw new Error('Unsupported image notation')
     // Escape punctuation that can turn labels into emphasis, HTML or new links.
-    const alt = item.images[ranges.length].alt.replace(/[\\[\]*_~<>`&]/g, '\\$&')
+    const alt = images[ranges.length].alt.replace(/[\\[\]*_~<>`&]/g, '\\$&')
     ranges.push({ start, end: start + match[0].length, alt })
   })
   let updated = body
   for (const { start, end, alt } of ranges.reverse())
     updated = updated.slice(0, start) + '![' + alt + ']' + updated.slice(end)
-  const output = formatPost({ meta: { ...meta, summary: item.summary }, body: updated })
-  const after = inspect(parsePost(output).body)
+  const after = inspect(updated)
   if (
     !isDeepStrictEqual(after, {
       ...before,
-      images: before.images.map((img, i) => ({ ...img, alt: item.images[i].alt })),
+      images: before.images.map((img, i) => ({ ...img, alt: images[i].alt })),
     })
   )
-    throw new Error('Unintended changes: ' + meta.id)
-  return output
+    throw new Error('Unintended changes to Markdown')
+  return updated
 }
 
 export function reviewed(dir: string): Receipt[] {

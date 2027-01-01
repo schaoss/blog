@@ -16,6 +16,7 @@ import { assertUnique, digest, formatPost, inspect, parsePost, type Article } fr
 import { checkCatalog, independent } from './catalog.ts'
 import { ledger, replay } from './errata.ts'
 import { reviewed, replayReviews } from './review.ts'
+import { proofDraft, proofReviews, replayProofs } from './proof.ts'
 import { convertAudio, convertMedium, type Conversion } from './convert.ts'
 
 export const root = realpathSync(join(import.meta.dirname, '..'))
@@ -189,6 +190,7 @@ export function saveArchive(files: Map<string, string>, dir = archiveDir) {
     files = new Map(files)
     replay(files, dir)
     replayReviews(files, dir)
+    replayProofs(files, dir)
     const changed = [...files]
       .filter(([path, value]) => {
         const file = join(dir, path)
@@ -218,10 +220,15 @@ export function verifyArchive(dir = archiveDir) {
   const corrections = new Map(ledger(dir).map((r) => [r.id, r]))
   const corrected: string[] = []
   const reviews = new Map(reviewed(dir).map((r) => [r.id, r]))
+  const proofs = new Map(proofReviews(dir).map((r) => [r.id, r]))
   let matches = 0
   for (const row of index.rows) {
     if (!/^[a-z0-9-]+$/.test(row.id)) throw new Error('Invalid inventory ID')
-    const raw = readRegular(join(dir, 'posts', row.id + '.md'))
+    const draft = readRegular(join(dir, 'posts', row.id + '.md'))
+    const proof = proofs.get(row.id)
+    // Walk the edit chain backwards before checking the original import or correction.
+    const raw = proof ? proofDraft(draft, proof, true) : draft
+    if (proof) proofs.delete(row.id)
     const { meta, body } = parsePost(raw)
     const scan = inspect(body)
     if (meta.id !== row.id || scan.errors.length) throw new Error('Review required: ' + row.id)
@@ -260,6 +267,7 @@ export function verifyArchive(dir = archiveDir) {
     metas.filter((m) => m.series?.key === 'web-audio').length !== 31
   )
     throw new Error('Missing archive entries')
+  if (proofs.size) throw new Error('Unmatched proof reviews')
   if (corrected.length !== corrections.size)
     throw new Error('Some recorded corrections are missing or edited')
   return { verified: metas.length, corrected: corrected.length, reviewed: matches, edits }

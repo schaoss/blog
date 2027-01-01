@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { setTimeout as pause } from 'node:timers/promises'
 import { archiveDir, assertDir, json, readRegular } from './archive.ts'
 import { digest } from './content.ts'
+import { proofReviews } from './proof.ts'
 
 const limit = 12 * 1024 * 1024
 const medium = /^https:\/\/cdn-images-1\.medium\.com\/max\/(600|800|1200)\/([\w.*-]+)$/
@@ -83,6 +84,9 @@ export function verifyMedia() {
   const dir = join(archiveDir, 'media')
   assertDir(dir)
   const files: MediaRecord[] = JSON.parse(readRegular(join(dir, 'manifest.json')))
+  const proofs = new Map(proofReviews(archiveDir).flatMap((p) =>
+    p.images.map((img) => [img.url, img.sha256] as const),
+  ))
   const missing = new Set<string>()
   if (files.length !== urls.length) throw new Error('Incomplete media manifest')
   for (const [i, entry] of files.entries()) {
@@ -98,7 +102,11 @@ export function verifyMedia() {
     const data = readFileSync(path)
     if (entry.file !== digest(entry.url) + '.' + imageType(data) || entry.sha256 !== digest(data))
       throw new Error('Media checksum mismatch')
+    if (proofs.has(entry.url) && proofs.get(entry.url) !== entry.sha256)
+      throw new Error('Image no longer matches the proof review')
+    proofs.delete(entry.url)
   }
+  if (proofs.size) throw new Error('Missing proof image')
   return {
     urls: urls.length,
     verified: urls.length - missing.size,

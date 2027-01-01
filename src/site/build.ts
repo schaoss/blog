@@ -11,7 +11,9 @@ import {
 import sharp from 'sharp'
 import { join } from 'node:path'
 import { archiveDir, assertDir, json, readRegular, root } from '../archive.ts'
-import { inspect, type Post } from '../content.ts'
+import { digest, inspect, type Post } from '../content.ts'
+import { proofReviews } from '../proof.ts'
+import { localFile } from './markdown.ts'
 import { readRelease } from '../release.ts'
 import { siteOrigin } from '../address.ts'
 import type { Media, MediaEntry } from './markdown.ts'
@@ -22,7 +24,11 @@ type Snapshot = {
   posts: Post[]
   pages: Seo
   media: Array<[string, MediaEntry]>
-} & ({ preview: false; proof?: never } | { preview: true; proof?: boolean })
+} & (
+  | { preview: false; proof?: never; library?: never }
+  | { preview: true; proof?: boolean; library?: never }
+  | { preview: true; proof?: never; library: true }
+)
 export type Data = Snapshot & {
   wordmark: string
   favicons: boolean
@@ -58,13 +64,29 @@ function siteAssets() {
   return { assets, artwork: { wordmark, favicons, portraits, thumbnails } }
 }
 
+function validateProof(input: Snapshot) {
+  const records = proofReviews(archiveDir)
+  const allowed = new Map(records.flatMap((p) => p.images).map((img) => [img.url, img]))
+  // Without a complete local review only the original text-only mode is permitted.
+  if (!records.length) {
+    if (input.media.some(([, file]) => file !== null)) throw new Error('Unreviewed proof media')
+    return
+  }
+  for (const [url, file] of input.media) {
+    if (!allowed.delete(url) || !file || !localFile.test(file.src) ||
+        !file.src.startsWith('/media/' + digest(url) + '.'))
+      throw new Error('Unexpected proof media')
+  }
+  if (allowed.size) throw new Error('Missing proof media')
+}
+
 export async function generate(input: Snapshot) {
   // Make the data source and output path an inseparable pair. Never use environment flags to switch them.
-  const { preview, posts, proof = false } = input
-  const base = preview ? archiveDir : root
+  const { preview, posts, proof = false, library = false } = input
+  const base = preview && !library ? archiveDir : root
   assertDir(base)
   if (
-    (proof && (!preview || input.media.some(([, media]) => media !== null))) ||
+    (proof && !preview) || (library && (!preview || proof)) ||
     posts.some((p) =>
       preview
         ? p.meta.status !== 'draft' || (p.meta.series?.key === 'frontend-30') !== proof
@@ -72,11 +94,12 @@ export async function generate(input: Snapshot) {
     )
   )
     throw new Error('Invalid build target')
+  if (proof) validateProof(input)
   const cache = join(base, '.cache')
   if (!existsSync(cache)) mkdirSync(cache, { mode: 0o700 })
   assertDir(cache)
-  const snapshot = join(cache, proof ? 'proof.json' : 'site.json')
-  const outDir = join(base, proof ? '.proof' : preview ? '.preview' : 'dist')
+  const snapshot = join(cache, library ? 'library.json' : proof ? 'proof.json' : 'site.json')
+  const outDir = library ? join(cache, 'library') : join(base, proof ? '.proof' : preview ? '.preview' : 'dist')
   if (existsSync(outDir)) assertDir(outDir)
   const { assets, artwork } = siteAssets()
   const data: Data = { ...input, ...artwork }
