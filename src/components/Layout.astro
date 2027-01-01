@@ -1,0 +1,74 @@
+---
+import {icon,portrait} from '../site/art.ts'
+import {siteOrigin} from '../address.ts'
+import {websiteScript} from '../seo.ts'
+import type {Data} from '../site/build.ts'
+interface Props {
+  data: Data
+  title:string
+  description:string
+  page?:Data['pages'][number]
+}
+const {data,title,description,page}=Astro.props
+const {siteName,wordmark,preview}=data
+const path=Astro.url.pathname
+const canonical=page?.canonical??new URL(path,siteOrigin).href
+const nav=[['/archive/','文章'],['/series/','系列'],['/works/','作品']]
+---
+<!doctype html>
+<html lang="zh-Hant-TW" class="gc-ui gc-brand-gradient" data-gary-palette="mist" data-preview={preview?'local':undefined}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{preview?'本機預覽 · ':''}{title}｜{siteName}</title>
+  <meta name="description" content={description} />
+  <meta name="author" content="Gary Chu" />
+  {preview?<meta name="robots" content="noindex,nofollow,noarchive" />:<>
+    <link rel="canonical" href={canonical}/>
+    <link rel="alternate" type="application/rss+xml" href="/rss.xml" title={siteName}/>
+    {Object.entries(page?.og??{'og:title':title,'og:site_name':siteName,'og:description':description,'og:url':canonical,'og:type':'website','og:locale':'zh_TW'}).map(([property,content])=><meta property={property} content={content}/>)}
+    {path==='/'&&<script is:inline type="application/ld+json" set:html={websiteScript(siteName)}/>}
+    {page&&<script is:inline type="application/ld+json" set:html={page.jsonLdScript}/>}
+  </>}
+  {data.favicons&&(['light','dark'] as const).map(mode=><>
+    <link rel="icon" data-mode={mode} media={'(prefers-color-scheme: '+mode+')'} href={'/assets/g-tab-'+mode+'.png'} type="image/png" sizes="32x32"/>
+    <link rel="icon" data-mode={mode} media={'(prefers-color-scheme: '+mode+')'} href={'/assets/g-tab-'+mode+'.svg'} type="image/svg+xml" sizes="any"/>
+  </>)}
+  <script is:inline src="/assets/mode.js"></script>
+  <link rel="stylesheet" href="/assets/base.css" is:inline/>
+  <link rel="stylesheet" href="/assets/site.css" is:inline/>
+  <script is:inline src="/assets/site.js" defer></script>
+</head>
+<body id="top" class:list={{home:path==='/'}}>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="wrap mast">
+    <a class="logo" href="/" aria-label={siteName+' 首頁'}>
+      {wordmark?<span set:html={wordmark}/>:<strong>{siteName}</strong>}
+      {wordmark&&data.portraits&&<span class="peek" set:html={portrait}/>}
+    </a>
+    <nav aria-label="主選單">
+      {nav.map(([url,label])=><a href={url} aria-current={path===url?'page':undefined}>{label}</a>)}
+      <a href="https://garyc.fyi/" class="about">關於我<Fragment set:html={icon('out')}/></a>
+    </nav>
+    <div class="tools">
+      <button id="search" aria-label="搜尋文章" aria-haspopup="dialog" title="搜尋文章（/）" hidden set:html={icon('search')}/>
+      <button id="theme" aria-label="切換深淺色" hidden set:html={icon('moon')+icon('sun')}/>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><slot /></main>
+  <footer class="wrap end">
+    <a href="https://garyc.fyi/">Gary Chu</a>
+    {preview?<span>本機預覽 · 尚未公開</span>:<a href="/rss.xml"><Fragment set:html={icon('rss')}/> RSS</a>}
+    <a href="#top">回頂端 <Fragment set:html={icon('up')}/></a>
+  </footer>
+  <dialog id="finder" aria-label="搜尋文章">
+    <div class="finder-head">
+      <Fragment set:html={icon('search')}/>
+      <input id="query" type="search" autocomplete="off" placeholder="搜尋標題、主題或內文" aria-label="搜尋標題、主題或內文"/>
+      <button id="close" aria-label="關閉搜尋" set:html={icon('close')}/>
+    </div>
+    <p role="status" id="count"></p>
+    <div id="matches"></div>
+  </dialog>
+</body>
+</html>

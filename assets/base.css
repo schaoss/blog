@@ -1,0 +1,206 @@
+/* Blog subset of the Mist palette, typography, motion and element defaults. */
+[data-gary-palette] {
+  --gary-sans: "Helvetica Neue", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --gary-duration: 180ms;
+}
+
+[data-gary-palette="mist"] {
+  --gary-paper: #F7FAFA;
+  --gary-ink: #1C3040;
+  --gary-link: #226478;
+  --gary-sky: #A5C4CE;
+  --gary-accent: #EFA26F;
+}
+[data-gary-palette="mist"][data-gary-mode="dark"] {
+  --gary-paper: #151F29;
+  --gary-ink: #E9F2F3;
+  --gary-link: #90D6E2;
+  --gary-sky: #345266;
+  --gary-accent: #F3B385;
+}
+@media (prefers-color-scheme: dark) {
+  [data-gary-palette="mist"]:not([data-gary-mode]) {
+    --gary-paper: #151F29;
+    --gary-ink: #E9F2F3;
+    --gary-link: #90D6E2;
+    --gary-sky: #345266;
+    --gary-accent: #F3B385;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-gary-palette] { --gary-duration: 0ms; }
+}
+
+.gc-ui {
+  --gary-space-0: 0rem;
+  --gary-space-4: 0.25rem;
+  --gary-space-8: 0.5rem;
+  --gary-space-12: 0.75rem;
+  --gary-space-16: 1rem;
+  --gary-space-20: 1.25rem;
+  --gary-space-24: 1.5rem;
+  --gary-space-32: 2rem;
+  --gary-space-40: 2.5rem;
+  --gary-space-48: 3rem;
+  --gary-space-64: 4rem;
+  --gary-space-80: 5rem;
+  --gary-radius-small: 0.375rem;
+  --gary-radius-control: 0.625rem;
+  --gary-radius-panel: 1rem;
+  --gary-radius-round: 62.4375rem;
+  --gary-height-small: 2.25rem;
+  --gary-height-medium: 2.75rem;
+  --gary-height-large: 3.25rem;
+  --gary-type-display: 700 2.75rem/1.25 var(--gary-sans);
+  --gary-type-title: 700 2rem/1.25 var(--gary-sans);
+  --gary-type-section: 600 1.5rem/1.4 var(--gary-sans);
+  --gary-type-subtitle: 600 1.25rem/1.4 var(--gary-sans);
+  --gary-type-lead: 400 1.125rem/1.7 var(--gary-sans);
+  --gary-type-body: 400 1rem/1.75 var(--gary-sans);
+  --gary-type-label: 500 1rem/1.5 var(--gary-sans);
+  --gary-type-caption: 400 0.875rem/1.5 var(--gary-sans);
+  --gary-type-code: 400 0.875rem/1.6 var(--gary-mono);
+  --gary-duration-standard: var(--gary-duration);
+  --gary-duration-press: 120ms;
+  --gary-duration-enter: 260ms;
+  --gary-duration-exit: 140ms;
+  --gary-duration-peek: 420ms;
+  --gary-duration-signature: 1200ms;
+  --gary-duration-spin: 800ms;
+  --gary-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --gary-ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --gary-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --gary-ease-peek: cubic-bezier(0.34, 1.42, 0.64, 1);
+  --gary-distance-press: 1px;
+  --gary-distance-enter: 8px;
+  --gary-distance-exit: 4px;
+  --gary-distance-peek: 10px;
+  --gary-success: #206141;
+  --gary-warning: #804811;
+  --gary-danger: #A3362D;
+}
+.gc-ui[data-gary-mode="dark"] {
+  --gary-success: #99DDB3;
+  --gary-warning: #FFCC87;
+  --gary-danger: #FFABA2;
+}
+@media (prefers-color-scheme: dark) {
+  .gc-ui:not([data-gary-mode]) {
+  --gary-success: #99DDB3;
+  --gary-warning: #FFCC87;
+  --gary-danger: #FFABA2;
+  }
+}
+.gc-ui[data-gary-motion="reduce"] {
+  --gary-duration: 0ms;
+  --gary-duration-standard: 0ms;
+  --gary-duration-press: 0ms;
+  --gary-duration-enter: 0ms;
+  --gary-duration-exit: 0ms;
+  --gary-duration-peek: 0ms;
+  --gary-duration-signature: 0ms;
+  --gary-duration-spin: 0ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gc-ui {
+  --gary-duration: 0ms;
+  --gary-duration-standard: 0ms;
+  --gary-duration-press: 0ms;
+  --gary-duration-enter: 0ms;
+  --gary-duration-exit: 0ms;
+  --gary-duration-peek: 0ms;
+  --gary-duration-signature: 0ms;
+  --gary-duration-spin: 0ms;
+  }
+}
+.gc-ui.gc-brand-gradient[data-gary-palette="mist"] {
+  --gary-accent-mix-light: 30%;
+  --gary-accent-mix-dark: 16%;
+  --gary-gradient-sky: radial-gradient(ellipse 80% 86% at 0% var(--gary-north, -12%), var(--gary-sky), transparent 90%);
+  --gary-gradient-warm: radial-gradient(ellipse 72% 78% at 100% var(--gary-south, 110%), var(--gary-warmth), transparent 94%);
+  --gary-gradient-haze: radial-gradient(ellipse 85% 60% at 22% 108%, color-mix(in srgb, var(--gary-sky) 44%, var(--gary-paper)), transparent);
+}
+.gc-ui {
+  --gary-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --gary-surface: color-mix(in srgb, var(--gary-paper) 30%, white);
+  --gary-soft: color-mix(in srgb, var(--gary-paper) 62%, var(--gary-sky));
+  --gary-muted: color-mix(in srgb, var(--gary-ink) 76%, var(--gary-paper));
+  --gary-line: color-mix(in srgb, var(--gary-ink) 16%, var(--gary-paper));
+  --gary-edge: color-mix(in srgb, var(--gary-ink) 60%, var(--gary-paper));
+  --gary-focus: var(--gary-link);
+  --gary-on-link: var(--gary-paper);
+  --gary-dim: color-mix(in srgb, var(--gary-ink) 7%, var(--gary-paper));
+  --gary-backdrop: rgb(12 22 22 / 0.48);
+  color: var(--gary-ink);
+  background: var(--gary-paper);
+  font: var(--gary-type-body);
+  color-scheme: light;
+  text-align: start;
+}
+/* Keep page-edge fading local to a full-page portrait, even for nested examples. */
+.gc-ui.gc-brand-gradient[data-gary-palette='mist'] {
+  --gary-north: initial;
+  --gary-south: initial;
+  --gary-fade: initial;
+  --gary-warmth: color-mix(in srgb, var(--gary-accent) var(--gary-accent-mix), var(--gary-paper));
+  background-image: var(--gary-fade, none), var(--gary-gradient-sky), var(--gary-gradient-warm),
+    var(--gary-gradient-haze);
+}
+.gc-ui.gc-brand-gradient {
+  --gary-accent-mix: var(--gary-accent-mix-light);
+}
+.gc-ui.gc-brand-gradient[data-gary-mode='dark'] {
+  --gary-accent-mix: var(--gary-accent-mix-dark);
+}
+@media (prefers-color-scheme: dark) {
+  .gc-ui.gc-brand-gradient:not([data-gary-mode]) {
+    --gary-accent-mix: var(--gary-accent-mix-dark);
+  }
+}
+.gc-ui[data-gary-mode='dark'] {
+  color-scheme: dark;
+  --gary-surface: color-mix(in srgb, var(--gary-paper) 72%, var(--gary-sky));
+}
+@media (prefers-color-scheme: dark) {
+  .gc-ui:not([data-gary-mode]) {
+    color-scheme: dark;
+    --gary-surface: color-mix(in srgb, var(--gary-paper) 72%, var(--gary-sky));
+  }
+}
+.gc-ui,
+.gc-ui *,
+.gc-ui *::before,
+.gc-ui *::after {
+  box-sizing: border-box;
+}
+.gc-ui :where(h1, h2, h3, h4, p, figure, pre, fieldset) {
+  margin: 0;
+}
+.gc-ui :where(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+.gc-ui :where(h1, h2, h3, h4, p, a, button, label, summary) {
+  overflow-wrap: anywhere;
+}
+.gc-ui [hidden] {
+  display: none !important;
+}
+.gc-ui :where(button, input, textarea, select) {
+  font: inherit;
+  color: inherit;
+}
+.gc-ui :where(button, summary, select, input:is([type='checkbox'], [type='radio'])) {
+  cursor: pointer;
+}
+.gc-ui :where(:disabled, [aria-disabled='true']) {
+  cursor: not-allowed;
+}
+.gc-ui :focus-visible {
+  outline: 3px solid var(--gary-focus);
+  outline-offset: 3px;
+}
+.gc-ui ::selection {
+  color: var(--gary-ink);
+  background: var(--gary-soft);
+}
