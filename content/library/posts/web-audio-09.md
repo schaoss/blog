@@ -178,7 +178,7 @@ beforeDestroy() {
 
 那麼今天就先到這邊囉～
 
-> [木桌上放著一副黑色有線頭戴耳機。](<https://i.imgur.com/7aZ1eJN.png>)
+![木桌上放著一副黑色有線頭戴耳機。](../media/aef700619babf122ff8f948a6da4a6abb24231f4ebbf21ad2d4315f2122973a5.png)
 
 > ### 筆者
 >

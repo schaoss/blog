@@ -30,7 +30,7 @@ demos: []
 
 [Live Demo](https://webaudio.garyc.fyi/)
 
-> [指揮背向觀眾、抬起雙臂，面前的樂手分坐兩側，一起演奏管樂器。](<https://i.imgur.com/5oewowO.png>)
+![指揮背向觀眾、抬起雙臂，面前的樂手分坐兩側，一起演奏管樂器。](../media/bb0a1ab4af325983a45189fe901b6e82912fffe294e5d05408287befffa85fb3.png)
 
 在開始之前，讀者您需要準備好開發環境，並對 Javascript 的語法、特性有基礎的認識，才能透過 Javascript 對音樂資料做處理。
 

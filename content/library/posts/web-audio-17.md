@@ -39,7 +39,7 @@ demos:
 
 放上一個筆者我非常喜歡的使用範例。這是一個 Tone.js 與 Three.js 結合的 3D 互動式音樂：
 
-[開啟 Helios 的 Yume 互動音樂作品。深藍色菱形懸在層疊的青綠山景前方。
+[![開啟 Helios 的 Yume 互動音樂作品。深藍色菱形懸在層疊的青綠山景前方。](../media/586b63eb05481056794634bde0fca4ac0fe9e26c33bffaa5bf5bd18c4baf4bc9.png)
 ](http://www.unseen-music.com/yume/)
 
 > Three.js 是一個 3D 動畫框架，對其有興趣的讀者，可以參考 [這裡](https://ithelp.ithome.com.tw/users/20107572/ironman/1782)
@@ -58,7 +58,7 @@ Web Audio API 的功能如本系列文介紹過的音源、效果、分析節點
 
 其他的原生功能，有著非常方便的排程播放、迴圈設定等，另外還提供了聲音視覺化的 API 接口，讓開發者可以更輕鬆的做出引人入勝的視覺、聽覺特效。
 
-> [Tone.js 混音器把低音、和弦與持續音排成三欄，各有音量、左右聲像和單獨聆聽控制。](<https://i.imgur.com/tCCHBbJ.png>)
+![Tone.js 混音器把低音、和弦與持續音排成三欄，各有音量、左右聲像和單獨聆聽控制。](../media/de369a8f28bbb162ab2591c7a2b16d58af3d7430e48f1aad0772828df6de2ed5.png)
 
 > 可以參考他們的 [官方範例](https://tonejs.github.io/examples/#mixer)
 
@@ -94,7 +94,7 @@ synth.triggerAttackRelease('C4', '8n')
 
 接下來的幾天，筆者預計會介紹 Tone.js 的部分功能，並在最後做成一個類似 [官方範例](https://tonejs.github.io/examples/#stepSequencer) 的小作品，請各位讀者敬請期待！
 
-> [Tone.js 步進音序機用四列十六格標出橘色拍點，下方有速度滑桿與停止鍵。](<https://i.imgur.com/E1bb5vF.png>)
+![Tone.js 步進音序機用四列十六格標出橘色拍點，下方有速度滑桿與停止鍵。](../media/6c71181d1715ffb42be96aa3bbd4b685d16e1b126925541d5b5336d9320501a8.png)
 
 那麼就先到這邊囉～
 

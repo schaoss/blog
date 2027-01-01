@@ -88,9 +88,9 @@ demos: []
 
 一開始是我不肯放手，到了後來倒是想放手也放不了。
 
-> [身穿白衣的舞者在黑色背景前舉起雙手，字幕呼應作者不敢放手的笑話。](<https://cdn-images-1.medium.com/max/800/1*Tb2Z1-KuJ4qd2Of2kF2sBA.png>)
+![身穿白衣的舞者在黑色背景前舉起雙手，字幕呼應作者不敢放手的笑話。](../media/722675a968f7ee178d53f712c9f9a65441f579a317b3dfc3ec7e33f219dd5a0d.png)
 
-> AI：你倒是放手呀！｜Energy《放手》MV 截圖
+: AI：你倒是放手呀！｜Energy《放手》MV 截圖
 
 有人說，人類的樂趣大致可以分成兩種，一個是「破壞」，另一個就是「創造」。我想這次體會到的大概就是後者吧。明明是因為想玩這個遊戲才動手做的，結果我反而是在把遊戲做出來的過程中，就已經得到那份純粹的快樂了。
 
@@ -161,9 +161,9 @@ demos: []
 
 只要規劃得宜（並不在乎 token 用量），多 agent 的開發樂趣真是無比強大！
 
-> [電影中的猩猩被貼上機器人表情，字幕也把猩猩換成了 Agents，打趣多人分工。](<https://cdn-images-1.medium.com/max/800/1*CPAcwyodIbOCGUkozKAEVQ.png>)
+![電影中的猩猩被貼上機器人表情，字幕也把猩猩換成了 Agents，打趣多人分工。](../media/7d82efc7eaae0d480120d760658f231b2edaee5d2b5e84c60f08a0b12af40dd5.png)
 
-> Agents，在一起，強大！｜改圖自《猩球崛起》（2011）
+: Agents，在一起，強大！｜改圖自《猩球崛起》（2011）
 
 ## 現在的選擇：omp
 
@@ -234,9 +234,9 @@ omp [讓 agent 直接使用這些功能](https://github.com/can1357/oh-my-pi/blo
 
 嗯？這個情境怎麼好像有點熟悉？喔，原來搞了半天，只是把工程師換成了 AI，沒把需求講清楚的人是我啦哈哈。
 
-> [卡通角色拿起一顆紅色小丑鼻子，呼應作者發現自己沒說清楚需求的自嘲。](<https://cdn-images-1.medium.com/max/800/1*FyaV7pqKtPOWUphR4MoAjQ.png>)
+![卡通角色拿起一顆紅色小丑鼻子，呼應作者發現自己沒說清楚需求的自嘲。](../media/60d5fac97a84745ae4db4180714b417053409368a3bee798fa95a6d09d20bcd6.png)
 
-> _鼻子掉囉，小丑 🤡｜_《海綿寶寶》S05E09〈Sing a Song of Patrick〉
+: _鼻子掉囉，小丑 🤡｜_《海綿寶寶》S05E09〈Sing a Song of Patrick〉
 
 ## 下一步：Always-On Agent
 
@@ -263,9 +263,9 @@ omp [讓 agent 直接使用這些功能](https://github.com/can1357/oh-my-pi/blo
 
 一個可以主動檢視自身狀況、回報異常，甚至自行修復的開發系統，才能陪伴像你我這樣的人類走得更久。
 
-> [照片中的人把攝影機固定在一側眼前，上方英文以肉身的限制開玩笑。](<https://cdn-images-1.medium.com/max/800/1*at61_XVD2zq5w1kqHH1MnQ.png>)
+![照片中的人把攝影機固定在一側眼前，上方英文以肉身的限制開玩笑。](../media/4b7b30a765c9f4ec9a9e840bb3f03e20a7c9fb9f8506ab4d261093c12680d8d3.png)
 
-> _肉體苦弱，機械永生……_｜_圖取自_ [戰錘社群的 meme](https://www.facebook.com/photo?fbid=24139647455719512&set=gm.1126397466117798&idorvanity=637705224987027)
+: _肉體苦弱，機械永生……_｜_圖取自_ [戰錘社群的 meme](https://www.facebook.com/photo?fbid=24139647455719512&set=gm.1126397466117798&idorvanity=637705224987027)
 
 當然，究竟有哪些事情可以放手讓 agent 自行處理、怎麼判斷它做得對不對，又該如何避免它在我睡覺的時候把整個網站搞爛，還是有不少問題需要解決。\
 不過，這是我這陣子持續在研究的方向，我也相信這會是生產力倍增後我們都必須跨過的門檻。等之後有更多心得，再另外寫一篇來聊聊。

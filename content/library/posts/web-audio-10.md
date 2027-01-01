@@ -36,14 +36,14 @@ demos:
 
 顧名思義，當然就是要玩音頻分析時用的，可以參照 [MDN](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode) 的示意圖：
 
-> [訊號通過 AnalyserNode 後，輸出波形保持原樣，節點另經 FFT 提供頻率資料。](<https://i.imgur.com/Oadcgkb.png>)
+![訊號通過 AnalyserNode 後，輸出波形保持原樣，節點另經 FFT 提供頻率資料。](../media/9b78753410dcf6c65755a1959852e5d0ac341ee712b9e4676989bdfda8137cb3.png)
 
 當訊號經過 Analyser 時，可以透過 API 內的函數取得 FFT 資料。FFT 指的是 [**快速傅立葉轉換** (Fast Fourier Transform)](https://zh.wikipedia.org/wiki/%E5%BF%AB%E9%80%9F%E5%82%85%E9%87%8C%E5%8F%B6%E5%8F%98%E6%8D%A2)，用途是讓資料在 時域與頻域 之相互轉換。
 
 > 筆者想起以前電機系的回憶了 (泣
 
 這邊時域與頻率的轉換，指的是將複雜的訊號，換算成數個不同頻率、不同振幅的弦波的互相疊加，如圖所示：
-[左側是隨時間變化的複合波，中間拆成不同頻率的正弦波，右側用各頻率的大小呈現頻譜。](<https://i.imgur.com/LEzlfhQ.png>)
+![左側是隨時間變化的複合波，中間拆成不同頻率的正弦波，右側用各頻率的大小呈現頻譜。](../media/80f18b52b06f7d75837496bcd299ea619e2cce8ef74b140650dadf77048cc981.png)
 
 透過 Analyser，我們可以簡單快速的取得 FFT 轉換後的資料；若將這些資料做些簡單的圖像呈現，也就成為大家熟悉的 頻譜分析圖囉。
 
@@ -67,7 +67,7 @@ analyser.fftSize = 1024
 
 所謂樣本群，指的是在聲音轉成數位訊號的過程中，由於電腦無法真正的紀錄連續訊號，需要先經過 **採樣** 的過程，將連續訊號轉成離散訊號。一個 Frame 的大小，也就是設定一個樣本群要有幾個取樣結果。可以參考下圖：
 
-> [灰框選出一段紅色取樣訊號，經 FFT 後得到下方的藍色頻譜，幾個明顯高峰代表較強的頻率成分。](<https://i.imgur.com/JNHpKrY.png>)
+![灰框選出一段紅色取樣訊號，經 FFT 後得到下方的藍色頻譜，幾個明顯高峰代表較強的頻率成分。](../media/bfacb26316560c01090f447fd491a80e44e74e931207a4e3f67351f948cf7bb6.png)
 
 > 圖片摘自 [演算法筆記](http://www.csie.ntnu.edu.tw/~u91029/Audio.html)
 

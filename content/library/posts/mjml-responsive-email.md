@@ -25,7 +25,7 @@ projectIds: []
 demos: []
 ---
 
-> [路旁一只深色金屬信箱，後方的小路延伸向遠處。](<https://cdn-images-1.medium.com/max/800/0*_DQt105w1PjuBsEo>)
+![路旁一只深色金屬信箱，後方的小路延伸向遠處。](../media/3ce5b09aac5ebb659a1b74af38907c6a63f7243d2f406c9825dc63c4e34b167c.jpg)
 
 去年才寫完一篇聊 Table 排版的文章。幾天後，我隨即在工作中被主管指派，要對新產品的訂單通知電子郵件做切版，並實作專門產出電子郵件模板給各產品使用的內部服務，難道這就是說錯話的現世報嗎？話雖如此，我也因此有機會研究那被我棄如敝屣的 Table 排版，並真正踏入了 RWD Email 排版的大坑。
 
@@ -239,14 +239,9 @@ export const htmlGenerator = (filename, data) => {
 
 為了讓內部使用者能提前理解即將寄出的 Email 內容，專案內也實作了簡易的前台，透過 [JSON Editor](https://github.com/josdejong/jsoneditor) 呈現資料，及當前 Email 畫面的雙欄顯示，讓使用者能直接編輯資料，並即時預覽信件內容：
 
-| 訂單通知信（虛構資料示意） | 預覽內容 |
-| --- | --- |
-| 訂單編號 | DEMO-001 |
-| 付款狀態 | 已付款 |
-| 住宿地點 | 範例旅店 |
-| 入住日期 | 2030-01-01 |
+![訂單信的預覽示意，左側是 JSON，右側同步顯示虛構的訂單編號、付款狀態、旅店和入住日期。](../media/0365f1988d161c45d4f20de2f527d290a7b134e9bec16c2bb31a4b9e615e2b83.png)
 
-> 前端預覽畫面示意
+: 前端預覽畫面示意，內容使用虛構資料。
 
 由於 MJML 提供了 [json 格式轉 MJML 的方法](https://mjml.io/documentation/#using-mjml-in-json)，後續可以進一步的實作出拖拉互動介面，讓 Email 模板的建立與編輯交由需要的使用者自定，Email 就不再需要經由工程師來切版撰寫模板，也許這會是個真正能把工程師從 Email 地獄拯救出來的方向。
 

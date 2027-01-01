@@ -26,7 +26,7 @@ projectIds: []
 demos: []
 ---
 
-> [法庭上的藍西裝角色伸手指向前方，呼應文章對「物件」的雙關。](<https://cdn-images-1.medium.com/max/800/0*DWocMCi2ZC7OQLtN.jpg>)
+![法庭上的藍西裝角色伸手指向前方，呼應文章對「物件」的雙關。](../media/c6bd081c5407d9564ecd5db464ec1b2c0bb0f23de51dc9b25f01877f5719fbba.jpg)
 
 > 標題很農場，我們晚點再談 XD。
 

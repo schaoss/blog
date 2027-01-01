@@ -25,7 +25,7 @@ projectIds: []
 demos: []
 ---
 
-> [手指捏著一株四葉幸運草，四片綠葉各有一道淺色葉紋。](<https://cdn-images-1.medium.com/max/800/0*SUbc3XM-BrXU47c4>)
+![手指捏著一株四葉幸運草，四片綠葉各有一道淺色葉紋。](../media/40f235a482564ec20f01ba6ec9895e5ee7fabd950233831cc15d2ff57f2d0f23.jpg)
 
 帶的第一個新人要準備離職了。
 
@@ -55,6 +55,6 @@ L 很幸運，因為她真實的付出了努力。
 
 希望大家都願意努力去得到自己的幸運。
 
-> [暗色山脊和雲海上方，滿天星光中劃過一道細長的亮線。](<https://cdn-images-1.medium.com/max/800/0*QK9xMP862TK3uH07>)
+![暗色山脊和雲海上方，滿天星光中劃過一道細長的亮線。](../media/e4cc25e8ecbfec1f915999373c7ce731838ef841d610a45132f5276ce9fd1e6d.jpg)
 
 [Gary 的 LikeCoin](https://like.co/gary_chu)

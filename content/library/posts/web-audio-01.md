@@ -36,7 +36,7 @@ demos: []
 
 前陣子 Vue Cli 3 推出了，增加了 UI 介面，讓不熟悉命令列的開發者可以透過 UI 勾勾選選快速建置專案，真的非常方便！不過這邊不會使用 UI 介面，而是使用傳統的 cli 指令完成
 
-> [Vue.js 的綠色 V 字標誌與英文名稱。](<https://i.imgur.com/cbkcFe1.png>)
+![Vue.js 的綠色 V 字標誌與英文名稱。](../media/42a53cbfbfec3b6c0f13467f978300b91ee1cef09ebf62263e829f3b41c567ca.png)
 
 #### 安裝
 

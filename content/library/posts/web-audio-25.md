@@ -112,7 +112,7 @@ x__-x__-x__-x__-
 ```
 
 就會得到如圖所示的節奏型態：
-[鋼琴捲軸上，四個紅色音符都在 C3。每四格發聲一次，每次延續三格，最後一格休止。](<https://i.imgur.com/zl7Ma7V.png>)
+![鋼琴捲軸上，四個紅色音符都在 C3。每四格發聲一次，每次延續三格，最後一格休止。](../media/dd886676e0aaf2da4fd26bb3960789c697d3dadcdb34c2efacbd766b86ad6424.png)
 
 而昨天的範例：
 
@@ -141,7 +141,7 @@ Tone.getTransport().start()
 
 這樣就會循環撥放卡農順階和弦囉 XD
 
-[前往 YouTube 聆聽文中提到的《卡農》。影片縮圖是紫色雲層下的海面與日光倒影。](https://www.youtube.com/watch?v=DRgl-2EOyTI)
+[![前往 YouTube 聆聽文中提到的《卡農》。影片縮圖是紫色雲層下的海面與日光倒影。](../media/10e8b93a70c48c2dcce1826980e9a3eba0074458fece64e380f1cc14f8dc344f.jpg)](https://www.youtube.com/watch?v=DRgl-2EOyTI)
 
 > 如果你不知道卡農是什麼，點圖片或 [這裡](https://www.youtube.com/watch?v=DRgl-2EOyTI) 來聽聽看。
 

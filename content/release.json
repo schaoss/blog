@@ -5,87 +5,87 @@
     {
       "id": "ai-coding-workflow",
       "source": "library",
-      "sha256": "a06008d81af2732aedb700871db2a18418c021bf89159dea754589b673d536f9"
+      "sha256": "80e47c6eff0c04c9fe9d97a23e886995a43a93a0e5598a4eaa1c4aadf3486c13"
     },
     {
       "id": "alpha-camp",
       "source": "library",
-      "sha256": "feacbd8edf6ef85467f10b3ece06cf57d69f58fdd78eef747f978b083b627133"
+      "sha256": "cb0b14af7014cae6c5cc437a6007721a3991e8ee01508573675a87a3ba076712"
     },
     {
       "id": "apply-bind-call",
       "source": "library",
-      "sha256": "9d20da7b4f86c94d2091c1ea21a97bcf542d8a59df7ee1661fc8010900c2aa7f"
+      "sha256": "6ccc729ebdb6c458e2a160eb91d39602473d04315c6aac69a0549299c8f856b8"
     },
     {
       "id": "closures",
       "source": "library",
-      "sha256": "f1c92c1bc5eb6c3a1ac161d728d824ed42a6195df38b3bbdf3758495fb300f0a"
+      "sha256": "c206551b6fd4804484ba405d015be37600b2d770486c2d435f7d619243b16c95"
     },
     {
       "id": "codewars",
       "source": "library",
-      "sha256": "48c333a0bb6e28f80b8b815ec2cbc33f832238e908dcefa8f257c891a895110e"
+      "sha256": "d0181ded7951ad82e20f737d842ad2c9b886c854ea95d6f1e9fb65b750d7c233"
     },
     {
       "id": "dom-events",
       "source": "library",
-      "sha256": "55b2508c692cdcaf92595e51d259773bf2179de6802885dbd66b421b7d08c436"
+      "sha256": "647281061b70d30651431510eddc0317b8dcf10277c54223f52e8428dbf4807f"
     },
     {
       "id": "frontend-interviews-2019",
       "source": "library",
-      "sha256": "649c5e9a3b27cec117dbedfde1509d7e5090712f50942a3837e2fa2a7f8048d3"
+      "sha256": "b93ad16defedcc13ca02f9fde499fb3c330880fe4751827b22a2e8dda99dd799"
     },
     {
       "id": "human-debugging-ai",
       "source": "library",
-      "sha256": "eb90689456b9f4265d84f22bacb3b60137061b312831539ecca754c4d62d9489"
+      "sha256": "b625115c1c4dbde8f37b2e77599421d72efab1df0e80e9fa21824db5b5b5f40d"
     },
     {
       "id": "javascript-prototype",
       "source": "library",
-      "sha256": "082399c67cb2c4f36b0a92428f510a9d774e47447eec848dbc560dd7f23fb8e2"
+      "sha256": "d07edebdd1594117facc714bd0d46fcb193142c12762f8db60cb73147be82b4f"
     },
     {
       "id": "local-ssl",
       "source": "library",
-      "sha256": "a316f9199b88ee16d40221870d34799e97c0c9f0fea8e95b93f5eb4faf4ed438"
+      "sha256": "1aaa5dd5be91ccd94f729d7fb7abefea76cc96771572f6dfc93b0b5c44a3e4e8"
     },
     {
       "id": "luck-and-effort",
       "source": "library",
-      "sha256": "b91cb1492ec203c4a81b8139ae54b0d47da74cca80b2203216d4d1645c3dd554"
+      "sha256": "9a7f8ba3b6ba2d7c26ba7a782f9a367729d775ca6e2c7f0b5cc5dbdfd8dfb9be"
     },
     {
       "id": "mjml-responsive-email",
       "source": "library",
-      "sha256": "f9e7b0aa33eeb499a1a77bc4b271e279e3569ae4f46e03ce8725ea5c10a46bcb"
+      "sha256": "2ded9da303947ea3e6e39d5ad90f225027ba8ebf1218f37547958cc55e044553"
     },
     {
       "id": "web-audio-00",
       "source": "library",
-      "sha256": "2df01f004503c6eae1698c03a2e92ae0d9aadd6600112dd2a2c283b3985ee6e6"
+      "sha256": "2a62e4d2abb8c373d0f55c13dd7203c9dcbf4f9fd4a7655ad890609ee257eec8"
     },
     {
       "id": "web-audio-01",
       "source": "library",
-      "sha256": "8c1758a3d2e9e94540c12730d304ac0b5a726d5253dc5dbe4ab679a5aff91042"
+      "sha256": "6c1df201afab5a18a338bb341838fbf7ac34835bbc5da68b99b43ca32408b380"
     },
     {
       "id": "web-audio-02",
       "source": "library",
-      "sha256": "b2509c5b11a29c848977b3251316bb794762605395ac24b4bc60cff5899810b5"
+      "sha256": "c0c6e47c22de51b1cfb3e0497a5b2b4c29345d483b20d1ea23645785bcb8bccb"
     },
     {
       "id": "web-audio-03",
       "source": "library",
-      "sha256": "7b61f15405ad7bfcc3c08be3d092102740e8bd6813e55ad564c181c0939043d3"
+      "sha256": "50db1cc47b1f99aebbbdc33b33bf7a33650b265e7c9c007484b2624870a84d7c"
     },
     {
       "id": "web-audio-04",
       "source": "library",
-      "sha256": "b7c6fc3de02c48c47d95e3915e93ed76d7261eb627cbfc25af98b1dec227f2ae"
+      "sha256": "c3408bad3b14684bc1f7385c49daf45c1b4723a5c614172a04ba4924d2af781c"
     },
     {
       "id": "web-audio-05",
@@ -95,27 +95,27 @@
     {
       "id": "web-audio-06",
       "source": "library",
-      "sha256": "a5aed43ab4e34bd7dd976ca5f80f194b791a5f132afddd9f0d3150bb5cc776fd"
+      "sha256": "70d0adaf1de3874f954d724c1879a9658f6ee00e1bace2995d72efc034a75c3d"
     },
     {
       "id": "web-audio-07",
       "source": "library",
-      "sha256": "3d6164931787fcbf96d520c173007da3dcc07968791b9ef13772e75840d58df3"
+      "sha256": "976995eff464022ff126007a8df4d62a3e3d2863db270bee113ef14a195f75b3"
     },
     {
       "id": "web-audio-08",
       "source": "library",
-      "sha256": "6beb54b786abd6e5ca4fa58e26bf50aeebe07ed4889fed9ee45b85132ee4dfef"
+      "sha256": "efba530370e7d61fef14260bf10bff91884a2a8d9eebc44de24330d25087e5bf"
     },
     {
       "id": "web-audio-09",
       "source": "library",
-      "sha256": "48d29aff37780f8450af26438336c6df1ce56d3a98eaf1a6c1128504f6d7de2f"
+      "sha256": "85b72e517cede623445ae3015ddadd8084d34b24bb5b62ab4944de69de627c82"
     },
     {
       "id": "web-audio-10",
       "source": "library",
-      "sha256": "a95b44360a7b77eaa6eda184f9d8b99e8db196395f6a7e82feb21ef100bb748d"
+      "sha256": "b5832790d8ce2a88622000e61d3d012687d7848bf888732d9de6b23da4423acd"
     },
     {
       "id": "web-audio-11",
@@ -125,42 +125,42 @@
     {
       "id": "web-audio-12",
       "source": "library",
-      "sha256": "218577cb2f84a233934d99a8fecacd9ca67a7731e6653d7ac890e8d603e86246"
+      "sha256": "cae97230f9653d727e5a6354611b94385b6832d01fb893da53ef410cdec01d85"
     },
     {
       "id": "web-audio-13",
       "source": "library",
-      "sha256": "70e41fd92611ac382a5770559a5244ec7dc2cf7187d1830b24807971afe738e1"
+      "sha256": "6b683c43a039a33d389074e4bf1e4070a30219292531ee6b93a9dc89d3582628"
     },
     {
       "id": "web-audio-14",
       "source": "library",
-      "sha256": "3279e8809629413dbd58be1723c28c108c365159f4fae2c184aaf6114463209c"
+      "sha256": "038c3b8777a4d3aae5d459601ecba86d0cf2cf2a7c332ac049d8835f939dce90"
     },
     {
       "id": "web-audio-15",
       "source": "library",
-      "sha256": "c8a5a91777b3ba3bf881ca9d3893f24463463bd54c89c9bf78543fa75e27c38b"
+      "sha256": "f4eedfc62c87bdfbb116531ab5fe81c0515ebdb851ead51a1394a957c1fcdfa2"
     },
     {
       "id": "web-audio-16",
       "source": "library",
-      "sha256": "8b00e020b95d62055fabbbb328988d7dcb593ed2cda00b3b3c69e52b08d1543a"
+      "sha256": "6f9629c5ccce16d4db707a00b3c6ba29d6cf8595edcb6ee0971b3ed3e1a5e745"
     },
     {
       "id": "web-audio-17",
       "source": "library",
-      "sha256": "75ce4af51f5e950a7cfbed40446e8767e3f385c062411d7254bda01fe2b56f23"
+      "sha256": "e434b186a8c2a798d5816862bd392e830e78ff50ce8f2665f7c3719565c80a5c"
     },
     {
       "id": "web-audio-18",
       "source": "library",
-      "sha256": "a0214b38c2a14bd77e0fee8571afddd5627c08d36921245ee2ba5b19c1b049d3"
+      "sha256": "cdc97337af2e45cc86bfb775296f03ede70fed4a9b127a53d56acd7eea3b9bb4"
     },
     {
       "id": "web-audio-19",
       "source": "library",
-      "sha256": "3b2a1767e956e1208d15893273930ee4e8bf3464f8a33dda3f3df91c3e89078c"
+      "sha256": "d610704f91770d6422da81693aaed75130c4af1c2fb0d4eb49de40a08a9e1c60"
     },
     {
       "id": "web-audio-20",
@@ -170,7 +170,7 @@
     {
       "id": "web-audio-21",
       "source": "library",
-      "sha256": "9c7bd34f2500bce0096b1ba637a1ea5eb82b61999cb0be6663b9c7a6263f7e96"
+      "sha256": "d68fb99e6ab35efbc9ebd264bf31ffcb8d7441e8c74326623ffab78a4f1056ae"
     },
     {
       "id": "web-audio-22",
@@ -185,42 +185,42 @@
     {
       "id": "web-audio-24",
       "source": "library",
-      "sha256": "46fda66987cbc208a3fb3b7171a700dd3d5b39bad3907fb791f405d0e0a1ba7e"
+      "sha256": "f905fcc0223e4a8c0ecf1fbac612f72845cd107fc73828358e8e194112801973"
     },
     {
       "id": "web-audio-25",
       "source": "library",
-      "sha256": "f960d520fc27413c29efabfe049ab555af7ccb9d1f78def8a12483a23e868141"
+      "sha256": "1604d0b89b10d5eeca2b2facc1b9bd1fedb765b89c0bf7b645b4e7641857133a"
     },
     {
       "id": "web-audio-26",
       "source": "library",
-      "sha256": "5761ee67919ffb4e4e85ca4573a909ce0a5a732c8ef7026420071638e816a508"
+      "sha256": "c7332387147c5e711829244d9dd75ab2dec070a7cd01dd48453bdaf1acc19c3d"
     },
     {
       "id": "web-audio-27",
       "source": "library",
-      "sha256": "1254f5dfeced9e482e3c4a53da9213a82f064014f2a91431c3f6e60ad6270d95"
+      "sha256": "f46345a6aefce0efb2b4857a0fd5745a530c32ba449ce79c76ef526536a80a2a"
     },
     {
       "id": "web-audio-28",
       "source": "library",
-      "sha256": "77c7cf836f09d367670b0e4340a3935b797c1ca7aa596f89fd18913df5538b77"
+      "sha256": "940861009c669fd82eaeaf105068857fcbad2a8c4e591787d6036f73db6f1fdd"
     },
     {
       "id": "web-audio-29",
       "source": "library",
-      "sha256": "79d29eaced6f95a0301cdcf94faabc17247a19b03c92cfd1f0810428ef2e65b1"
+      "sha256": "a2c0b408b2da46ff75dd56acb1dfcb3f6065c1fbfdcf365426e496f3a7ecb3a6"
     },
     {
       "id": "web-audio-30",
       "source": "library",
-      "sha256": "5093dc87e300f7200b3349d336eddbb6aa903df0f87abdea389da7c37184c38d"
+      "sha256": "4350ee1215a9a4c618a43463087ff88cc90a9ac4a3d0e2174d0cee2f30827d95"
     },
     {
       "id": "web-performance",
       "source": "library",
-      "sha256": "fad57f0b89bd139ca8724ca4370dd970599624c56239ca80a60318ff8c950e80"
+      "sha256": "cbec5f1ac46107ff84e9691113b9140f5eb58fe310946eb81b77fc0af171bd31"
     }
   ]
 }

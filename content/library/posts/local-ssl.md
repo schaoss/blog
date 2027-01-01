@@ -25,7 +25,7 @@ projectIds: []
 demos: []
 ---
 
-> [打開的 HTTP 鎖加上 SSL 盾牌，變成扣上的 HTTPS 鎖。](<https://cdn-images-1.medium.com/max/800/0*cjWqrUfz0_Gm9zyu.png>)
+![打開的 HTTP 鎖加上 SSL 盾牌，變成扣上的 HTTPS 鎖。](../media/3f7af768b4f1f67ae635bfa8ead7064050b2a2203e4bb885b0602df5effee8c9.jpg)
 
 由於最近在開發與第三方登入有關的服務，需要設定 SSL 自簽才能正確與第三方服務溝通。本文把設定的過程一步一步的紀錄下來，帶你一步步的認識並完成 SSL 自簽設定。
 

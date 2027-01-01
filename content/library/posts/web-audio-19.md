@@ -49,7 +49,7 @@ synth.triggerAttackRelease('C4', '8n')
 
 在合成器音效裡，可以透過 **Attack、Decay、Sustain、Release** 這四個參數，來指定聲音的振幅變化；藉由這些參數造成的變化，創作者可以更容易的模仿、創造想要的聲響效果。
 
-> [按鍵後振幅升至峰值，接著衰減到延音電平並維持，鬆鍵才逐漸釋放到零。圖中 A、D、R 標示時長，S 標示振幅。](<https://i.imgur.com/tfok6De.png>)
+![按鍵後振幅升至峰值，接著衰減到延音電平並維持，鬆鍵才逐漸釋放到零。圖中 A、D、R 標示時長，S 標示振幅。](../media/0c895f2c32a58db10e0851146f76c73e5668e1ba0db79e24c1b83b89f149db60.png)
 
 > 有興趣的讀者，可以參閱 [wiki](https://en.wikipedia.org/wiki/Synthesizer)。
 
@@ -133,7 +133,7 @@ polySynth.triggerAttackRelease(["C4", "E4", "G4"], "4n")
 
 > `PolySynth()` 的第一參數是最多同時播放的數量，第二參數則接收一個合成器。
 
-> [混音台上排列著多組旋鈕與推桿，旁邊的黃色燈條顯示訊號電平。](<https://i.imgur.com/KXe4v0u.png>)
+![混音台上排列著多組旋鈕與推桿，旁邊的黃色燈條顯示訊號電平。](../media/81018b693da9bb59227ccb5c5003136fe3f25458026d4b786b3b24fb319a97d4.png)
 
 那麼，今天關於 Tone.js 合成器的介紹就到這邊啦。可以看到 Tone.js 已經幫我們將音源、處理節點做好了包裝，讓創作者、開發者只需要專注在揮灑創意上，真的很方便！
 

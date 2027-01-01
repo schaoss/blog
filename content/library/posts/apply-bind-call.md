@@ -24,9 +24,9 @@ projectIds: []
 demos: []
 ---
 
-> [黃底字卡左側寫 JS，右側列出 call、apply 和 bind。](<https://cdn-images-1.medium.com/max/800/0*uNRDOVkdNZglyX9v.jpg>)
+![黃底字卡左側寫 JS，右側列出 call、apply 和 bind。](../media/97f51b1b634eb5e01455dd9266ba98dc0272b5ec6f021e9c9eff63c6525cae07.jpg)
 
-> 放張圖好了不然好空的感覺XD
+: 放張圖好了不然好空的感覺XD
 
 數年前在四處求職面試時，時常遇到面試官詢問 Javascript 中 Function 的 `apply`、`bind`、`call` 差異是什麼，但當時的我僅一知半解，回答得支支嗚嗚；前陣子開始練習刷 CodeWars 的題目，便時常遇到這些函式的應用，也有了機會重新深入理解這三者的差異。
 

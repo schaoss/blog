@@ -38,7 +38,7 @@ demos:
 
 這邊提供一個環繞音效測試影片的範例：
 
-[前往 YouTube 觀看環繞音效測試影片，縮圖顯示 Dolby TrueHD 標誌。](https://www.youtube.com/watch?v=PvnlpPWAcZc)
+[![前往 YouTube 觀看環繞音效測試影片，縮圖顯示 Dolby TrueHD 標誌。](../media/8a149ff94bc0d33e2811b56aea434d822cd5cac43caf77c2ec589651a16fdf96.jpg)](https://www.youtube.com/watch?v=PvnlpPWAcZc)
 
 那麼，在 Web Audio API 中，要如何製作這樣的效果呢？
 
