@@ -47,11 +47,11 @@ demos: []
 這次求職過程使用了許多線上服務：
 
 -   [104](https://www.104.com.tw/)：僅開啟履歷，被動接收面試邀約
--   [LinkedIn](https://www.linkedin.com/)：與獵人頭溝通聯繫，少量搜索職缺
+-   LinkedIn：與獵人頭溝通聯繫，少量搜索職缺
 -   Himelight：製作履歷
 -   [CakeResume](https://www.cake.me/)：製作履歷，搜索職缺
--   [Wanted](https://tw.wanted.jobs/)：搜索職缺
--   [Meet.jobs](https://meet.jobs/)：搜索職缺，偏海外
+-   Wanted（台灣站已停止服務）：搜索職缺
+-   Meet.jobs（已停止服務）：搜索職缺，偏海外
 -   [JECHO](https://jecho.me/)：搜索職缺，偏科技業
 -   [Yourator](https://www.yourator.co/)：搜索職缺，新創較多
 

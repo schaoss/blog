@@ -28,10 +28,9 @@ demos: []
 
 ![一名背著背包的人走在兩排高書架之間。](../media/036ff99c332c511ca0f510f3d2c728730697180ee5effcd7d1253bd747038bd1.jpg)
 
-> 本文作者是 ALPHA Camp 課程 學期三：後端開發實務 及 學期四：業界專案實戰 的助教，[前端工程師 Gary](https://lighthouse.alphacamp.co/users/2073/ta_profile)，擁有四年以上軟體開發經驗，現職為奧丁丁集團的開發工程師。
+_ALPHA Camp 已停止營運。以下是我在 2019 年擔任助教時的紀錄。_
 
-[**Gary | TA in ALPHA Camp | Lighthouse**\
-_全力往前，讓自己不斷成長吧！當你回頭時便能發現，一切經歷都是有價值的，一切都是好的。 - 半路出家網站工程師；半生熟的前端加上一點點的後端。喜歡音樂，喜歡學習、分享。也喜歡當個遊戲宅。相信一切安排都是最好的路。_lighthouse.alphacamp.co](https://lighthouse.alphacamp.co/users/2073/ta_profile "https://lighthouse.alphacamp.co/users/2073/ta_profile")
+> 本文作者是 ALPHA Camp 課程 學期三：後端開發實務 及 學期四：業界專案實戰 的助教，前端工程師 Gary，擁有四年以上軟體開發經驗，現職為奧丁丁集團的開發工程師。
 
 八月中旬，這一期 ALPHA Camp 課程的學期三、四也就相繼要告一段落。在學生從課程內外汲取知識的同時，ALPHA Camp 的助教群們也跟著課程的進展，與學生共同前行。下面就讓我來與各位分享，這兩個多月來我以助教身分參與課程的心得感受，以及所有看到的點點滴滴吧。
 
@@ -53,7 +52,7 @@ _全力往前，讓自己不斷成長吧！當你回頭時便能發現，一切�
 
 ## 課程
 
-如同開頭所述，目前我擔任的是 [學期三：後端開發實務](https://tw.alphacamp.co/core-module) 及 [學期四：業界專案實戰](https://tw.alphacamp.co/capstone-module) 的助教；學期三的課程重心放在後端開發，內容包含了 Node.js、Experss、Cookie & Session、加密與雜湊、第三方登入串接、資料庫、非同步 JacaScript 等等；學期四則是在此之上繼續延伸，加入了產品開發設計模式、多人協作、前後端分離、Vue.js，以及大量的開發實戰。
+如同開頭所述，目前我擔任的是 學期三：後端開發實務 及 學期四：業界專案實戰 的助教；學期三的課程重心放在後端開發，內容包含了 Node.js、Experss、Cookie & Session、加密與雜湊、第三方登入串接、資料庫、非同步 JacaScript 等等；學期四則是在此之上繼續延伸，加入了產品開發設計模式、多人協作、前後端分離、Vue.js，以及大量的開發實戰。
 
 ### 助教
 
@@ -99,7 +98,7 @@ _全力往前，讓自己不斷成長吧！當你回頭時便能發現，一切�
 
 ### 被量化的成就感
 
-ALPHA Camp 收集了助教們在教學過程所留下的紀錄，為每位助教提供了個人化的 [TA Profile](https://lighthouse.alphacamp.co/users/2073/ta_profile)，藉由這些被記錄到的數據及學生給予的的文字回饋，我能清楚看到自己在 ALPHA Camp 付出的時間及熱情有多大的影響力，也能從數據中得到被量化的成就感。
+ALPHA Camp 收集了助教們在教學過程所留下的紀錄，為每位助教提供了個人化的 TA Profile，藉由這些被記錄到的數據及學生給予的的文字回饋，我能清楚看到自己在 ALPHA Camp 付出的時間及熱情有多大的影響力，也能從數據中得到被量化的成就感。
 
 ### 協助學生成長的自我實現
 
@@ -108,9 +107,3 @@ ALPHA Camp 收集了助教們在教學過程所留下的紀錄，為每位助教
 ## 結語
 
 以上就是我在這精彩且充滿收穫的兩個月中，所累積的心路歷程；接下來，我除了會繼續和 TA 社群的夥伴們一起撰寫更多技術文章、督促彼此成長之外，我也會繼續在 ALPHA Camp 擔任助教，陪著學生，與學生共同前行。
-
-[**ALPHA Camp | 全端 Web App 開發課程 學習體驗**\
-_打破線上課程的通病，利用數據、科技、社群打造「成效第一」的學習體驗。用創新的線上課程學習設計，學期制與班級進度制，輔以學習教練。讓你享有完整教材、專業指導、學習社群、職涯加速的完整規劃。_tw.alphacamp.co](https://tw.alphacamp.co/learning-experience "https://tw.alphacamp.co/learning-experience")
-
-[**全端 Web App 開發學習地圖｜3 分鐘選課指南｜ALPHA Camp**\
-_這個問卷將透過幾個小問題，甄別您的背景知識與經驗，找出最適合您的入學學期，並寄送學習地圖給您。_tw.alphacamp.co](https://tw.alphacamp.co/learning-path-test "https://tw.alphacamp.co/learning-path-test")
