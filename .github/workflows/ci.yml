@@ -1,0 +1,41 @@
+name: Validate blog
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Test and build the static blog
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: '24.13.0'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Type-check and run unit tests
+        run: npm run check
+      - name: Rehearse publishing and withdrawing a synthetic post
+        run: npm run check:site
+      - name: Validate the repository library and its preview
+        run: npm run check:library
+      - name: Verify the release list and build the public site
+        run: |
+          npm run verify
+          npm run build:data
+          npm run build
+      - name: Compare the public output with the approved catalog
+        run: node tests/output.mjs
