@@ -184,7 +184,12 @@
     const button = document.createElement('button')
     const image = document.createElement('img')
     const label = frame.dataset.description
+    const poster = frame.querySelector('img')
     image.alt = label
+    if (poster) {
+      image.width = Number(poster.getAttribute('width'))
+      image.height = Number(poster.getAttribute('height'))
+    }
     button.type = 'button'
     button.textContent = '播放動圖'
     const target = frame.closest('a') || frame
@@ -193,7 +198,7 @@
     button.onclick = () => {
       if (frame.contains(image)) {
         image.removeAttribute('src')
-        frame.replaceChildren(label)
+        frame.replaceChildren(poster || label)
         button.textContent = '播放動圖'
       } else {
         image.src = frame.dataset.src

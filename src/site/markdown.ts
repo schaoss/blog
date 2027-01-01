@@ -11,7 +11,7 @@ export const esc = (s: string) =>
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;')
 export { localFile }
-export type MediaEntry = { src: string; width: number; height: number } | null
+export type MediaEntry = { src: string; width: number; height: number; poster?: string } | null
 export type Media = Map<string, MediaEntry>
 
 export function markdown(body: string, media: Media, paths: Map<string, string>) {
@@ -108,13 +108,18 @@ export function markdown(body: string, media: Media, paths: Map<string, string>)
           !Number.isSafeInteger(file.height)
         )
           throw new Error('Unknown image or missing alt')
-        const { src, width, height } = file
-        // No automatic GIF playback. A span is used so a linked thumbnail never contains a button.
-        if (src.endsWith('.gif'))
-          return `<span class="animation" data-src="${src}" data-description="${alt}">${alt}</span>`
+        const { src, width, height, poster } = file
+        if (poster !== undefined && (!src.endsWith('.gif') || !/^\/assets\/still-[a-f0-9]{64}\.webp$/.test(poster)))
+          throw new Error('Invalid animation poster')
         const loading = firstImage ? 'eager' : 'lazy'
         firstImage = false
-        return `<img loading="${loading}" width="${width}" height="${height}" src="${src}" alt="${alt}">`
+        const inline = width <= 64 && height <= 40 ? ' class="inline-image"' : ''
+        const image = (path: string) =>
+          `<img${inline} loading="${loading}" width="${width}" height="${height}" src="${path}" alt="${alt}">`
+        // Place playback controls outside linked thumbnails. Private proofs may lack a poster.
+        if (src.endsWith('.gif'))
+          return `<span class="animation" data-src="${src}" data-description="${alt}">${poster ? image(poster) : alt}</span>`
+        return image(src)
       }
       case 'table':
         return `<div class="table" tabindex="0"><table>${n.children.map((row, i) => '<tr>' + row.children.map((cell) => (i ? '<td>' + render(cell) + '</td>' : '<th scope="col">' + render(cell) + '</th>')).join('') + '</tr>').join('')}</table></div>`
