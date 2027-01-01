@@ -54,20 +54,19 @@ function audio(label: string): Article {
   }
 }
 
-// Use a generated catalog when running outside the local historical archive.
-if (entries.length === 0) {
-  for (const series of ['frontend-30', 'web-audio'] as const) {
-    for (let i = 0; i <= 30; i++) {
-      const label = series === 'web-audio' ? i : i === 30 ? '彙整' : i + 1
-      entries.push({
-        series,
-        order: i + 1,
-        label: String(label).padStart(2, '0'),
-        title: 'Example ' + i,
-        publishedAt: '2019-01-' + String(Math.min(30, i + 1)).padStart(2, '0'),
-        sourceId: String(80000000 + entries.length),
-      })
-    }
+// Only the proof series needs a fixture in a clean checkout.
+if (!entries.some((entry) => entry.series === 'frontend-30')) {
+  const series = 'frontend-30'
+  for (let i = 0; i <= 30; i++) {
+    const label = i === 30 ? '彙整' : i + 1
+    entries.push({
+      series,
+      order: i + 1,
+      label: String(label).padStart(2, '0'),
+      title: 'Example ' + i,
+      publishedAt: '2019-01-' + String(Math.min(30, i + 1)).padStart(2, '0'),
+      sourceId: String(80000000 + entries.length),
+    })
   }
 }
 

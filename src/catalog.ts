@@ -22,7 +22,7 @@ export const entries = z
       sourceId: z.string().regex(/^\d{8}$/),
     }),
   )
-  .parse(local('ithome.json', []))
+  .parse(local('ithome.json', local('web-audio.json', [])))
 
 export function lookup(key: (typeof entries)[number]['series'], label: string) {
   const entry = entries.find((s) => s.series === key && s.label === label)

@@ -1,0 +1,250 @@
+[
+  {
+    "series": "web-audio",
+    "label": "00",
+    "order": 1,
+    "sourceId": "10201749",
+    "title": "00. 出發前準備",
+    "publishedAt": "2018-10-16"
+  },
+  {
+    "series": "web-audio",
+    "label": "01",
+    "order": 2,
+    "sourceId": "10202294",
+    "title": "01. 基礎建設",
+    "publishedAt": "2018-10-17"
+  },
+  {
+    "series": "web-audio",
+    "label": "02",
+    "order": 3,
+    "sourceId": "10202670",
+    "title": "02. Web Audio API",
+    "publishedAt": "2018-10-18"
+  },
+  {
+    "series": "web-audio",
+    "label": "03",
+    "order": 4,
+    "sourceId": "10203026",
+    "title": "03. Web Audio API - 節點關係",
+    "publishedAt": "2018-10-19"
+  },
+  {
+    "series": "web-audio",
+    "label": "04",
+    "order": 5,
+    "sourceId": "10203302",
+    "title": "04. 吉他定音器 - Part.1",
+    "publishedAt": "2018-10-20"
+  },
+  {
+    "series": "web-audio",
+    "label": "05",
+    "order": 6,
+    "sourceId": "10203618",
+    "title": "05. 吉他定音器 - Part.2",
+    "publishedAt": "2018-10-21"
+  },
+  {
+    "series": "web-audio",
+    "label": "06",
+    "order": 7,
+    "sourceId": "10204012",
+    "title": "06. Web Audio API - 立體音效",
+    "publishedAt": "2018-10-22"
+  },
+  {
+    "series": "web-audio",
+    "label": "07",
+    "order": 8,
+    "sourceId": "10204335",
+    "title": "07. Web Audio API - 3D 音源計算",
+    "publishedAt": "2018-10-23"
+  },
+  {
+    "series": "web-audio",
+    "label": "08",
+    "order": 9,
+    "sourceId": "10204660",
+    "title": "08. Web Audio API - 音源 Part.1",
+    "publishedAt": "2018-10-24"
+  },
+  {
+    "series": "web-audio",
+    "label": "09",
+    "order": 10,
+    "sourceId": "10204983",
+    "title": "09. Web Audio API - 音源 Part.2",
+    "publishedAt": "2018-10-25"
+  },
+  {
+    "series": "web-audio",
+    "label": "10",
+    "order": 11,
+    "sourceId": "10205296",
+    "title": "10. Web Audio API - 分析結點",
+    "publishedAt": "2018-10-26"
+  },
+  {
+    "series": "web-audio",
+    "label": "11",
+    "order": 12,
+    "sourceId": "10205612",
+    "title": "11. 吉他調音器 Part.1",
+    "publishedAt": "2018-10-27"
+  },
+  {
+    "series": "web-audio",
+    "label": "12",
+    "order": 13,
+    "sourceId": "10205911",
+    "title": "12. 吉他調音器 Part.2",
+    "publishedAt": "2018-10-28"
+  },
+  {
+    "series": "web-audio",
+    "label": "13",
+    "order": 14,
+    "sourceId": "10206210",
+    "title": "13. Web Audio API - 處理結點",
+    "publishedAt": "2018-10-29"
+  },
+  {
+    "series": "web-audio",
+    "label": "14",
+    "order": 15,
+    "sourceId": "10206570",
+    "title": "14. 變聲器",
+    "publishedAt": "2018-10-30"
+  },
+  {
+    "series": "web-audio",
+    "label": "15",
+    "order": 16,
+    "sourceId": "10206859",
+    "title": "15. Web Audio API - 總整理",
+    "publishedAt": "2018-10-31"
+  },
+  {
+    "series": "web-audio",
+    "label": "16",
+    "order": 17,
+    "sourceId": "10207147",
+    "title": "16. tonal",
+    "publishedAt": "2018-11-01"
+  },
+  {
+    "series": "web-audio",
+    "label": "17",
+    "order": 18,
+    "sourceId": "10207391",
+    "title": "17. Tone.js",
+    "publishedAt": "2018-11-02"
+  },
+  {
+    "series": "web-audio",
+    "label": "18",
+    "order": 19,
+    "sourceId": "10207642",
+    "title": "18. Tone.js - 基本功能",
+    "publishedAt": "2018-11-03"
+  },
+  {
+    "series": "web-audio",
+    "label": "19",
+    "order": 20,
+    "sourceId": "10207893",
+    "title": "19. Tone.js - 合成器",
+    "publishedAt": "2018-11-04"
+  },
+  {
+    "series": "web-audio",
+    "label": "20",
+    "order": 21,
+    "sourceId": "10208097",
+    "title": "20. Tone.js - 排程",
+    "publishedAt": "2018-11-05"
+  },
+  {
+    "series": "web-audio",
+    "label": "21",
+    "order": 22,
+    "sourceId": "10208332",
+    "title": "21. 音序機 Part.1",
+    "publishedAt": "2018-11-06"
+  },
+  {
+    "series": "web-audio",
+    "label": "22",
+    "order": 23,
+    "sourceId": "10208536",
+    "title": "22. 音序機 Part.2",
+    "publishedAt": "2018-11-07"
+  },
+  {
+    "series": "web-audio",
+    "label": "23",
+    "order": 24,
+    "sourceId": "10208727",
+    "title": "23. 音序機 Part.3",
+    "publishedAt": "2018-11-08"
+  },
+  {
+    "series": "web-audio",
+    "label": "24",
+    "order": 25,
+    "sourceId": "10208927",
+    "title": "24. Scribbletune",
+    "publishedAt": "2018-11-09"
+  },
+  {
+    "series": "web-audio",
+    "label": "25",
+    "order": 26,
+    "sourceId": "10209133",
+    "title": "25. Scribbletune - Clip",
+    "publishedAt": "2018-11-10"
+  },
+  {
+    "series": "web-audio",
+    "label": "26",
+    "order": 27,
+    "sourceId": "10209321",
+    "title": "26. Scribbletune - 音軌處理",
+    "publishedAt": "2018-11-11"
+  },
+  {
+    "series": "web-audio",
+    "label": "27",
+    "order": 28,
+    "sourceId": "10209485",
+    "title": "27. Wavesurfer.js",
+    "publishedAt": "2018-11-12"
+  },
+  {
+    "series": "web-audio",
+    "label": "28",
+    "order": 29,
+    "sourceId": "10209675",
+    "title": "28 Rythm.js",
+    "publishedAt": "2018-11-13"
+  },
+  {
+    "series": "web-audio",
+    "label": "29",
+    "order": 30,
+    "sourceId": "10209824",
+    "title": "29. Javascript 套件選集 - 總整理",
+    "publishedAt": "2018-11-14"
+  },
+  {
+    "series": "web-audio",
+    "label": "30",
+    "order": 31,
+    "sourceId": "10209825",
+    "title": "30. 結語",
+    "publishedAt": "2018-11-14"
+  }
+]

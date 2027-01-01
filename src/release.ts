@@ -13,6 +13,7 @@ import {
   type Post,
 } from './content.ts'
 import { checkCatalog } from './catalog.ts'
+import { parseLibraryPost } from './library-post.ts'
 import { assertDir, readRegular, root } from './archive.ts'
 import { imageType } from './media.ts'
 import { buildSeo } from './seo.ts'
@@ -21,7 +22,11 @@ import { siteHostname, siteOrigin } from './address.ts'
 const schema = z.strictObject({
   siteName: z.string().trim().min(1).max(80),
   frontendReprintConfirmed: z.boolean(),
-  approved: z.array(z.strictObject({ id: key, sha256: z.string().regex(/^[a-f0-9]{64}$/) })),
+  approved: z.array(z.strictObject({
+    id: key,
+    sha256: z.string().regex(/^[a-f0-9]{64}$/),
+    source: z.literal('library').optional(),
+  })),
 })
 
 function validatePost({ meta: m, body }: Post, confirmed: boolean, slugs: Set<string>, today: string) {
@@ -62,19 +67,22 @@ export function release(
   today = taipeiDay(new Date().toISOString()),
 ) {
   const { approved, siteName, frontendReprintConfirmed } = schema.parse(input)
-  const selected = approved.map(({ id, sha256 }) => {
+  const selected = approved.map(({ id, sha256, source }) => {
     const bytes = drafts.get(id)
     if (!bytes || digest(bytes) !== sha256) throw new Error('Approval hash mismatch: ' + id)
-    const post = parsePost(bytes)
+    const post = source === 'library' ? parseLibraryPost(bytes, id + '.md').post : parsePost(bytes)
     if (post.meta.id !== id) throw new Error('ID mismatch: ' + id)
     return post
   })
   const metas = selected.map((p) => p.meta)
   assertUnique(metas)
   const slugs = new Set(metas.map((m) => m.slug))
-  const assets = [
-    ...new Set(selected.flatMap((p) => validatePost(p, frontendReprintConfirmed, slugs, today))),
-  ].sort()
+  const mediaSources = { library: new Set<string>(), direct: new Set<string>() }
+  for (const [i, post] of selected.entries()) {
+    const files = mediaSources[approved[i].source ?? 'direct']
+    for (const file of validatePost(post, frontendReprintConfirmed, slugs, today)) files.add(file)
+  }
+  const assets = [...new Set([...mediaSources.direct, ...mediaSources.library])].sort()
   const posts = selected.toSorted(
     (a, b) => b.meta.publishedAt.localeCompare(a.meta.publishedAt) || a.meta.id.localeCompare(b.meta.id),
   )
@@ -109,23 +117,29 @@ export function release(
     id: m.id,
     slug: m.slug,
     title: m.title,
+    publishedAt: m.publishedAt,
     summary: m.summary,
     topics: m.topics,
     text: inspect(body).paragraphs.join('\n'),
   }))
   return {
     catalog: { version: 1, siteName, posts, pages, collections, works, search, assets },
+    mediaSources,
     rss,
     sitemap,
     robots,
   }
 }
 
-export function readRelease(dir = join(root, 'content')) {
+export function readReleaseConfig(dir = join(root, 'content')) {
   assertDir(dir)
-  const config = schema.parse(JSON.parse(readRegular(join(dir, 'release.json'))))
+  return schema.parse(JSON.parse(readRegular(join(dir, 'release.json'))))
+}
+
+export function readRelease(dir = join(root, 'content')) {
+  const config = readReleaseConfig(dir)
   const drafts = new Map<string, string>()
-  const allowed = new Set(config.approved.map((a) => a.id + '.md'))
+  const allowed = new Set(config.approved.filter((a) => !a.source).map((a) => a.id + '.md'))
   const posts = join(dir, 'posts')
   if (existsSync(posts)) {
     assertDir(posts)
@@ -134,19 +148,33 @@ export function readRelease(dir = join(root, 'content')) {
       drafts.set(file.slice(0, -3), readRegular(join(posts, file)))
     }
   }
-  const result = release(config, drafts)
-  const media = join(dir, 'media')
-  if (existsSync(media)) {
+  // Only read explicitly listed repository posts. Withdrawing one never requires deleting it.
+  const library = join(dir, 'library')
+  const entries = config.approved.filter((a) => a.source === 'library')
+  if (entries.length) {
+    assertDir(library)
+    assertDir(join(library, 'posts'))
+    for (const { id } of entries)
+      drafts.set(id, readRegular(join(library, 'posts', id + '.md')))
+  }
+  const { mediaSources, ...result } = release(config, drafts)
+  const mediaFiles = new Map<string, Buffer>()
+  for (const source of ['direct', 'library'] as const) {
+    const files = mediaSources[source]
+    const media = join(source === 'library' ? library : dir, 'media')
+    if (source === 'library' && !files.size) continue
+    if (!files.size && !existsSync(media)) continue
     assertDir(media)
-    if (readdirSync(media).some((f) => !result.catalog.assets.includes(f)))
+    if (source === 'direct' && readdirSync(media).some((f) => !files.has(f)))
       throw new Error('Unreferenced media')
+    for (const file of files) {
+      const path = join(media, file)
+      const stat = lstatSync(path)
+      if (!stat.isFile() || stat.size > 12 * 1024 * 1024) throw new Error('Invalid media file')
+      const data = readFileSync(path)
+      if (digest(data) + '.' + imageType(data) !== file) throw new Error('Media hash mismatch')
+      mediaFiles.set(file, data)
+    }
   }
-  for (const file of result.catalog.assets) {
-    const path = join(media, file)
-    const stat = lstatSync(path)
-    if (!stat.isFile() || stat.size > 12 * 1024 * 1024) throw new Error('Invalid media file')
-    const data = readFileSync(path)
-    if (digest(data) + '.' + imageType(data) !== file) throw new Error('Media hash mismatch')
-  }
-  return result
+  return { ...result, mediaFiles }
 }
