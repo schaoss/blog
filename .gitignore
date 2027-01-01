@@ -12,7 +12,7 @@ medium-export-*/
 
 .astro/
 
-# Keep the repository code-only. Local editorial files and graphics are opt-in.
+# Track only reviewed sources and site artwork. Release inputs stay local.
 /content/*
 !/content/release.json
 /data/*
@@ -35,3 +35,18 @@ medium-export-*/
 *.webp
 *.gif
 *.svg
+
+# Artwork used by the layout. Keep identity masters and unrelated exports out.
+!/assets/g-tab-light.png
+!/assets/g-tab-dark.png
+!/assets/g-tab-light.svg
+!/assets/g-tab-dark.svg
+!/assets/gary-curls-mist.svg
+!/assets/gary-ball-mist.svg
+!/assets/gary-bucket-mist.svg
+!/assets/gc-groupchat-a.svg
+!/assets/thumb-chat.svg
+!/assets/thumb-code.svg
+!/assets/thumb-mail.svg
+!/assets/thumb-people.svg
+!/assets/thumb-sound.svg

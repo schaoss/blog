@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 636 158" width="318" height="79" role="img" aria-label="GC GroupChat" color="#192135">
+  <defs>
+    <path id="gcgroupchat-a-cap-g" d="M68 26C74 6 55 17 42 29C19 52 5 95 23 97C40 99 57 85 52 67"/>
+    <path id="gcgroupchat-a-cross-g" d="M43 65C77 70 82 77 63 116"/>
+    <path id="gcgroupchat-a-cap-c" d="M300 26C311 9 294 12 282 23C260 40 245 85 262 92C278 98 297 80 305 69"/>
+    <path id="gcgroupchat-a-lower-a" d="M119 69C119 48 91 60 85 86C81 109 106 91 122 59C119 78 104 114 140 77"/>
+    <path id="gcgroupchat-a-lower-h" d="M332 16C323 42 309 122 328 91C351 46 349 58 349 74C349 87 344 105 367 76"/>
+    <g id="gcgroupchat-a-initials">
+      <use href="#gcgroupchat-a-cap-g"/>
+      <use href="#gcgroupchat-a-cross-g"/>
+      <use href="#gcgroupchat-a-cap-c" transform="translate(-168 3)"/>
+    </g>
+    <g id="gcgroupchat-a-script" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-0.8 319 77)" stroke-width="4.25">
+      <use href="#gcgroupchat-a-initials" stroke-width="4.9"/>
+      <path stroke-width="4.9" d="M221 29C231 8 210 14 194 31C172 54 160 94 177 97C191 99 210 84 206 67"/>
+      <path d="M196 65C227 70 231 77 214 114"/>
+      <path d="M239 58L232 96C238 81 254 48 261 63Q262 65 262 68"/>
+      <path d="M295 62C280 57 261 81 269 94C277 105 305 76 297 62C291 54 280 81 314 64"/>
+      <path d="M315 62C310 81 303 123 343 61C338 83 334 112 362 75"/>
+      <path d="M366 58C356 96 341 137 326 149C310 162 311 145 333 128C356 109 391 91 416 73M358 85C378 47 401 51 391 75C386 87 376 97 363 94"/>
+      <use href="#gcgroupchat-a-cap-c" transform="translate(160 1)" stroke-width="4.85"/>
+      <use href="#gcgroupchat-a-lower-h" transform="translate(160 0)"/>
+      <use href="#gcgroupchat-a-lower-a" transform="translate(445 -1)"/>
+      <path d="M598 33C584 73 561 126 620 76M575 59Q594 55 618 54"/>
+    </g>
+  </defs>
+  <use href="#gcgroupchat-a-script"/>
+</svg>

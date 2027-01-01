@@ -6,11 +6,14 @@ import { digest, inspect, parsePost } from '../content.ts'
 import { readRelease } from '../release.ts'
 import { reviewed } from '../review.ts'
 import { ledger } from '../errata.ts'
+import { proofReviews } from '../proof.ts'
 import { verifyMedia } from '../media.ts'
 import { generate, headers, measure } from './build.ts'
 import { localFile, type Media } from './markdown.ts'
 
 function proofRecords() {
+  const reviews = proofReviews(archiveDir)
+  if (reviews.length) return reviews
   const index: { rows: { id: string; draftHash: string }[] } = JSON.parse(
     readRegular(join(archiveDir, 'inventory.json')),
   )
@@ -45,7 +48,11 @@ export async function preview(proof = false) {
       inspect(post.body).images.forEach((img, i) => {
         const file = records.get(img.url)
         if (!file || !localFile.test('/media/' + file.file)) throw new Error('Missing local image')
-        if (!record.images || record.images[i].hold) hidden.add(file.sha256)
+        const review = record.images?.[i]
+        if (!review || ('hold' in review && review.hold)) hidden.add(file.sha256)
+        if (proof && review && (!('sha256' in review) || review.sha256 !== file.sha256 ||
+            review.url !== img.url || review.alt !== img.alt))
+          throw new Error('Image review mismatch: ' + record.id)
         media.set(img.url, null)
       })
       return post

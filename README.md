@@ -30,9 +30,11 @@ npm run build
 
 ## 本機資料
 
-文章、圖片、品牌圖檔、匯入對照表與審稿紀錄另存。未提供圖檔時，介面以文字站名呈現。歷史資料工具需要本機的 `data/ithome.json`、`data/import.local.json` 和相鄰的私人資料夾。一般網站開發及整合測試不需要這些檔案。
+網站使用的字標、頭像、主題插圖和深淺色 favicon 隨程式碼提供。未提供品牌圖檔時，介面以文字站名呈現。匯入對照表、審稿紀錄與未公開的原始檔另存。歷史資料工具需要本機的 `data/ithome.json`、`data/import.local.json` 和相鄰的私人資料夾。一般網站開發及整合測試不需要這些檔案。
 
-`npm run preview:private` 在 127.0.0.1 的 4328 埠提供審稿預覽。`npm run preview:proof` 在 4329 埠提供獨立的文字校稿預覽。兩者都不產生正式的 RSS 或網站地圖，請勿對外開放。分別以 `npm run check:ui` 和 `npm run check:proof` 驗證。
+`npm run preview:private` 在 127.0.0.1 的 4328 埠提供審稿預覽。`npm run preview:proof` 在 4329 埠提供獨立的系列校稿預覽。缺少本機素材審查紀錄時只顯示文字。有紀錄時，校稿頁會核對文章版本、圖序、替代文字和檔案校驗值，僅載入相符的本機圖片。這份紀錄不會變更正式發行清單。
+
+兩個預覽都不產生正式的 RSS 或網站地圖，請勿對外開放。分別以 `npm run check:ui` 和 `npm run check:proof` 驗證。
 
 ## 早期專案說明
 

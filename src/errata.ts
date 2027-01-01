@@ -2,6 +2,7 @@ import { existsSync, lstatSync, readFileSync, renameSync, writeFileSync } from '
 import { join } from 'node:path'
 import { z } from 'zod'
 import { digest, formatPost, inspect, key, parsePost } from './content.ts'
+import { proofDraft, proofReviews } from './proof.ts'
 
 const record = z.strictObject({
   id: key,
@@ -74,10 +75,17 @@ export function applyCorrections(dir: string) {
   if (!lstatSync(dir).isDirectory() || !lstatSync(join(dir, 'posts')).isDirectory())
     throw new Error('Unsafe path')
   const pending = new Map<string, string>()
+  const proofs = new Map(proofReviews(dir).map((p) => [p.id, p]))
   for (const r of records) {
     const path = join(dir, 'posts', r.id + '.md')
     if (!lstatSync(path).isFile()) throw new Error('Unsafe file')
     const raw = readFileSync(path, 'utf8')
+    const proof = proofs.get(r.id)
+    if (proof) {
+      if (digest(proofDraft(raw, proof, true)) !== r.after)
+        throw new Error('Unexpected proof base: ' + r.id)
+      continue
+    }
     if (digest(raw) === r.after) continue
     const out = revise(raw, r)
     if (digest(out) !== r.after) throw new Error('Correction checksum mismatch: ' + r.id)
