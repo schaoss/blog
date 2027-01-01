@@ -29,6 +29,7 @@ medium-export-*/
 !/assets/base.css
 !/assets/site.css
 !/assets/site.js
+!/assets/analytics.js
 !/assets/mode.js
 /docs/
 /public/
