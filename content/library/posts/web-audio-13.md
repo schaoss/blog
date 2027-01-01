@@ -97,7 +97,7 @@ processor.onaudioprocess = e => {
 
 ![將取樣點以紅色直線相連，靠近波峰與波谷時，折線與原本平滑的黑色曲線出現落差。](../media/cacd3d5d753a05094791b037d76100c7559e6611e16bc95ad8fc95143ba28e40.png)
 
-也就會造成許多衍生的問題，例如 [訊號洩漏](https://mp.weixin.qq.com/s?__biz=MzI5NTM0MTQwNA==&mid=2247484164&idx=1&sn=fdaf2164306a9ca4166c2aa8713cacc5)；也因此在訊號處理上，處理失真就是重要的一環。
+也就會造成許多衍生的問題，例如 訊號洩漏；也因此在訊號處理上，處理失真就是重要的一環。
 
 有興趣的讀者，可以參考 [失真](https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%9C%9F)、[窗函數](https://zh.wikipedia.org/wiki/%E7%AA%97%E5%87%BD%E6%95%B0)
 

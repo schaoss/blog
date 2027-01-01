@@ -80,7 +80,7 @@ demos: []
 
 ### 使用方式
 
-MJML 提供了 [線上開發/預覽工具](https://mjml.io/try-it-live)、[桌面版應用程式](https://mjmlio.github.io/mjml-app/)、[npm 套件](https://www.npmjs.com/package/mjml) 等多種使用方式，開發者可以視自身習慣與任務需求，來決定開發方式；另外，MJML 也提供了 [各式 IDE 的 MJML Plugin](https://mjml.io/documentation/#applications-and-plugins)，讓開發者能即時得到語法提示，開發者體驗豪棒棒！
+MJML 提供了 [線上開發/預覽工具](https://mjml.io/try-it-live)、[桌面版應用程式](https://mjmlio.github.io/mjml-app/)、npm 套件 等多種使用方式，開發者可以視自身習慣與任務需求，來決定開發方式；另外，MJML 也提供了 [各式 IDE 的 MJML Plugin](https://mjml.io/documentation/#applications-and-plugins)，讓開發者能即時得到語法提示，開發者體驗豪棒棒！
 
 ### 特色
 

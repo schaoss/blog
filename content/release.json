@@ -5,12 +5,12 @@
     {
       "id": "ai-coding-workflow",
       "source": "library",
-      "sha256": "80e47c6eff0c04c9fe9d97a23e886995a43a93a0e5598a4eaa1c4aadf3486c13"
+      "sha256": "1ff2de191460f3a7123176866cc4199bc3be04862e69bceff0d1ffb437d14b0f"
     },
     {
       "id": "alpha-camp",
       "source": "library",
-      "sha256": "cb0b14af7014cae6c5cc437a6007721a3991e8ee01508573675a87a3ba076712"
+      "sha256": "9c1695bd6c5a1e99867894a62eb1fd736b7aefd29ae39362c10059547e01c962"
     },
     {
       "id": "apply-bind-call",
@@ -35,7 +35,7 @@
     {
       "id": "frontend-interviews-2019",
       "source": "library",
-      "sha256": "e00a32a7129ec42991c560bee8be8dc3e193c02e3aee30de985d4d91a7f02192"
+      "sha256": "8b171a4d2e93dc9833768c977f46072c4b284f10b4fa2bd5ba2a775aaae78a84"
     },
     {
       "id": "human-debugging-ai",
@@ -60,7 +60,7 @@
     {
       "id": "mjml-responsive-email",
       "source": "library",
-      "sha256": "b315977117ecd24dbe02fe2fd043c09f056f2ef392c2ff5253c619b6f73c7bac"
+      "sha256": "53c95970e9316f81ccb4a76dbf930aad9c271f16cd672d785cfe2825d72d0774"
     },
     {
       "id": "web-audio-00",
@@ -130,7 +130,7 @@
     {
       "id": "web-audio-13",
       "source": "library",
-      "sha256": "c0ba91c2d431e0c48bbed743418fbce3b1295e575a2ae6527c8fc82f1a8fe14c"
+      "sha256": "9144969fbc9d7fe9980a69ec87cacf56bbcbe92d6e252bf339e033382f7add36"
     },
     {
       "id": "web-audio-14",
