@@ -35,35 +35,35 @@ demos: []
 
 我們一開始認識了 tonel 這個專注在樂理上的套件，tonel 強大的樂理計算能力，是許多套件中重要功能的基石。
 
-- [tonal](https://ithelp.ithome.com.tw/articles/10207147)
+- [tonal](/posts/web-audio-16/)
 
 接著就遇到了 Tone.js，是個網頁互動音樂的強力框架，把 Web Audio API 繁瑣的設定包裝，並提供簡單靈活易用的 API 接口，讓創作者能減去底層的設定，並專注在揮灑自己的創意之上
 
-- [Tone.js](https://ithelp.ithome.com.tw/articles/10207391)
-- [Tone.js - 基本功能](https://ithelp.ithome.com.tw/articles/10207642)
-- [Tone.js - 合成器](https://ithelp.ithome.com.tw/articles/10207893)
-- [Tone.js - 排程](https://ithelp.ithome.com.tw/articles/10208097)
+- [Tone.js](/posts/web-audio-17/)
+- [Tone.js - 基本功能](/posts/web-audio-18/)
+- [Tone.js - 合成器](/posts/web-audio-19/)
+- [Tone.js - 排程](/posts/web-audio-20/)
 
 利用 Tone.js 的排程功能，我們做出了諸多高手前輩都製作過但依然好玩的 [音序機](https://webaudio.garyc.fyi/sequencer/)。
 
 ![音序機用五個亮格排成斜線，頂端的橘紅色標記逐格移動，示範如何依序讀取節奏。](../media/44df1340692762fde77681c950649fb0f42c149324a9bc5793e1b834b96eb03e.gif)
 
-- [音序機 Part.1](https://ithelp.ithome.com.tw/articles/10208332)
-- [音序機 Part.2](https://ithelp.ithome.com.tw/articles/10208536)
-- [音序機 Part.3](https://ithelp.ithome.com.tw/articles/10208727)
+- [音序機 Part.1](/posts/web-audio-21/)
+- [音序機 Part.2](/posts/web-audio-22/)
+- [音序機 Part.3](/posts/web-audio-23/)
 
 隨後又認識了可以隨機生成音樂旋律的 Scribbletune。它包裝了 Tone.js，並提供簡單的節奏設定方式，還可以透過包裝好的方法，快速做到音軌處理。
 
-- [Scribbletune](https://ithelp.ithome.com.tw/articles/10208927)
-- [Scribbletune - Clip](https://ithelp.ithome.com.tw/articles/10209133)
-- [Scribbletune - 音軌處理](https://ithelp.ithome.com.tw/articles/10209321)
+- [Scribbletune](/posts/web-audio-24/)
+- [Scribbletune - Clip](/posts/web-audio-25/)
+- [Scribbletune - 音軌處理](/posts/web-audio-26/)
 
 旅程的最後，我們一起認識了兩個視覺化的套件，分別是將音檔的振幅視覺化，並可以取代一般撥放器的 Wavesurfer.js；以及能夠讓整個畫面隨著音樂舞動的 Rythm.js。
 
 ![WaveSurfer 把音檔畫成波形，左邊已播放的深紫色區段向右延伸，右邊未播放的部分呈淺紫色。](../media/611eb4db39aef780f54f9e5bcf1f179411982425c0c71d8aa3fcf3505fe68046.gif)
 
-- [Wavesurfer.js](https://ithelp.ithome.com.tw/articles/10209485)
-- [Rythm.js](https://ithelp.ithome.com.tw/articles/10209675)
+- [Wavesurfer.js](/posts/web-audio-27/)
+- [Rythm.js](/posts/web-audio-28/)
 
 當然除了這些套件外，還有許多實用有趣的套件如下：
 

@@ -269,5 +269,3 @@ function awesome(arr) {
 在練習的過程，一步一步感受到自己的成長與進步，真的是很有成就感的事情；終於達到 1000 分的當下真的是超感動的。如果你也是個想要透過持續練習來讓自己進步的工程師，又不喜歡一直練習冷冰冰的題目，我想 CodeWars 是個開心、有趣又不失成效的練習平台。
 
 以上就是近期的刷題心得，等我哪一天能升到 [kyu 1](https://github.com/Codewars/codewars.com/wiki/Honor-&-Ranks) 時再來續集吧～如果對於內文有任何問題，或是文中有錯誤、不清楚的地方，都歡迎您回應討論喔。
-
-[Gary 的 LikeCoin](https://like.co/gary_chu)

@@ -29,7 +29,7 @@ demos:
     needs: []
 ---
 
-昨天結束了 [Web Audio API](https://ithelp.ithome.com.tw/articles/10206859) 的部分，那麼我們的旅程又是全新的開始啦～
+昨天結束了 [Web Audio API](/posts/web-audio-15/) 的部分，那麼我們的旅程又是全新的開始啦～
 
 Javascript 的音樂相關套件其實不少，Github 上數千顆星星的比比皆是，但許多套件以及後續的實作，或多或少都需要今天要介紹給讀者您的套件 - [tonal](https://github.com/danigb/tonal)
 

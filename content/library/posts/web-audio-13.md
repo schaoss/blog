@@ -77,7 +77,7 @@ processor.onaudioprocess = e => {
 }
 ```
 
-這邊是從 [音源](https://ithelp.ithome.com.tw/articles/10204983) 那篇截出來的範例，筆者還有額外將 output 資料複製到 Vue 的 Data 內，讓畫面上可以同步顯示資料內容。
+這邊是從 [音源](/posts/web-audio-09/) 那篇截出來的範例，筆者還有額外將 output 資料複製到 Vue 的 Data 內，讓畫面上可以同步顯示資料內容。
 
 ![選擇麥克風後，Source 頁面依索引列出程式寫入輸出緩衝區的取樣值。](../media/d12e5ed2b32dee9499c750d31c2fec781aff35173ef153ed4d5f36939b9cc414.png)
 

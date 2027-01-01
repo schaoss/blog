@@ -15,27 +15,27 @@
     {
       "id": "apply-bind-call",
       "source": "library",
-      "sha256": "6ccc729ebdb6c458e2a160eb91d39602473d04315c6aac69a0549299c8f856b8"
+      "sha256": "cbc0269eeb5c2fee55998893f7e6b0e697c04b1011522b6f080163a5b8ca86e8"
     },
     {
       "id": "closures",
       "source": "library",
-      "sha256": "c206551b6fd4804484ba405d015be37600b2d770486c2d435f7d619243b16c95"
+      "sha256": "54bf55c0d606ba05980e6a6d3aca5d853279c0af71dc753e34db91be2bdf5b4d"
     },
     {
       "id": "codewars",
       "source": "library",
-      "sha256": "d0181ded7951ad82e20f737d842ad2c9b886c854ea95d6f1e9fb65b750d7c233"
+      "sha256": "453a1ab1bf200029f74b4ab8a13afe3d0dbd523f053ef96ea30841d5b92062f0"
     },
     {
       "id": "dom-events",
       "source": "library",
-      "sha256": "647281061b70d30651431510eddc0317b8dcf10277c54223f52e8428dbf4807f"
+      "sha256": "96c0e4cc3624c9681372f9a2545ee62faa341208f908d30ea5d151f073fe69d7"
     },
     {
       "id": "frontend-interviews-2019",
       "source": "library",
-      "sha256": "b93ad16defedcc13ca02f9fde499fb3c330880fe4751827b22a2e8dda99dd799"
+      "sha256": "0315b5320ba05485179e75205a65c4183182f1b53f45b7377b9aced8e12b0d62"
     },
     {
       "id": "human-debugging-ai",
@@ -45,22 +45,22 @@
     {
       "id": "javascript-prototype",
       "source": "library",
-      "sha256": "d07edebdd1594117facc714bd0d46fcb193142c12762f8db60cb73147be82b4f"
+      "sha256": "648205e05b1c5730d7e28f26d4a16329ab6fa142aa2adf2156178f55ac3cbe8e"
     },
     {
       "id": "local-ssl",
       "source": "library",
-      "sha256": "1aaa5dd5be91ccd94f729d7fb7abefea76cc96771572f6dfc93b0b5c44a3e4e8"
+      "sha256": "889a2bf3f0f3809768ea2d4622aa06dca5ad29af47a01845fc81e3853b17da63"
     },
     {
       "id": "luck-and-effort",
       "source": "library",
-      "sha256": "9a7f8ba3b6ba2d7c26ba7a782f9a367729d775ca6e2c7f0b5cc5dbdfd8dfb9be"
+      "sha256": "7e49ac6038e66ecc7d66124a43c1ec189e13f94c446458663bc321a4385e8eaa"
     },
     {
       "id": "mjml-responsive-email",
       "source": "library",
-      "sha256": "2ded9da303947ea3e6e39d5ad90f225027ba8ebf1218f37547958cc55e044553"
+      "sha256": "b315977117ecd24dbe02fe2fd043c09f056f2ef392c2ff5253c619b6f73c7bac"
     },
     {
       "id": "web-audio-00",
@@ -130,7 +130,7 @@
     {
       "id": "web-audio-13",
       "source": "library",
-      "sha256": "6b683c43a039a33d389074e4bf1e4070a30219292531ee6b93a9dc89d3582628"
+      "sha256": "c0ba91c2d431e0c48bbed743418fbce3b1295e575a2ae6527c8fc82f1a8fe14c"
     },
     {
       "id": "web-audio-14",
@@ -140,12 +140,12 @@
     {
       "id": "web-audio-15",
       "source": "library",
-      "sha256": "f4eedfc62c87bdfbb116531ab5fe81c0515ebdb851ead51a1394a957c1fcdfa2"
+      "sha256": "ca447644a8ebd273bd25a2f52107369a1ee56c6f0c2fcdbf151b0de096b88966"
     },
     {
       "id": "web-audio-16",
       "source": "library",
-      "sha256": "6f9629c5ccce16d4db707a00b3c6ba29d6cf8595edcb6ee0971b3ed3e1a5e745"
+      "sha256": "bfc19012f41341eceb6065270ff15886e240307ab10ebb52d98b3cc98a6d8edf"
     },
     {
       "id": "web-audio-17",
@@ -170,7 +170,7 @@
     {
       "id": "web-audio-21",
       "source": "library",
-      "sha256": "d68fb99e6ab35efbc9ebd264bf31ffcb8d7441e8c74326623ffab78a4f1056ae"
+      "sha256": "a13a62dade81bc120c1ba94bd705d3bf75a0b6482c73c5c1365996d219652b53"
     },
     {
       "id": "web-audio-22",
@@ -180,7 +180,7 @@
     {
       "id": "web-audio-23",
       "source": "library",
-      "sha256": "7081f0ff1fa715326690f6668d05a920d08ec5778bbfd0ac9a877ec6a47a8f9e"
+      "sha256": "731a735a7fc584b68f2aa6405086d7aa83edce8b2ed5bb02f2697fa6e28ec9bc"
     },
     {
       "id": "web-audio-24",
@@ -190,7 +190,7 @@
     {
       "id": "web-audio-25",
       "source": "library",
-      "sha256": "1604d0b89b10d5eeca2b2facc1b9bd1fedb765b89c0bf7b645b4e7641857133a"
+      "sha256": "8c044150b24abd422eb6805a518da3e5b12c8fd5284eb0a6e50867da4fae0fcc"
     },
     {
       "id": "web-audio-26",
@@ -210,7 +210,7 @@
     {
       "id": "web-audio-29",
       "source": "library",
-      "sha256": "a2c0b408b2da46ff75dd56acb1dfcb3f6065c1fbfdcf365426e496f3a7ecb3a6"
+      "sha256": "1aacf97601fba4cabf6ca41d517408483308b1f5c9ef5e5235dacb5f2a6fd844"
     },
     {
       "id": "web-audio-30",
@@ -220,7 +220,7 @@
     {
       "id": "web-performance",
       "source": "library",
-      "sha256": "cbec5f1ac46107ff84e9691113b9140f5eb58fe310946eb81b77fc0af171bd31"
+      "sha256": "ddf3d5ac838229e1a03d148801ddc821eef3e7a5fc17cb133b78cbaa02e24891"
     }
   ]
 }

@@ -6,6 +6,7 @@ import domino from '@mixmark-io/domino'
 import { digest, inspect, parser } from '../src/content.ts'
 import { figureCaptions } from '../src/figures.ts'
 import { commentsEnabled } from '../src/address.ts'
+import { legacyLinks } from '../src/legacy-links.ts'
 
 // Run after both builds. Keep article text and preview data out of CI diagnostics.
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8')
@@ -33,9 +34,17 @@ const allowed = [
 assert.ok(isDeepStrictEqual(actual.sort(), allowed.sort()), 'Unexpected post or media files')
 // Verify the reader sees every approved image before running JavaScript or playing a GIF.
 const posters = new Set()
+const relink = legacyLinks(posts.map(p => p.meta))
+const directory = domino.createDocument(read('dist/series/index.html'))
 let references = 0
 for (const { meta, body } of posts) {
   const doc = domino.createDocument(read('dist/posts/' + meta.slug + '/index.html'))
+  assert.ok(relink(body, meta) === body, 'Old cross-post link: ' + meta.id)
+  for (const a of doc.querySelectorAll('.prose a[href]')) {
+    const url = new URL(a.getAttribute('href'), 'https://blog.garyc.fyi')
+    assert.doesNotMatch(url.hostname, /(^|\.)like\.co$/)
+  }
+  if (meta.series) assert.ok(directory.getElementById(meta.series.key), 'Missing series anchor')
   const discussion = doc.querySelector('#discussion')
   assert.equal(Boolean(discussion), commentsEnabled)
   if (commentsEnabled) {

@@ -128,11 +128,12 @@ export function convertMedium(raw: string, config = legacy): Conversion | null {
       anchor.setAttribute('href', 'https://www.youtube.com/watch?v=' + video[1])
       anchor.textContent = '在 YouTube 觀看影片'
     } else if (src === 'https://button.like.co/in/embed/gary_chu/button/') {
-      anchor.setAttribute('href', 'https://like.co/gary_chu')
-      anchor.textContent = 'Gary 的 LikeCoin'
+      frame.remove()
+      changes.push('移除舊的贊助按鈕')
+      continue
     } else throw new Error('Unknown embed in ' + id)
     frame.replaceWith(anchor)
-    changes.push((video ? 'YouTube' : 'LikeCoin') + ' 改為一般連結')
+    changes.push('YouTube 改為一般連結')
   }
   for (const a of all(root, 'a[href="https://schaoss.github.io/wall-go/"]')) {
     a.setAttribute('href', 'https://wallgo.garyc.fyi/')

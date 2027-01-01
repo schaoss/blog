@@ -11,6 +11,7 @@ const {data,post}=Astro.props
 const {meta:m,body}=post
 const paths=new Map<string,string>()
 for(const {meta} of data.posts){
+  if(meta.slug===m.slug) continue
   for(const source of meta.sources) paths.set(source.url,'/posts/'+meta.slug+'/')
 }
 const {html,headings}=markdown(body,new Map(data.media),paths)

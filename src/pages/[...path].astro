@@ -18,7 +18,7 @@ const seo=data.pages.find(p=>p.id===post?.meta.id)
 const title=post?.meta.title??(route==='archive'?'所有文章':route==='series'?'系列文章':route==='works'?'作品':'Gary Chu')
 const description=post?.meta.summary??siteDescription
 const years=Array.from(new Set(posts.map(p=>p.meta.publishedAt.slice(0,4))))
-const collections=Object.entries(series).map(([key,s])=>({...s,items:posts.filter(p=>p.meta.series?.key===key).sort((a,b)=>a.meta.series!.order-b.meta.series!.order)})).filter(s=>s.items.length)
+const collections=Object.entries(series).map(([key,s])=>({key,...s,items:posts.filter(p=>p.meta.series?.key===key).sort((a,b)=>a.meta.series!.order-b.meta.series!.order)})).filter(s=>s.items.length)
 const works=Object.entries(projects).map(([key,w])=>({...w,items:posts.filter(p=>p.meta.projectIds.some(id=>key===id))})).filter(w=>w.items.length)
 const empty='還沒有公開的文章。'
 ---
@@ -47,7 +47,7 @@ const empty='還沒有公開的文章。'
   {route==='series'&&<section class="wrap list">
     <h1>{title}</h1>
     {collections.length===0&&<p>還沒有公開的系列。</p>}
-    {collections.map(s=><section><h2>{s.title}<span>{s.items.length} 篇</span></h2>
+    {collections.map(s=><section id={s.key}><h2>{s.title}<span>{s.items.length} 篇</span></h2>
       {s.items.map(({meta:m})=><a class="item" href={'/posts/'+m.slug+'/'}><span>{m.series?.label}</span>{m.title.replace(/^\d+\.?\s+/,'')}</a>)}
     </section>)}
   </section>}

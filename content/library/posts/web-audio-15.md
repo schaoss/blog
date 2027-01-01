@@ -34,29 +34,29 @@ demos: []
 
 在開始之前，讀者您需要準備好開發環境，並對 Javascript 的語法、特性有基礎的認識，才能透過 Javascript 對音樂資料做處理。
 
-- [基礎建設](https://ithelp.ithome.com.tw/articles/10202294)
+- [基礎建設](/posts/web-audio-01/)
 
 我們介紹了不少 Web Audio API 的功能，從最簡單基礎的使用範例，一路到自訂處理結點的函式。其中我認為最重要的應該是 **節點關係**，清楚了 Web Audio API 的模組化結點觀念，其他的 API 介紹再參考其他篇內容，或是自行 Google、翻文件即可。
 
-- [Web Audio API](https://ithelp.ithome.com.tw/articles/10202670)
-- [Web Audio API - 基本介紹](https://ithelp.ithome.com.tw/articles/10202670)
-- [Web Audio API - 節點關係](https://ithelp.ithome.com.tw/articles/10203026)
-- [Web Audio API - 立體音效](https://ithelp.ithome.com.tw/articles/10204012)
-- [Web Audio API - 3D 音源計算](https://ithelp.ithome.com.tw/articles/10204335)
-- [Web Audio API - 音源 Part.1](https://ithelp.ithome.com.tw/articles/10204660)
-- [Web Audio API - 音源 Part.2](https://ithelp.ithome.com.tw/articles/10204983)
-- [Web Audio API - 分析結點](https://ithelp.ithome.com.tw/articles/10205296)
-- [Web Audio API - 處理結點](https://ithelp.ithome.com.tw/articles/10206210)
+- [Web Audio API](/posts/web-audio-02/)
+- [Web Audio API - 基本介紹](/posts/web-audio-02/)
+- [Web Audio API - 節點關係](/posts/web-audio-03/)
+- [Web Audio API - 立體音效](/posts/web-audio-06/)
+- [Web Audio API - 3D 音源計算](/posts/web-audio-07/)
+- [Web Audio API - 音源 Part.1](/posts/web-audio-08/)
+- [Web Audio API - 音源 Part.2](/posts/web-audio-09/)
+- [Web Audio API - 分析結點](/posts/web-audio-10/)
+- [Web Audio API - 處理結點](/posts/web-audio-13/)
 
 ![第 10 篇的頻譜示範，聲音變化時，從左側低頻到右側高頻的藍色直條各自升降。](../media/fd6499a0ef193f13e555719c8409150ad30d994b29ad911358a207b6785a8d65.gif)
 
 我們也實作了一些有趣的小功能，透過假想的需求，從實際運用 Web Audio API 的各項功能特性，到深入底層的演算法實作，逐步完成這些功能。
 
-- [吉他定音器 Part.1](https://ithelp.ithome.com.tw/articles/10203302)
-- [吉他定音器 Part.2](https://ithelp.ithome.com.tw/articles/10203618)
-- [吉他調音器 Part.1](https://ithelp.ithome.com.tw/articles/10205612)
-- [吉他調音器 Part.2](https://ithelp.ithome.com.tw/articles/10205911)
-- [變聲器](https://ithelp.ithome.com.tw/articles/10206570)
+- [吉他定音器 Part.1](/posts/web-audio-04/)
+- [吉他定音器 Part.2](/posts/web-audio-05/)
+- [吉他調音器 Part.1](/posts/web-audio-11/)
+- [吉他調音器 Part.2](/posts/web-audio-12/)
+- [變聲器](/posts/web-audio-14/)
 
 當然，除了這些之外，Web Audio API 還有許多可玩又實用的功能例如：
 
