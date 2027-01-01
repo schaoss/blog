@@ -40,10 +40,11 @@ export async function measure(src: string, bytes: Buffer) {
   const { width, height } = await sharp(bytes).metadata()
   return { src, width, height }
 }
-function siteAssets() {
+function siteAssets(preview: boolean) {
   const dir = join(root, 'assets')
   assertDir(dir)
   const assets = ['base.css', 'site.css', 'mode.js', 'site.js']
+  if (!preview) assets.push('analytics.js')
   function group(files: string[]) {
     const found = files.filter((file) => existsSync(join(dir, file)))
     if (!found.length) return false
@@ -101,7 +102,7 @@ export async function generate(input: Snapshot) {
   const snapshot = join(cache, library ? 'library.json' : proof ? 'proof.json' : 'site.json')
   const outDir = library ? join(cache, 'library') : join(base, proof ? '.proof' : preview ? '.preview' : 'dist')
   if (existsSync(outDir)) assertDir(outDir)
-  const { assets, artwork } = siteAssets()
+  const { assets, artwork } = siteAssets(preview)
   const data: Data = { ...input, ...artwork }
   const tmp = snapshot + '.' + process.pid
   writeFileSync(tmp, json(data), { mode: 0o600, flag: 'wx' })
