@@ -2,6 +2,8 @@
 
 以 Astro 產生靜態部落格。正式網址集中在 `src/address.ts`，網站名稱與發行清單由 `content/release.json` 指定。首頁提供 WebSite 結構化資料，文章使用 BlogPosting。
 
+留言系統 · Powered by [Waline](https://waline.js.org/)
+
 ## 本機建置
 
 使用 Node.js 24.13 以上版本，在專案根目錄執行下列指令。
@@ -15,6 +17,12 @@ npm run build
 ```
 
 建置結果在 `dist/`。沒有核准文章時，站內搜尋、RSS 和文章清單都會是空的。建置不會部署網站。`doc/` 是早期文件，不會被建置成網頁。
+
+## 文章留言
+
+正式文章展開留言後才會讀取 Waline，送出前才載入 Turnstile。以文章的正式路徑（含尾斜線）區隔討論，修改 slug 前需先處理既有留言的對應。讀者免登入、暱稱選填，留言與回覆均須站長核准才公開。管理後台與資料庫由獨立服務維護。
+
+將 `src/address.ts` 的 `commentsEnabled` 設為 `false` 後重新建置發布，即可關閉前端入口並保留留言。版本回復時仍須維持後端預審。建置完成後執行 `node tests/comments.mjs`，以本機瀏覽器和攔截的模擬回應驗證互動，不會送出真實留言。
 
 ## 自動驗證
 

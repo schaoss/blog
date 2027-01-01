@@ -1,6 +1,23 @@
 ;(() => {
   const $ = (selector) => document.querySelector(selector)
   const root = document.documentElement
+  const chat = $('#discussion')
+  if (chat && !root.dataset.preview && location.origin === chat.dataset.site &&
+      location.pathname === chat.dataset.path) {
+    const open = $('#open-chat')
+    chat.hidden = false
+    open.onclick = async () => {
+      open.disabled = true
+      try {
+        const { start } = await import('/assets/comments.js')
+        start(chat)
+      } catch {
+        open.textContent = '重試載入留言'
+      } finally {
+        open.disabled = false
+      }
+    }
+  }
   const os = matchMedia('(prefers-color-scheme: dark)')
   const theme = $('#theme')
   const dark = () => (root.dataset.garyMode ? root.dataset.garyMode === 'dark' : os.matches)

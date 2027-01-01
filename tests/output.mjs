@@ -5,6 +5,7 @@ import { isDeepStrictEqual } from 'node:util'
 import domino from '@mixmark-io/domino'
 import { digest, inspect, parser } from '../src/content.ts'
 import { figureCaptions } from '../src/figures.ts'
+import { commentsEnabled } from '../src/address.ts'
 
 // Run after both builds. Keep article text and preview data out of CI diagnostics.
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8')
@@ -35,6 +36,14 @@ const posters = new Set()
 let references = 0
 for (const { meta, body } of posts) {
   const doc = domino.createDocument(read('dist/posts/' + meta.slug + '/index.html'))
+  const discussion = doc.querySelector('#discussion')
+  assert.equal(Boolean(discussion), commentsEnabled)
+  if (commentsEnabled) {
+    assert.equal(discussion.getAttribute('data-path'), '/posts/' + meta.slug + '/')
+    assert.equal(discussion.getAttribute('data-site'), 'https://blog.garyc.fyi')
+    assert.ok(doc.querySelector('link[href="/assets/comments.css"]'))
+    assert.equal(doc.querySelector('script[src*="turnstile"]'), null)
+  }
   const expectedImages = inspect(body).images
   const rendered = Array.from(doc.querySelectorAll('.prose img'))
   assert.equal(rendered.length, expectedImages.length, 'Missing article image: ' + meta.id)
