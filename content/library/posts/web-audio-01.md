@@ -30,7 +30,7 @@ demos: []
 
 ### 開始之前
 
-筆者預期讀者您已經準備好 [Node.js](https://nodejs.org) 及 套件管理工具 (npm / yarn)，並能理解 [ES6](https://eyesofkids.gitbooks.io/javascript-start-from-es6) 的語法。而 [Vue](https://vuejs.org/) 相關的語法，由於本文主軸不在這邊，且大部分不太影響閱讀，筆者不會刻意介紹。
+筆者預期讀者您已經準備好 [Node.js](https://nodejs.org) 及 套件管理工具 (npm / yarn)，並能理解 [ES6](https://eddy-chang.gitbook.io/javascript-start-from-es6) 的語法。而 [Vue](https://vuejs.org/) 相關的語法，由於本文主軸不在這邊，且大部分不太影響閱讀，筆者不會刻意介紹。
 
 ### Vue
 
