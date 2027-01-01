@@ -66,7 +66,12 @@ const nav=[['/archive/','文章'],['/series/','系列'],['/works/','作品']]
   {!preview&&<section id="privacy" popover="auto" aria-labelledby="privacy-title">
     <h2 id="privacy-title">瀏覽資料與隱私</h2>
     <p>我使用 <a href="https://developers.cloudflare.com/web-analytics/" rel="noreferrer">Cloudflare Web Analytics</a> 了解文章瀏覽量和載入速度。瀏覽器會將頁面網址、來源頁面和載入時間等資訊傳給 Cloudflare。這項統計不使用追蹤 Cookie。</p>
-    <p>搜尋文章只在你的瀏覽器內進行。深淺色和頭像偏好也保存在此裝置上。</p>
+    <p>搜尋文章只在你的瀏覽器內進行。深淺色、頭像和分析偏好保存在此裝置上。</p>
+    <label id="analytics-choice" hidden>
+      <input type="checkbox" autocomplete="off" />
+      同意使用 Google Analytics 分析瀏覽行為
+    </label>
+    <p>勾選後才會載入 Google Analytics，使用 Cookie 統計文章瀏覽與流量來源。隨時可以取消勾選。</p>
     <button type="button" popovertarget="privacy" popovertargetaction="hide">關閉</button>
   </section>}
   <dialog id="finder" aria-label="搜尋文章">

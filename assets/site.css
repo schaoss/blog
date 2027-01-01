@@ -428,6 +428,19 @@ button:hover {
 #privacy button {
   min-height: 2.75rem;
 }
+#analytics-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+#analytics-choice input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--accent);
+}
 .list {
   max-width: 48rem;
 }

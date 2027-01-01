@@ -68,8 +68,10 @@ try {
   run()
   const homepage = domino.createDocument(read('index.html'))
   const policy = read('_headers')
-  assert.ok(policy.includes("script-src 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/;"))
-  assert.ok(policy.includes("connect-src 'self' https://cloudflareinsights.com/cdn-cgi/rum;"))
+  assert.ok(policy.includes("script-src 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/ https://www.googletagmanager.com/gtag/js;"))
+  assert.ok(policy.includes("connect-src 'self' https://cloudflareinsights.com/cdn-cgi/rum https://www.google-analytics.com/g/collect https://region1.google-analytics.com/g/collect;"))
+  assert.ok(homepage.querySelector('#privacy label[hidden] input[type="checkbox"]:not([checked])'))
+  assert.equal(homepage.querySelector('script[src*="googletagmanager"]'), null)
   assert.ok(homepage.querySelector('footer [popovertarget="privacy"]'))
   assert.ok(homepage.querySelector('#privacy').textContent.includes('Cloudflare Web Analytics'))
   // The deferred loader can see any beacon injected by the edge before adding a fallback.
