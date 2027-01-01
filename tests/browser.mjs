@@ -50,6 +50,10 @@ try {
   assert.equal(home.status(), 200)
   assert.match(home.headers()['x-robots-tag'], /noindex/)
   assert.match(home.headers()['cache-control'], /no-store/)
+  assert.match(home.headers()['content-security-policy'], /script-src 'self';/)
+  assert.match(home.headers()['content-security-policy'], /connect-src 'self';/)
+  assert.doesNotMatch(home.headers()['content-security-policy'], /cloudflareinsights|google/)
+  assert.equal(await page.locator('script[src*="analytics"]').count(), 0)
   await check('home')
   async function checkIcons(mode) {
     const selected = await page

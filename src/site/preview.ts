@@ -114,6 +114,8 @@ const types: Record<string, string> = {
 }
 export function server(files: Map<string, Buffer>, port: number) {
   const policies = headers
+    // Private previews must never inherit the public site's analytics permissions.
+    .replace(/(script-src|connect-src) 'self'[^;]*/g, "$1 'self'")
     .trim()
     .split('\n')
     .slice(1)

@@ -395,6 +395,39 @@ button:hover {
 .end a:last-child {
   margin-left: auto;
 }
+.end button {
+  font: inherit;
+  min-height: 2.75rem;
+}
+#privacy {
+  width: min(90%, 30rem);
+  max-height: 80svh;
+  margin: auto;
+  padding: 1.5rem;
+  border: var(--line);
+  border-radius: var(--gary-radius-panel);
+  background: var(--gary-paper);
+  color: var(--gary-ink);
+  line-height: 1.8;
+}
+#privacy::backdrop {
+  background: var(--gary-backdrop);
+}
+#privacy h2 {
+  font-size: 1.2rem;
+}
+#privacy p {
+  margin-block: 1rem;
+}
+#privacy a,
+#privacy button {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+#privacy button {
+  min-height: 2.75rem;
+}
 .list {
   max-width: 48rem;
 }
