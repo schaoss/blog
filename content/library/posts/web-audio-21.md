@@ -33,7 +33,7 @@ demos:
 
 ### Sequencer
 
-音序機，顧名思義，就是能夠把聲音依照使用者想要的順序，依序播放出來的機器。在這趟旅程 [第二天](https://ithelp.ithome.com.tw/articles/10202670) 的 [Google Doodle 範例](https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html)，我們就已經看過音序機囉～在 [Tone.js 的範例 Demo](https://tonejs.github.io/demos) 中，也非常多這類的創作應用。另外，[去年的鐵人 **vibertthio**](https://ithelp.ithome.com.tw/users/20107828/ironman/1552) 也製作過相當精彩的作品 - [Beact](https://beact.herokuapp.com/)，大家也不仿嘗試看看。
+音序機，顧名思義，就是能夠把聲音依照使用者想要的順序，依序播放出來的機器。在這趟旅程 [第二天](/posts/web-audio-02/) 的 [Google Doodle 範例](https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html)，我們就已經看過音序機囉～在 [Tone.js 的範例 Demo](https://tonejs.github.io/demos) 中，也非常多這類的創作應用。另外，[去年的鐵人 **vibertthio**](https://ithelp.ithome.com.tw/users/20107828/ironman/1552) 也製作過相當精彩的作品 - [Beact](https://beact.herokuapp.com/)，大家也不仿嘗試看看。
 
 ![節奏遊戲示意，紫色網格中的亮格標示不同拍點，直線標示目前的位置。](../media/c68b14428b7c66fd74a3364199206817541cf0253153aa07eb28fb5f36f9be5d.png)
 

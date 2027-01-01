@@ -111,5 +111,3 @@ $ nginx -s stop
 > _嫌麻煩也可以註冊成 Windows 的服務，透過服務開關。_
 
 以上就是這次的自簽設定分享啦，內文有錯誤或不清楚的地方，也歡迎各路高手補充囉。
-
-[Gary 的 LikeCoin](https://like.co/gary_chu)

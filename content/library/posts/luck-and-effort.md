@@ -56,5 +56,3 @@ L 很幸運，因為她真實的付出了努力。
 希望大家都願意努力去得到自己的幸運。
 
 ![暗色山脊和雲海上方，滿天星光中劃過一道細長的亮線。](../media/e4cc25e8ecbfec1f915999373c7ce731838ef841d610a45132f5276ce9fd1e6d.jpg)
-
-[Gary 的 LikeCoin](https://like.co/gary_chu)

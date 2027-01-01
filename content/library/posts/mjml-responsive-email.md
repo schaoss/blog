@@ -251,8 +251,6 @@ export const htmlGenerator = (filename, data) => {
 
 以上大致紀錄了我與 Table 排版的對抗過程，並稍微介紹 MJML 的特色，最後提供了簡易的應用實例，希望能幫助到同為 Email 排版所苦的讀者們。如果文中有任何錯誤或不清楚的地方，都歡迎你提出一起教學相長；若你認為本文有幫助到你，也請不要吝嗇你的掌聲～
 
-[Gary 的 LikeCoin](https://like.co/gary_chu)
-
 ### 參考資料
 
 -   [從頭開始構建一個 HTML Email 模板](https://webdesign.tutsplus.com/zh-hant/articles/build-an-html-email-template-from-scratch--webdesign-12770)

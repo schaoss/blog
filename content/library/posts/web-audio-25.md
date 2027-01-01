@@ -26,7 +26,7 @@ projectIds:
 demos: []
 ---
 
-[昨天](https://ithelp.ithome.com.tw/articles/10208927) 我們一起認識了 Scribbletune 這個有趣的套件，如果你還沒看過昨天的文章，可以先去看完再回來喔～
+[昨天](/posts/web-audio-24/) 我們一起認識了 Scribbletune 這個有趣的套件，如果你還沒看過昨天的文章，可以先去看完再回來喔～
 
 參考一下昨天最後使用的範例：
 

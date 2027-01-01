@@ -273,5 +273,3 @@ content.addEventListener('click', capturingHandler, true)
 -   [MDN: DOM (Document Object Model)](https://developer.mozilla.org/zh-TW/docs/Web/API/Document_Object_Model)
 -   [MDN: Event​Target​.add​Event​Listener()](https://developer.mozilla.org/zh-TW/docs/Web/API/EventTarget/addEventListener)
 -   [DOM 的事件傳遞機制：捕獲與冒泡](http://huli.logdown.com/posts/2223612-dom-event-capture-and-propagation)
-
-[Gary 的 LikeCoin](https://like.co/gary_chu)

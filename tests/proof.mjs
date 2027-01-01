@@ -24,6 +24,13 @@ for (const entry of index) {
   assert.match(entry.url, /^\/posts\/frontend-30-(?:\d\d|summary)\/$/)
   const row = rows.find((r) => entry.url === '/posts/' + r.id + '/')
   const doc = domino.createDocument(await (await load(entry.url)).text())
+  for (const link of doc.querySelectorAll('.prose a[href]')) {
+    const href = link.getAttribute('href')
+    const url = new URL(href, origin + entry.url)
+    assert.doesNotMatch(url.hostname, /(^|\.)like\.co$/)
+    if (url.origin === origin && url.pathname.startsWith('/posts/'))
+      assert.ok(index.some(other => other.url === url.pathname), 'Missing proof destination')
+  }
   const labels = Array.from(doc.querySelectorAll('.prose figure > figcaption'))
   const omitted = doc.querySelectorAll('.prose .omitted')
   assert.equal(doc.querySelector('link[rel=canonical], script[type="application/ld+json"]'), null)

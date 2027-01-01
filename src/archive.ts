@@ -18,6 +18,7 @@ import { ledger, replay } from './errata.ts'
 import { reviewed, replayReviews } from './review.ts'
 import { proofDraft, proofReviews, replayProofs } from './proof.ts'
 import { convertAudio, convertMedium, type Conversion } from './convert.ts'
+import { legacyLinks } from './legacy-links.ts'
 
 export const root = realpathSync(join(import.meta.dirname, '..'))
 export const archiveDir = join(dirname(root), 'blog-private')
@@ -109,7 +110,7 @@ function checklist(items: Item[]) {
   return lines.join('\n') + '\n'
 }
 export function compileArchive(mediumExport: string, audioRepo: string) {
-  const items: Item[] = []
+  const imports: Conversion[] = []
   const skipped: { file: string; hash: string }[] = []
   const posts = join(mediumExport, 'posts')
   const audio = join(audioRepo, 'iron-man-30-days')
@@ -118,16 +119,18 @@ export function compileArchive(mediumExport: string, audioRepo: string) {
     .filter((n) => /^\d{4}-\d\d-\d\d_.*\.html$/.test(n))) {
     const raw = readRegular(join(posts, file))
     const post = convertMedium(raw)
-    if (post) items.push(inventory(post))
+    if (post) imports.push(post)
     else skipped.push({ file, hash: digest(raw) })
   }
   for (const file of readdirSync(audio)
     .sort()
     .filter((n) => /^\d\d-.*\.md$/.test(n))) {
-    items.push(inventory(convertAudio(readRegular(join(audio, file)), file.slice(0, 2))))
+    imports.push(convertAudio(readRegular(join(audio, file)), file.slice(0, 2)))
   }
-  const metas = items.map((i) => i.meta)
+  const metas = imports.map((i) => i.meta)
   assertUnique(metas)
+  const relink = legacyLinks(metas)
+  const items = imports.map((post) => inventory({ ...post, body: relink(post.body, post.meta) }))
   const rows = items.map((i) => i.row)
   const totals = {
     articles: items.length,

@@ -36,7 +36,7 @@ demos:
 
 一格一格點實在太慢了，還是來仿照前人的智慧，寫個點擊拖曳觸發吧～
 
-先前在 [Web Audio API - 3D 音源計算](https://ithelp.ithome.com.tw/articles/10204335) 中，我們也做了一次點擊拖曳事件，不同的是這次要把 function 註冊在 `onMouseEnter` 事件上，當滑鼠移動時才不會連續觸發：
+先前在 [Web Audio API - 3D 音源計算](/posts/web-audio-07/) 中，我們也做了一次點擊拖曳事件，不同的是這次要把 function 註冊在 `onMouseEnter` 事件上，當滑鼠移動時才不會連續觸發：
 
 ```javascript lineStart=1
 mousedown() {

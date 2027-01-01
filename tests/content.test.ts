@@ -17,6 +17,7 @@ import { readRelease, release } from '../src/release.ts'
 import { variants, imageType } from '../src/media.ts'
 import { saveArchive } from '../src/archive.ts'
 import { convertAudio, convertMedium } from '../src/convert.ts'
+import { legacyLinks } from '../src/legacy-links.ts'
 
 const base = article.parse({
   version: 1,
@@ -105,6 +106,9 @@ test('a promotion must match exactly, and trailing text and attribution survive'
     '</section><a href="https://medium.com/p/abcd"><time class="dt-published" datetime="2020-08-22T17:00:00.000Z"></time></a>'
   const convert = (s: string) => convertMedium(s, config)!
   const x = convert(html)
+  const button = '<iframe src="https://button.like.co/in/embed/gary_chu/button/"></iframe>'
+  assert.equal(convert(html.replace(ad, button + ad)).body, x.body)
+  assert.throws(() => convert(html.replace(ad, '<iframe src="https://example.org/"></iframe>' + ad)), /Unknown embed/)
   assert.equal(x.meta.publishedAt, ref.publishedAt)
   assert.equal(x.meta.sources[1].publishedAt, '2020-08-23')
   assert.ok(x.body.includes(': *圖說*與[署名](https://example.org/)'))
@@ -172,6 +176,42 @@ test('unlisted drafts are absent everywhere, including navigation, works and RSS
   const removed = release({ ...settings, approved: [] }, files)
   assert.doesNotMatch(JSON.stringify(removed), /lesson-|secret-draft|webaudio/)
   assert.deepEqual(removed.catalog.collections, [])
+})
+
+test('source IDs relink citations without touching code, unrelated hosts, credits or private targets', () => {
+  const post = audio('01')
+  const remote = post.sources[0].url
+  const proof = (label: string, id: string) => ({
+    ...base, slug: 'sample-' + label, series: lookup('frontend-30', label).series,
+    sources: [lookup('frontend-30', label).source, {
+      ...post.sources[0], platform: 'medium' as const, url: 'https://medium.com/p/' + id, sourceId: id,
+    }],
+  })
+  const two = proof('02', 'a23456789abc')
+  const three = proof('03', 'b23456789abc')
+  const twenty = proof('20', 'c23456789abc')
+  const cache = proof('23', 'd23456789abc')
+  const fix = legacyLinks([base, post, two, three, twenty, cache])
+  const link = '[課程](' + remote + ')'
+  assert.equal(fix(link, base), '[課程](/posts/lesson-01/)')
+  assert.equal(fix(link, post), link)
+  assert.equal(fix(link, two), '[課程](https://blog.garyc.fyi/posts/lesson-01/)')
+  const keep = ['`' + link + '`', '~~~\n' + link + '\n~~~', '[來源](' + remote + '#section)',
+    '[其他](https://example.org/p/a23456789abc)', '[未公開](' + two.sources[1].url + ')'].join('\n\n')
+  assert.equal(fix(keep, base), keep)
+  const tracked = 'https://medium.com/schaoss-blog/old-a23456789abc?source=old'
+  const pair = '[03. [CSS] Reflow](' + tracked + ') [另篇](' + tracked + ' "' + tracked + '")'
+  const expected = '[03. [CSS] Reflow](/posts/sample-03/) [另篇](/posts/sample-02/)'
+  assert.equal(fix(pair, twenty), expected)
+  assert.equal(fix(expected, twenty), expected)
+  assert.equal(fix('[先前](' + cache.sources[0].url + ')', cache), '[先前](/posts/sample-20/)')
+})
+
+test('series links require an anchor in the released collection', () => {
+  const url = 'https://blog.garyc.fyi/series/#web-audio'
+  assert.throws(() => check(base, '[課程](' + url + ')'), /Unknown local destination/)
+  assert.doesNotThrow(() => check(audio('01'), '[課程](' + url + ')'))
+  assert.throws(() => check(audio('01'), '[其他](/series/#other)'), /Unknown local destination/)
 })
 
 test('revision invalidates approval and flags cannot be bypassed by listing', () => {

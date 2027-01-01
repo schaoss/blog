@@ -29,7 +29,9 @@ const schema = z.strictObject({
   })),
 })
 
-function validatePost({ meta: m, body }: Post, confirmed: boolean, slugs: Set<string>, today: string) {
+function validatePost(
+  { meta: m, body }: Post, confirmed: boolean, slugs: Set<string>, seriesUrls: Set<string>, today: string,
+) {
   checkCatalog(m)
   if (m.status !== 'published' || m.rights !== 'cleared' || m.media !== 'cleared')
     throw new Error('Not cleared: ' + m.id)
@@ -49,7 +51,7 @@ function validatePost({ meta: m, body }: Post, confirmed: boolean, slugs: Set<st
       const slug = target.pathname.match(/^\/posts\/([a-z0-9-]+)\/$/)?.[1]
       if (
         target.origin !== siteOrigin ||
-        (target.pathname !== '/' && (!slug || !slugs.has(slug)))
+        (target.pathname !== '/' && !seriesUrls.has(target.href) && (!slug || !slugs.has(slug)))
       )
         throw new Error('Unknown local destination: ' + m.id)
     }
@@ -77,10 +79,11 @@ export function release(
   const metas = selected.map((p) => p.meta)
   assertUnique(metas)
   const slugs = new Set(metas.map((m) => m.slug))
+  const seriesUrls = new Set(metas.flatMap((m) => m.series ? [siteOrigin + '/series/#' + m.series.key] : []))
   const mediaSources = { library: new Set<string>(), direct: new Set<string>() }
   for (const [i, post] of selected.entries()) {
     const files = mediaSources[approved[i].source ?? 'direct']
-    for (const file of validatePost(post, frontendReprintConfirmed, slugs, today)) files.add(file)
+    for (const file of validatePost(post, frontendReprintConfirmed, slugs, seriesUrls, today)) files.add(file)
   }
   const assets = [...new Set([...mediaSources.direct, ...mediaSources.library])].sort()
   const posts = selected.toSorted(
