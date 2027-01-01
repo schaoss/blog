@@ -19,6 +19,8 @@
     "build": "node src/site/build.ts",
     "preview:private": "node src/site/preview.ts",
     "preview:proof": "node src/site/preview.ts --proof",
+    "preview:library": "node src/site/library.ts --serve",
+    "check:library": "node src/site/library.ts",
     "check:ui": "node tests/browser.mjs",
     "check:proof": "node tests/proof.mjs",
     "check:site": "node tests/site.mjs",

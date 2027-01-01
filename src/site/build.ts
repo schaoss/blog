@@ -24,7 +24,11 @@ type Snapshot = {
   posts: Post[]
   pages: Seo
   media: Array<[string, MediaEntry]>
-} & ({ preview: false; proof?: never } | { preview: true; proof?: boolean })
+} & (
+  | { preview: false; proof?: never; library?: never }
+  | { preview: true; proof?: boolean; library?: never }
+  | { preview: true; proof?: never; library: true }
+)
 export type Data = Snapshot & {
   wordmark: string
   favicons: boolean
@@ -78,11 +82,11 @@ function validateProof(input: Snapshot) {
 
 export async function generate(input: Snapshot) {
   // Make the data source and output path an inseparable pair. Never use environment flags to switch them.
-  const { preview, posts, proof = false } = input
-  const base = preview ? archiveDir : root
+  const { preview, posts, proof = false, library = false } = input
+  const base = preview && !library ? archiveDir : root
   assertDir(base)
   if (
-    (proof && !preview) ||
+    (proof && !preview) || (library && (!preview || proof)) ||
     posts.some((p) =>
       preview
         ? p.meta.status !== 'draft' || (p.meta.series?.key === 'frontend-30') !== proof
@@ -94,8 +98,8 @@ export async function generate(input: Snapshot) {
   const cache = join(base, '.cache')
   if (!existsSync(cache)) mkdirSync(cache, { mode: 0o700 })
   assertDir(cache)
-  const snapshot = join(cache, proof ? 'proof.json' : 'site.json')
-  const outDir = join(base, proof ? '.proof' : preview ? '.preview' : 'dist')
+  const snapshot = join(cache, library ? 'library.json' : proof ? 'proof.json' : 'site.json')
+  const outDir = library ? join(cache, 'library') : join(base, proof ? '.proof' : preview ? '.preview' : 'dist')
   if (existsSync(outDir)) assertDir(outDir)
   const { assets, artwork } = siteAssets()
   const data: Data = { ...input, ...artwork }

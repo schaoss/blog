@@ -81,6 +81,10 @@ export async function preview(proof = false) {
     preview: true,
     proof,
   })
+  return previewFiles(dir, files)
+}
+
+export function previewFiles(dir: string, files: Map<string, Buffer>) {
   assertDir(dir)
   for (const item of readdirSync(dir, { recursive: true, withFileTypes: true })) {
     if (!item.isFile()) continue

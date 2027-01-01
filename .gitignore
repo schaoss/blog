@@ -15,6 +15,13 @@ medium-export-*/
 # Track only reviewed sources and site artwork. Release inputs stay local.
 /content/*
 !/content/release.json
+!/content/library/
+/content/library/*
+!/content/library/posts/
+!/content/library/media/
+/content/library/posts/*
+!/content/library/posts/*.md
+/content/library/media/*
 /data/*
 !/data/_headers
 /assets/*
@@ -50,3 +57,8 @@ medium-export-*/
 !/assets/thumb-mail.svg
 !/assets/thumb-people.svg
 !/assets/thumb-sound.svg
+
+!/content/library/media/*.png
+!/content/library/media/*.jpg
+!/content/library/media/*.gif
+!/content/library/media/*.webp
