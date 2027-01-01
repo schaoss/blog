@@ -5,9 +5,9 @@ slug: mjml-responsive-email
 title: 透過 MJML 快速完成 RWD Email 排版
 summary: 才寫完「別再用 Table 排版」，工作就派來訂單通知信。這篇記錄我怎麼用 MJML 切響應式版面，再用 Handlebars 帶入資料、預覽結果。
 publishedAt: 2020-04-08
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Front End Development
   - Email

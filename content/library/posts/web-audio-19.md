@@ -5,9 +5,9 @@ slug: web-audio-19
 title: 19. Tone.js - 合成器
 summary: 同一個音為什麼能像敲鼓，也能像按住琴鍵？從 ADSR 振幅包絡談到取樣與複音合成。
 publishedAt: 2018-11-04
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

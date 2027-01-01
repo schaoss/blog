@@ -5,9 +5,9 @@ slug: web-audio-03
 title: 03. Web Audio API - 節點關係
 summary: 三個音源能共用一個效果器嗎？沿著 AudioContext 裡的訊號流向讀懂節點，動手把濾波器接進昨天的振盪器。
 publishedAt: 2018-10-19
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

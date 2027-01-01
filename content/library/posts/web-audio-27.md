@@ -5,9 +5,9 @@ slug: web-audio-27
 title: 27. Wavesurfer.js
 summary: 把音檔畫成能看見播放進度的波形，接上時間軸和縮圖外掛，再處理打包後的音檔路徑。
 publishedAt: 2018-11-12
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

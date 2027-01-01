@@ -5,9 +5,9 @@ slug: web-audio-07
 title: 07. Web Audio API - 3D 音源計算
 summary: 把音源和聽者各畫成一個圓點。認識音源的方向與距離衰減後，拖曳任一圓點，聽聽左右和遠近的差別。
 publishedAt: 2018-10-23
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

@@ -6,9 +6,9 @@ title: Javascript 是個真正的「物件」導向程式語言
 subtitle: 我不是針對你，我是說在座的各位，都是物件。
 summary: 替 Person 的原型加上一個屬性，為什麼早已建立的物件也讀得到？從 JavaScript 的型別一路追到原型鏈，再回頭看 class。
 publishedAt: 2019-05-30
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - JavaScript
   - Front End Development

@@ -5,9 +5,9 @@ slug: frontend-interviews-2019
 title: 2019 前端工程師面試心得
 summary: 2019 年帶職找工作，我跑了四場前端面試和兩場教學面試。一次手寫 CSS 的挫敗，讓我重新想過自己的實力，也想清楚下一份工作要挑什麼。
 publishedAt: 2019-07-10
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Blog
   - Work

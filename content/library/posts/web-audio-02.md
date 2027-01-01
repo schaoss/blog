@@ -5,9 +5,9 @@ slug: web-audio-02
 title: 02. Web Audio API
 summary: 播放音檔有 audio 標籤，那要怎麼憑空生出一個音？用振盪器和增益節點做出 440 Hz 的 A4，再用按鈕切換聲音。
 publishedAt: 2018-10-18
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

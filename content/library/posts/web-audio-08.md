@@ -5,9 +5,9 @@ slug: web-audio-08
 title: 08. Web Audio API - 音源 Part.1
 summary: 想把振盪器換成一段現成的音檔？把網頁播放器接進 Web Audio，再處理兩種音源來回切換時的節點重用問題。
 publishedAt: 2018-10-24
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

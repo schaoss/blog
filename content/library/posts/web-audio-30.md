@@ -5,9 +5,9 @@ slug: web-audio-30
 title: 30. 結語
 summary: 從擔心忘了發文，到做音序機做得忘了寫文章。回頭看這三十天，才發現自己有多喜歡玩音樂。
 publishedAt: 2018-11-14
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

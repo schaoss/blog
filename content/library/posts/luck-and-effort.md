@@ -5,9 +5,9 @@ slug: luck-and-effort
 title: 你的幸運來自你的努力
 summary: 帶過的新人拿到更好的工作，說自己真幸運。我想起她下班後花的時間，也回頭想想，遇到機會時，我們能替自己準備些什麼？
 publishedAt: 2019-05-12
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Lucky
   - Bebetter

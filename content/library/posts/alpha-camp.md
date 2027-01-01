@@ -6,9 +6,9 @@ title: ALPHA Camp 課程助教心得
 subtitle: Gary — 與學生共同前行
 summary: 第一次在線上回覆學生，我連語氣都要找同事確認。兩個月裡，從批改作業到修改教案，助教這份工作也考了我一次基本功。
 publishedAt: 2019-09-09
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Teaching
   - Bootcamp

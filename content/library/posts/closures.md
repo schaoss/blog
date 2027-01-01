@@ -5,9 +5,9 @@ slug: closures
 title: 你一直在用，但從沒搞懂的閉包
 summary: 外層函式都跑完了，內層函式為什麼還記得它的變數？從加法、圖片預載到計時器，看看哪些值被留了下來。
 publishedAt: 2019-05-25
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - JavaScript
   - Closure

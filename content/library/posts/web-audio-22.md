@@ -5,9 +5,9 @@ slug: web-audio-22
 title: 22. 音序機 Part.2
 summary: 為鼓機加上隨機編排和速度控制，讓時間軸跟著節拍亮起來，最後再切到旋律軌一起玩。
 publishedAt: 2018-11-07
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

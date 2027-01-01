@@ -1,5 +1,226 @@
 {
   "siteName": "GC GroupChat",
   "frontendReprintConfirmed": false,
-  "approved": []
+  "approved": [
+    {
+      "id": "ai-coding-workflow",
+      "source": "library",
+      "sha256": "a06008d81af2732aedb700871db2a18418c021bf89159dea754589b673d536f9"
+    },
+    {
+      "id": "alpha-camp",
+      "source": "library",
+      "sha256": "feacbd8edf6ef85467f10b3ece06cf57d69f58fdd78eef747f978b083b627133"
+    },
+    {
+      "id": "apply-bind-call",
+      "source": "library",
+      "sha256": "9d20da7b4f86c94d2091c1ea21a97bcf542d8a59df7ee1661fc8010900c2aa7f"
+    },
+    {
+      "id": "closures",
+      "source": "library",
+      "sha256": "f1c92c1bc5eb6c3a1ac161d728d824ed42a6195df38b3bbdf3758495fb300f0a"
+    },
+    {
+      "id": "codewars",
+      "source": "library",
+      "sha256": "48c333a0bb6e28f80b8b815ec2cbc33f832238e908dcefa8f257c891a895110e"
+    },
+    {
+      "id": "dom-events",
+      "source": "library",
+      "sha256": "55b2508c692cdcaf92595e51d259773bf2179de6802885dbd66b421b7d08c436"
+    },
+    {
+      "id": "frontend-interviews-2019",
+      "source": "library",
+      "sha256": "649c5e9a3b27cec117dbedfde1509d7e5090712f50942a3837e2fa2a7f8048d3"
+    },
+    {
+      "id": "human-debugging-ai",
+      "source": "library",
+      "sha256": "eb90689456b9f4265d84f22bacb3b60137061b312831539ecca754c4d62d9489"
+    },
+    {
+      "id": "javascript-prototype",
+      "source": "library",
+      "sha256": "082399c67cb2c4f36b0a92428f510a9d774e47447eec848dbc560dd7f23fb8e2"
+    },
+    {
+      "id": "local-ssl",
+      "source": "library",
+      "sha256": "a316f9199b88ee16d40221870d34799e97c0c9f0fea8e95b93f5eb4faf4ed438"
+    },
+    {
+      "id": "luck-and-effort",
+      "source": "library",
+      "sha256": "b91cb1492ec203c4a81b8139ae54b0d47da74cca80b2203216d4d1645c3dd554"
+    },
+    {
+      "id": "mjml-responsive-email",
+      "source": "library",
+      "sha256": "f9e7b0aa33eeb499a1a77bc4b271e279e3569ae4f46e03ce8725ea5c10a46bcb"
+    },
+    {
+      "id": "web-audio-00",
+      "source": "library",
+      "sha256": "2df01f004503c6eae1698c03a2e92ae0d9aadd6600112dd2a2c283b3985ee6e6"
+    },
+    {
+      "id": "web-audio-01",
+      "source": "library",
+      "sha256": "8c1758a3d2e9e94540c12730d304ac0b5a726d5253dc5dbe4ab679a5aff91042"
+    },
+    {
+      "id": "web-audio-02",
+      "source": "library",
+      "sha256": "b2509c5b11a29c848977b3251316bb794762605395ac24b4bc60cff5899810b5"
+    },
+    {
+      "id": "web-audio-03",
+      "source": "library",
+      "sha256": "7b61f15405ad7bfcc3c08be3d092102740e8bd6813e55ad564c181c0939043d3"
+    },
+    {
+      "id": "web-audio-04",
+      "source": "library",
+      "sha256": "b7c6fc3de02c48c47d95e3915e93ed76d7261eb627cbfc25af98b1dec227f2ae"
+    },
+    {
+      "id": "web-audio-05",
+      "source": "library",
+      "sha256": "694231f8b345a9cf36bc9167add5b8a654a4bc66f45fcc882ba7876ff6343e4c"
+    },
+    {
+      "id": "web-audio-06",
+      "source": "library",
+      "sha256": "a5aed43ab4e34bd7dd976ca5f80f194b791a5f132afddd9f0d3150bb5cc776fd"
+    },
+    {
+      "id": "web-audio-07",
+      "source": "library",
+      "sha256": "3d6164931787fcbf96d520c173007da3dcc07968791b9ef13772e75840d58df3"
+    },
+    {
+      "id": "web-audio-08",
+      "source": "library",
+      "sha256": "6beb54b786abd6e5ca4fa58e26bf50aeebe07ed4889fed9ee45b85132ee4dfef"
+    },
+    {
+      "id": "web-audio-09",
+      "source": "library",
+      "sha256": "48d29aff37780f8450af26438336c6df1ce56d3a98eaf1a6c1128504f6d7de2f"
+    },
+    {
+      "id": "web-audio-10",
+      "source": "library",
+      "sha256": "a95b44360a7b77eaa6eda184f9d8b99e8db196395f6a7e82feb21ef100bb748d"
+    },
+    {
+      "id": "web-audio-11",
+      "source": "library",
+      "sha256": "53c10593eeb76ea5cf0beb3b61e2e19fb51d7afa4c2d158941658fe22d93a715"
+    },
+    {
+      "id": "web-audio-12",
+      "source": "library",
+      "sha256": "218577cb2f84a233934d99a8fecacd9ca67a7731e6653d7ac890e8d603e86246"
+    },
+    {
+      "id": "web-audio-13",
+      "source": "library",
+      "sha256": "70e41fd92611ac382a5770559a5244ec7dc2cf7187d1830b24807971afe738e1"
+    },
+    {
+      "id": "web-audio-14",
+      "source": "library",
+      "sha256": "3279e8809629413dbd58be1723c28c108c365159f4fae2c184aaf6114463209c"
+    },
+    {
+      "id": "web-audio-15",
+      "source": "library",
+      "sha256": "c8a5a91777b3ba3bf881ca9d3893f24463463bd54c89c9bf78543fa75e27c38b"
+    },
+    {
+      "id": "web-audio-16",
+      "source": "library",
+      "sha256": "8b00e020b95d62055fabbbb328988d7dcb593ed2cda00b3b3c69e52b08d1543a"
+    },
+    {
+      "id": "web-audio-17",
+      "source": "library",
+      "sha256": "75ce4af51f5e950a7cfbed40446e8767e3f385c062411d7254bda01fe2b56f23"
+    },
+    {
+      "id": "web-audio-18",
+      "source": "library",
+      "sha256": "a0214b38c2a14bd77e0fee8571afddd5627c08d36921245ee2ba5b19c1b049d3"
+    },
+    {
+      "id": "web-audio-19",
+      "source": "library",
+      "sha256": "3b2a1767e956e1208d15893273930ee4e8bf3464f8a33dda3f3df91c3e89078c"
+    },
+    {
+      "id": "web-audio-20",
+      "source": "library",
+      "sha256": "70fb9420768ae63f257ce2a79804ba945086b5909e0462e1cd9d6f024412d558"
+    },
+    {
+      "id": "web-audio-21",
+      "source": "library",
+      "sha256": "9c7bd34f2500bce0096b1ba637a1ea5eb82b61999cb0be6663b9c7a6263f7e96"
+    },
+    {
+      "id": "web-audio-22",
+      "source": "library",
+      "sha256": "5ce296b0af52e50aaafdc952a6f7e00662fae56c1f840c6d95a73e5b0f5c8589"
+    },
+    {
+      "id": "web-audio-23",
+      "source": "library",
+      "sha256": "7081f0ff1fa715326690f6668d05a920d08ec5778bbfd0ac9a877ec6a47a8f9e"
+    },
+    {
+      "id": "web-audio-24",
+      "source": "library",
+      "sha256": "46fda66987cbc208a3fb3b7171a700dd3d5b39bad3907fb791f405d0e0a1ba7e"
+    },
+    {
+      "id": "web-audio-25",
+      "source": "library",
+      "sha256": "f960d520fc27413c29efabfe049ab555af7ccb9d1f78def8a12483a23e868141"
+    },
+    {
+      "id": "web-audio-26",
+      "source": "library",
+      "sha256": "5761ee67919ffb4e4e85ca4573a909ce0a5a732c8ef7026420071638e816a508"
+    },
+    {
+      "id": "web-audio-27",
+      "source": "library",
+      "sha256": "1254f5dfeced9e482e3c4a53da9213a82f064014f2a91431c3f6e60ad6270d95"
+    },
+    {
+      "id": "web-audio-28",
+      "source": "library",
+      "sha256": "77c7cf836f09d367670b0e4340a3935b797c1ca7aa596f89fd18913df5538b77"
+    },
+    {
+      "id": "web-audio-29",
+      "source": "library",
+      "sha256": "79d29eaced6f95a0301cdcf94faabc17247a19b03c92cfd1f0810428ef2e65b1"
+    },
+    {
+      "id": "web-audio-30",
+      "source": "library",
+      "sha256": "5093dc87e300f7200b3349d336eddbb6aa903df0f87abdea389da7c37184c38d"
+    },
+    {
+      "id": "web-performance",
+      "source": "library",
+      "sha256": "fad57f0b89bd139ca8724ca4370dd970599624c56239ca80a60318ff8c950e80"
+    }
+  ]
 }

@@ -5,9 +5,9 @@ slug: web-audio-04
 title: 04. 吉他定音器 - Part.1
 summary: 吉他第六弦的 E2 為什麼約是 82.41 Hz？從琴鍵之間的半音出發，把音名換成 MIDI 編號，再用 A4 算出各弦的頻率。
 publishedAt: 2018-10-20
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

@@ -5,9 +5,9 @@ slug: web-audio-23
 title: 23. 音序機 Part.3
 summary: 按住滑鼠或在螢幕上滑動就能連續編排節奏，再把鼓組、旋律和速度放進網址，分享自己的編曲。
 publishedAt: 2018-11-08
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

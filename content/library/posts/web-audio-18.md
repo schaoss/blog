@@ -5,9 +5,9 @@ slug: web-audio-18
 title: 18. Tone.js - 基本功能
 summary: 從合成器接到哇音效果器，試著用秒數、拍長和三連音安排時間，再用噪音做出打擊樂器的音色。
 publishedAt: 2018-11-03
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

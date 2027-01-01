@@ -5,9 +5,9 @@ slug: dom-events
 title: 什麼捕獲冒泡，你是魚嗎？ 聊聊瀏覽器 DOM 的事件傳遞
 summary: 明明移除了事件監聽器，怎麼還是印出捕獲訊息？從一個誤以為是 Vue 的 bug，拆開看事件代理、傳遞順序和移除條件。
 publishedAt: 2019-05-01
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - JavaScript
   - Document Object Model

@@ -5,9 +5,9 @@ slug: local-ssl
 title: 開發用 SSL 自簽設定流程
 summary: 開發第三方登入時，本機也得用 HTTPS。這篇記錄我怎麼用 mkcert 準備憑證，讓 Nginx 把請求轉給原本的開發伺服器。
 publishedAt: 2019-03-23
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Https
   - Mkcert

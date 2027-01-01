@@ -5,9 +5,9 @@ slug: web-audio-11
 title: 11. 吉他調音器 Part.1
 summary: 從播放吉他的參考音，換成讓網頁聽你彈。試著移動兩段取樣的間距，從波形反覆出現的規律估計單音的基頻。
 publishedAt: 2018-10-27
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

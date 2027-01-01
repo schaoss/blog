@@ -5,9 +5,9 @@ slug: web-audio-21
 title: 21. 音序機 Part.1
 summary: 先合成大鼓、腳踏鈸和小鼓，再把每件樂器排成十六格，讓 Vue 畫面的選取狀態決定哪一拍發聲。
 publishedAt: 2018-11-06
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

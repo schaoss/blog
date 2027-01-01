@@ -5,9 +5,9 @@ slug: web-audio-00
 title: 00. 出發前準備
 summary: 從小時候在「史萊姆的第一個家」玩遊戲說起，聊聊為什麼想讓網頁發出聲音，以及接下來要用 JavaScript 玩些什麼。
 publishedAt: 2018-10-16
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

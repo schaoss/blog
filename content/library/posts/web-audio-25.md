@@ -5,9 +5,9 @@ slug: web-audio-25
 title: 25. Scribbletune - Clip
 summary: 拆開 Scribbletune 的 Clip，分別指定音色、音名與節奏，練習用三個符號表示發聲、延音和休止。
 publishedAt: 2018-11-10
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript
