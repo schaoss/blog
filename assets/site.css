@@ -604,6 +604,12 @@ aside a[aria-current] {
 .prose figure img {
   margin-block: 0;
 }
+.prose p img.inline-image {
+  display: inline-block;
+  margin: 0 0.12em;
+  vertical-align: middle;
+  border-radius: 2px;
+}
 .prose figcaption {
   max-width: 36rem;
   margin: 0.55rem auto 0;
@@ -667,7 +673,13 @@ th {
   padding: 0.35em 0.6em;
   border: var(--line);
 }
-.animation,
+.animation {
+  display: block;
+}
+.animation img {
+  margin-block: 0.5rem;
+}
+.animation:not(:has(img)),
 .omitted {
   display: block;
   padding: 0.75rem;
@@ -681,7 +693,7 @@ th {
   padding: 0.6rem 0.85rem;
   background: var(--gary-soft);
   border-radius: var(--gary-radius-small);
-  margin-top: 1rem;
+  margin: 1rem auto 0.5rem;
 }
 .reading footer {
   margin-top: 3rem;

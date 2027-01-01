@@ -39,7 +39,7 @@ tonal 是一個專注在 **樂理** 的套件，它提供了各種音樂相關�
 
 線上展示可以到他們的 [網站](https://danigb.github.io/tonal-app) 看看。
 
-> [tonal 以 C 為主音，用小鍵盤並列大調、自然小音階和和聲小音階的按鍵位置，每列都能試聽。](<https://i.imgur.com/wq2AzPP.png>)
+![tonal 以 C 為主音，用小鍵盤並列大調、自然小音階和和聲小音階的按鍵位置，每列都能試聽。](../media/80de96e348833d266cc7e44274207c72a2b75ea9ae746a84ab436ef632d5adbc.png)
 
 ### 為什麼要玩這個？
 
@@ -84,7 +84,7 @@ Key.chords('A major')
 
 筆者在蒐集資料時，找到了這個完整的[應用範例](https://jonathangjertsen.github.io/songwriting_tools/)，是 tonal 與 Tone.js 的結合，對互動音樂有興趣的讀者們可以參考看看：
 
-[開啟 Songwriting tools。左側可播放和弦、混音，右側是各調式的和弦對照表、鋼琴鍵盤與吉他調音器。](https://jonathangjertsen.github.io/songwriting_tools/)
+[![開啟 Songwriting tools。左側可播放和弦、混音，右側是各調式的和弦對照表、鋼琴鍵盤與吉他調音器。](../media/d4e0f713ef4685bb0d3e3d88892140882d573925831102807b1d47cfb90fae68.png)](https://jonathangjertsen.github.io/songwriting_tools/)
 
 那麼今天就先這樣囉～
 

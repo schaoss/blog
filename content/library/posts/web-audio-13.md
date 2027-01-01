@@ -59,7 +59,7 @@ processor.onaudioprocess = e => {
 
 在方法內可以從事件拿到輸入及輸出的資料陣列，並可以在 `getChannelData(i)` 內指定要哪一頻道的資料。
 
-> [ScriptProcessorNode 觸發 audioprocess 事件後，程式從輸入緩衝區讀取樣本，處理後再寫入輸出緩衝區。](<https://i.imgur.com/mQKRYmU.png>)
+![ScriptProcessorNode 觸發 audioprocess 事件後，程式從輸入緩衝區讀取樣本，處理後再寫入輸出緩衝區。](../media/3b524b618996e5c38478db59310ea82095ff5790f814184ae2e6e1ee6da78173.png)
 
 > [MDN ScriptProcessorNode](https://developer.mozilla.org/en-US/docs/Web/API/ScriptProcessorNode)
 

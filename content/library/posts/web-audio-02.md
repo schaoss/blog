@@ -38,7 +38,7 @@ demos:
 
 [Web Audio API](https://webaudio.github.io/web-audio-api/) 是由 W3C 規範的網站音頻 API，主要應用在 **網頁音樂的撥放、處理、編輯**，在 Github 上，也可以找到大量依賴 Web Audio API 的音樂相關套件；其實這不是一項非常新的技術，第一版至今 (2011 - 2018) 也已經發展了 7 年，也所幸如此，目前主流瀏覽器皆有支援：
 
-> [2018 年 Can I use 表中，Chrome、Firefox、Edge 與 Safari 支援 Web Audio API，IE 11 和 Opera Mini 未支援。](<https://i.imgur.com/uc2cyKj.jpg>)
+![2018 年 Can I use 表中，Chrome、Firefox、Edge 與 Safari 支援 Web Audio API，IE 11 和 Opera Mini 未支援。](../media/3c13347539110f70a064749ec650f0320aa0b05a08047e68a99d88c13d0f7b1f.jpg)
 
 ~~IE11表示：嗯？什麼支援？~~
 

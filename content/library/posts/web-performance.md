@@ -29,17 +29,17 @@ demos: []
 
 本文中提到的專案是透過 Nuxt 建置，因此文中內容主要會圍繞在 Nuxt、Webpack 的各項參數設定，紀錄過程中使用的各種優化方法。
 
-> Nuxt 用戶端 → Express 中介層 → API 路由 → 後端。帳號驗證另走 OAuth。
+![Nuxt 用戶端經 Express 中介層及 API 路由呼叫後端，帳號驗證另走 OAuth。](../media/503fedb2017c0c2411f7cac532bba96260a5a3e13ff3b05c57e92ac4b2525262.png)
 
-> 專案架構簡述
+: 專案架構簡述
 
 ## 緣起
 
 在 [Chrome 59 的更新內容](https://developers.google.com/web/updates/2017/04/devtools-release-notes?hl=zh-tw) 中，新增了程式使用率面版；我注意到這個更新後，第一時間便馬上查看當時手上專案的使用率：
 
-> Chrome Coverage 顯示，約 2 MB 的程式裡有 83% 尚未使用。最大一包 JavaScript 更有將近九成沒用到。
+![模擬首次載入 2 MB，Chrome Coverage 顯示已使用 17%，尚未使用 83%。最大的 JavaScript 檔案約有九成未用。](../media/a0482d65b52dc029111ef145154d4cdca7f1ea81e415c5e9daf6a360bfd9188a.png)
 
-> _用 Git 回到當時版本的模擬結果_
+: _用 Git 回到當時版本的模擬結果_
 
 換句話說，使用率竟然只有驚人的 **17 %**；另外第一屏的載入時間也非常長，平均大約需要 **3.2** 秒。因為這些讓我感到訝異的數據，讓我決定要開始 Survey 該如何進行優化，好好利用工作空檔來進行整個專案的優化。
 
@@ -53,19 +53,19 @@ demos: []
 
 要改善其實很簡單，只要在 Webpack 4 新增的 optimization 設定中加入 [splitChunks](https://webpack.js.org/plugins/split-chunks-plugin/#splitchunksmaxinitialrequests)，並給定基本的參數即可：
 
-> Webpack 把 runtime 獨立打包，`splitChunks` 套用到所有區塊，`minSize` 設為 `30000`。
+![Webpack 將 runtime 獨立打包，對所有區塊啟用 splitChunks，最小大小設為 30000。](../media/181adae937a1923f923b061c905bb40365afc1f09842f2fd4dfce8f4eee418dc.png)
 
 預設的設定中，Webpack 會依照各檔案之間的引用關係，把被一起重複使用的部分拆分成獨立的 chunk，同時控制單一檔案最多只會引入 3 個 chunk，避免瀏覽器 request 數量被 chunk 被占滿。
 
 除了 Webpack 的設定外，在 Vue Router 中也可以透過非同步載入的語法，讓 Webpack 將各頁面的內容單獨切分：
 
-> 在 Vue Router 裡把各頁改為動態載入，例如 `component: () => import("./Page1.vue")`。
+![兩條 Vue Router 路由分別動態載入 Page1 與 Page2，圖中的路徑都寫成 /path1。](../media/7bfcf65fea4dbc646f612fc6d33c499def0da928dadd3f48497f52a3051573fc.png)
 
 來看看這部分的結果吧：
 
-> 打包結果中，`three.module.js` 佔了最大一塊，其餘包括 Vue 和各頁的模組。
+![打包樹狀圖示意中 three.module.js 佔最大一塊，旁邊是 Vue、Nuxt 和各頁面的模組。](../media/9da2fb4ae7da8485a9931ab27a4c87666f836b0e4799e3ab8612ef2f22258677.png)
 
-> _Webpack Bundle Analyzer_
+: _Webpack Bundle Analyzer_（模組分布示意）
 
 透過 [**Webpack Bundle Analyzer**](https://github.com/webpack-contrib/webpack-bundle-analyzer) 把檔案大小視覺化後，就能看出 Webpack 已經把程式自動分組了。網頁 3D 需要用到的套件佔了很大一塊，另外還有 Nuxt、Vue 的相關模組，以及 Vue Router 設定成非同步載入的各個頁面。
 
@@ -75,7 +75,7 @@ demos: []
 
 減少了無用的部分，再來是減少有用部分的載入的大小；Webpack optimization 中可以設定 minimizer，這部份就交給 [**UglifyJS Webpack Plugin**](https://github.com/webpack-contrib/uglifyjs-webpack-plugin) 來處理吧：
 
-> 非開發模式下啟用 UglifyJS，開啟快取和平行處理，輸出時移除註解。
+![非開發模式啟用 UglifyJS 壓縮，開啟快取和平行處理，輸出時移除註解。](../media/62b207da55947d3d5666d8ef40fe720adc64a8f5f6bddc7e5dbed3d9041aafe7.png)
 
 設定內容很簡單，使用快取、平行處理、移除註解，就不多做說明了。
 
@@ -83,13 +83,13 @@ demos: []
 
 Javascript 最小化了，再來是 HTML & CSS 的最小化。 [Nuxt 中已經整合了許多常用的 Webpack plugin](https://zh.nuxtjs.org/api/configuration-build/)，只要簡單的加上設定即可；首先是 HTML：
 
-> 壓縮 HTML 時，精簡布林屬性和文件類型宣告，移除註解、空屬性與多餘的屬性。
+![HTML 壓縮設定會精簡布林屬性，移除註解、空屬性與冗餘屬性，並採用短版文件類型宣告。](../media/749742594937d01fbf6c939a7e28f958fd6d451c6e730c6e6f918392623fbfec.png)
 
 內容包含移除註解、移除空的屬性、移除無效的屬性、收合布林值的屬性等等，就是能省則省。
 
 CSS 的部分，則是要透過 postcss 的設定。[cssnano](https://github.com/cssnano/cssnano) 是個常見的解決方案：
 
-> PostCSS 先用 Autoprefixer 處理瀏覽器前綴，再交給 cssnano 壓縮並移除註解。
+![PostCSS 設定先交給 Autoprefixer 處理瀏覽器前綴，再由 cssnano 壓縮並移除註解。](../media/9e5786f4c7aa5899469886c97ad4c7728eca97944b7646b3e4dc9cbfde301dcb.png)
 
 > _因為這邊還有設定 auto-prefixer，必須要額外指定 order，讓 cssnano 固定最後執行。_
 
@@ -101,7 +101,7 @@ CSS 的部分，則是要透過 postcss 的設定。[cssnano](https://github.com
 
 第一個目標是知名的時間處理套件 — [**Moment.js**](https://momentjs.com/)；先前版本的 Moment.js 預設會載入各地的 Locale 檔案，一整組的大小來到 200+ kB，相當的龐大；因此我們選擇更換到號稱大小只有 2kB 的 [**Day.js**](https://github.com/iamkun/dayjs)。
 
-> [白底紅字的 Day.js 標誌。](<https://cdn-images-1.medium.com/max/800/0*8Q249qGXf-vVRJq8.png>)
+![白底紅字的 Day.js 標誌。](../media/9c9282d0c625a7845074d72bbc5e975c34fcb7281456c5f9713559d89da93ba1.png)
 
 在 Day.js 刻意的設計下，兩者的 API 設計非常相似，且專案內沒有太複雜的時間計算，幾乎是全選取代，無痛更換了；但如果讀者有遇到類似需求，**在替換時還是需要特別留心，兩者 API 只是相似，並沒有完全一樣喔！**
 

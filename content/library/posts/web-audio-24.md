@@ -34,7 +34,7 @@ demos: []
 
 作者在 SFNode 實際應用並 Live Coding 的影片：
 
-[觀看 Scribbletune 在 SFNode 的現場程式示範](https://www.youtube.com/watch?v=iwuZzp_ZnLo)
+[![觀看 Scribbletune 作者在 SFNode 的現場程式示範。](../media/59d1e6efda53f1ff39644442fca5aa5585542914f1c8ae6d811eb7e862772d0c.png)](https://www.youtube.com/watch?v=iwuZzp_ZnLo)
 
 ### 為什麼要玩這個？
 
@@ -52,7 +52,7 @@ Scribbletune 可以用簡短的指令，直接隨機生出 MIDI 檔，創作者�
 
 > 可以參考 [官網首頁的範例音檔連結](https://soundcloud.com/scribbletune/chords#t=0:00)
 
-[試聽 Scribbletune 的和弦範例](https://soundcloud.com/scribbletune/chords#t=0:00)
+[![開啟 SoundCloud 試聽 Scribbletune 和弦範例。](../media/f16b43bb7c80870f062bd2e31e2fc86f9a3c72b913da57412c18c2c36e8f4fc7.png)](https://soundcloud.com/scribbletune/chords#t=0:00)
 
 ### 怎麼用啊？
 

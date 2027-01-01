@@ -36,7 +36,7 @@ demos:
 
 [Wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) 是一個建構在 Wab Audio API 之上，將音檔的視覺化的套件。由於其簡單、易用的特性，如果有做音檔播放並顯示在網頁上的需求，非常推薦使用 Wavesurfer。
 
-> [音檔波形以深紫和淺紫區分進度，幾條垂直線標出不同位置，其中一條顯示時間為 54 秒。](<https://i.imgur.com/Cp57STC.png>)
+![音檔波形以深紫和淺紫區分進度，幾條垂直線標出不同位置，其中一條顯示時間為 54 秒。](../media/49271417424cf741d2e215b087607fdad838a01d55c1b45741c617a7b676864e.png)
 
 ### 為什麼要玩這個？
 
@@ -50,7 +50,7 @@ Wavesurfer.js 包裝了 Web Audio API，將複雜的底層操作包裝在簡單�
 
 > 可以參考官網的 [範例](https://wavesurfer-js.org/examples/)
 
-> [波形上有金色和淺藍色兩段選區，黑線標示目前位置，底下有播放按鈕。](<https://i.imgur.com/5PSPvZu.png>)
+![波形上有金色和淺藍色兩段選區，黑線標示目前位置，底下有播放按鈕。](../media/7dcd0eab8fac76fa67d21f36a786596754ff35a4435dc0559cf6300b91119d82.png)
 
 ### 怎麼用啊？
 

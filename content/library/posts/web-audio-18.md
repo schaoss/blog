@@ -52,9 +52,9 @@ const synth = new Tone.Synth().connect(autoWah)
 
 相信前面旅程有一起參與的讀者，對於這樣的串接模式肯定是很熟悉了 XD
 
-> 彈電吉他時，一邊撥弦，一邊用腳控制 Wah 踏板。
+![哇音踏板的側面示意。腳跟與腳尖交替下壓，改變濾波器強調的頻率。](../media/72b119ac4578660efcb178f14c0922460290712ea7a1e297b509f6d22f8db80c.png)
 
-> 一般常見的 wah wah 就是他腳下那顆效果器。
+: 踏板示意圖。踩下腳跟或腳尖，就能改變 wah wah 的音色。
 
 ### 時間單位
 
@@ -106,7 +106,7 @@ const noise = new Tone.Noise('pink').start()
 
 最後分享一個有趣的範例，是將 Tone.js 的各項功能做成可任意拖拉、連結、擺放的各色方塊，透過這些方塊做出獨具特色的音樂片段。大家可以來玩玩看：
 
-[開啟 BlokDust。連線串起彩色音訊方塊，右側面板可以選取樣位置，調整顆粒大小、分散程度與密度。
+[![開啟 BlokDust。連線串起彩色音訊方塊，右側面板可以選取樣位置，調整顆粒大小、分散程度與密度。](../media/a5c1f894faaabb4554ddd9d7f56b77d468ec6280e125a9078459ad4435bb061c.png)
 ](https://blokdust.com/)
 
 > [GitHub](https://github.com/BlokDust/BlokDust)

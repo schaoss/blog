@@ -25,7 +25,7 @@ projectIds: []
 demos: []
 ---
 
-> [一條穿紫衣的卡通魚握著冒泡的飲料，呼應標題的捕獲與冒泡。](<https://cdn-images-1.medium.com/max/800/0*e84l1uhNbM362g_y.png>)
+![一條穿紫衣的卡通魚握著冒泡的飲料，呼應標題的捕獲與冒泡。](../media/e4a34582d8ae6de22457b861a303bc86caaca4fecae2d4651b8de162bccfc6b2.png)
 
 身為一個前端工程師，在一直以來的工作經驗中，凡是需要與使用者互動，或是需要由使用者觸發的功能，總是離不開畫面上的事件處理。
 
@@ -151,9 +151,9 @@ function eventHandler(e) {
 
 根據 [W3C 所定義的 Event Flow](https://www.w3.org/TR/DOM-Level-3-Events/#event-flow)：
 
-> 捕獲時，事件從 `Window` 沿著文件樹往下走到目標元素。若事件支援冒泡，就會沿原路往上傳遞。
+![事件在捕獲階段從 Window 傳到目標元素，支援冒泡的事件沿原路返回。](../media/00cbd4cea779d1952fa33b1e81559149eb46201d8811d4049c87b2d75e2d22af.png)
 
-> DOM Event Architecture
+: DOM Event Architecture
 
 瀏覽器中的事件傳遞過程分成三個階段：
 
@@ -234,7 +234,7 @@ content.addEventListener('click', () => {
 
 則可以看到先後分別印出了 冒泡階段 及 捕獲階段 的文字；這樣又證明確實是依照註冊順序執行沒錯。
 
-
+![歪著頭的表情旁浮著幾個問號。](../media/ffd65fd74a29e76d3d5bb0a081f907064b831a623b6e32d39269acf86bad4b3f.png)
 
 好吧我到現在還是搞不懂…
 

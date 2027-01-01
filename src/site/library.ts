@@ -5,8 +5,7 @@ import { parseLibraryPost } from '../library-post.ts'
 import { assertUnique, digest, type Post } from '../content.ts'
 import { imageType } from '../media.ts'
 import { readReleaseConfig } from '../release.ts'
-import { generate, measure } from './build.ts'
-import type { Media } from './markdown.ts'
+import { articleMedia, generate } from './build.ts'
 import { previewFiles, server } from './preview.ts'
 
 // The local library preview includes both drafts and released articles.
@@ -44,14 +43,13 @@ export function readLibrary(dir = join(root, 'content', 'library')) {
 
 export async function library() {
   const { posts, files } = readLibrary()
-  const media: Media = new Map()
-  for (const [src, bytes] of files) media.set(src, await measure(src, bytes))
+  const { media, posters } = await articleMedia(files)
   const dir = await generate({
     siteName: readReleaseConfig().siteName,
     posts, media: [...media], pages: [], preview: true, library: true,
   })
   console.log({ articles: posts.length, media: files.size, output: '.cache/library' })
-  return previewFiles(dir, files)
+  return previewFiles(dir, new Map([...files, ...posters]))
 }
 
 if (import.meta.main) {

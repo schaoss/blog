@@ -104,6 +104,14 @@ test('rendering only emits safe, mapped media and escapes code, descriptions and
   mapping.set(source, { src: path.replace('jpg', 'gif'), width: 1, height: 1 })
   const still = markdown(md, mapping, new Map()).html
   assert.ok(still.includes('data-src') && !still.includes('<img'))
+  const poster = '/assets/still-' + 'b'.repeat(64) + '.webp'
+  const gif = path.replace('jpg', 'gif')
+  mapping.set(source, { src: gif, width: 640, height: 360, poster })
+  const preview = markdown(md, mapping, new Map()).html
+  assert.ok(preview.includes('<img ') && preview.includes('src="' + poster + '"'))
+  assert.ok(preview.includes('data-src="' + gif + '"') && !preview.includes(' src="' + gif + '"'))
+  mapping.set(source, { src: gif, width: 640, height: 360, poster: 'https://example.org/frame.png' })
+  assert.throws(() => markdown(md, mapping, new Map()), /Invalid animation poster/)
 })
 
 test('captions keep markup and attribution separate from alt text and adjacent prose', () => {

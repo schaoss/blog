@@ -25,7 +25,7 @@ projectIds: []
 demos: []
 ---
 
-> [深色底圖上是 Codewars 字樣和紅底黑色旋紋標誌。](<https://cdn-images-1.medium.com/max/800/0*ljtLRtU8o7tEmzWg.png>)
+![深色底圖上是 Codewars 字樣和紅底黑色旋紋標誌。](../media/477ae5454c276bfec8cfd0e04a92d71fc97433e0b6a72a0d48f22a1a52663a90.png)
 
 這一年來，一直斷斷續續的有在 [CodeWars](https://www.codewars.com/) 上練習解題，也就是工程師俗稱的刷題啦；最近這幾個月玩的比較認真，終於達到了 1000 分的小目標，於是想稍微整理一下這陣子的心得和大家分享。
 
@@ -55,7 +55,7 @@ CodeWars 就是一個類似 [LeetCode](https://leetcode.com/) 的程式練習網
 
 相信大家多少都玩過 [四連環](https://en.wikipedia.org/wiki/Connect_Four) 這款經典的益智對戰遊戲；這題要實作出四連環的獲勝者判斷機制，可以說是非常輕鬆且貼近生活的題目。
 
-> [四連環的藍色棋盤有七欄六列，棋子從各欄上方落下。](<https://cdn-images-1.medium.com/max/800/0*aN7onTQ_DR6zMjDe>)
+![四連環的藍色棋盤有七欄六列，棋子從各欄上方落下。](../media/25fba0b5e16ad3bc96df3638f9dcea3e7185ca916ed1e048b9b4d9a27ebf942d.gif)
 
 題目會給予一段資料陣列，內容就依序是參加者各別的下子位置，要求的輸出則是遊戲贏家；我的想法是要先設計遊戲機制的邏輯，也就是落子到棋盤的這部分，接著在每次落子時加上勝負判斷的機制。
 

@@ -35,7 +35,9 @@ demos:
 
 音序機，顧名思義，就是能夠把聲音依照使用者想要的順序，依序播放出來的機器。在這趟旅程 [第二天](https://ithelp.ithome.com.tw/articles/10202670) 的 [Google Doodle 範例](https://www.google.com/logos/doodles/2017/fischinger/fischinger17.9.html)，我們就已經看過音序機囉～在 [Tone.js 的範例 Demo](https://tonejs.github.io/demos) 中，也非常多這類的創作應用。另外，[去年的鐵人 **vibertthio**](https://ithelp.ithome.com.tw/users/20107828/ironman/1552) 也製作過相當精彩的作品 - [Beact](https://beact.herokuapp.com/)，大家也不仿嘗試看看。
 
-> Beact 的節奏遊戲畫面以紫色為主。
+![節奏遊戲示意，紫色網格中的亮格標示不同拍點，直線標示目前的位置。](../media/c68b14428b7c66fd74a3364199206817541cf0253153aa07eb28fb5f36f9be5d.png)
+
+: 參考 vibertthio 的 Beact 繪製的拍點示意圖。
 
 透過 Tone.js 的排序，音序機的程式絕對不會是難以達成的；就讓我們跟著高手前輩們的腳步，一起挑戰看看吧！
 
@@ -65,7 +67,7 @@ const hihat = new Tone.NoiseSynth({
 
 比較困難的是小鼓。由於小鼓的構造是由 鼓膜 及 響弦 構成，敲擊時的聲響是多質感的聲波相互疊加而成的。
 
-> [小鼓底部的多條螺旋狀金屬響弦並排跨過鼓皮，兩端固定在鼓框附近。](<https://i.imgur.com/0rD04F0.jpg>)
+![小鼓底部的多條螺旋狀金屬響弦並排跨過鼓皮，兩端固定在鼓框附近。](../media/f0bebcb27c2b2e77a72624a568d0d49312b3592ba8cfb9b25f9783b1d5d1cb16.jpg)
 
 筆者參考了 [**vibertthio** 去年的實作](https://gist.github.com/vibertthio/9c815b7edeee2aab3aec35de7dfa57bb)，再稍作修改而成。
 

@@ -40,6 +40,28 @@ export async function measure(src: string, bytes: Buffer) {
   const { width, height } = await sharp(bytes).metadata()
   return { src, width, height }
 }
+
+// Use a single decoded frame from each approved GIF. The original loads only on request.
+export async function articleMedia(files: Map<string, Buffer>) {
+  const media: Media = new Map()
+  const posters = new Map<string, Buffer>()
+  for (const [src, bytes] of files) {
+    const entry = await measure(src, bytes)
+    if (!src.endsWith('.gif')) {
+      media.set(src, entry)
+      continue
+    }
+    const { pages = 1 } = await sharp(bytes).metadata()
+    const still = await sharp(bytes, { page: Math.floor(pages / 3), pages: 1 })
+      .webp({ lossless: true })
+      .toBuffer()
+    const poster = '/assets/still-' + digest(still) + '.webp'
+    posters.set(poster, still)
+    media.set(src, { ...entry, poster })
+  }
+  return { media, posters }
+}
+
 function siteAssets(preview: boolean) {
   const dir = join(root, 'assets')
   assertDir(dir)
@@ -165,10 +187,11 @@ export async function production() {
     sitemap,
     robots,
   } = readRelease()
-  const media: Media = new Map()
-  for (const [file, bytes] of mediaFiles)
-    media.set('/media/' + file, await measure('/media/' + file, bytes))
+  const { media, posters } = await articleMedia(
+    new Map([...mediaFiles].map(([file, bytes]) => ['/media/' + file, bytes])),
+  )
   const dir = await generate({ siteName, posts, pages, media: [...media], preview: false })
+  for (const [path, bytes] of posters) writeFileSync(join(dir, path), bytes, { flag: 'wx' })
   if (mediaFiles.size) mkdirSync(join(dir, 'media'))
   for (const [file, bytes] of mediaFiles) writeFileSync(join(dir, 'media', file), bytes)
   for (const [name, body] of Object.entries({

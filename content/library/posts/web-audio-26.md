@@ -34,7 +34,7 @@ demos: []
 
 Channel 的概念其實就是數位錄音時的一個音軌，只是透過程式的方式表達。
 
-> [GarageBand 的時間軸上疊著六條音軌。藍色波形和綠色音符片段分布在不同小節，可看出各聲部何時加入。](<https://i.imgur.com/oQTdtmw.png>)
+![GarageBand 的時間軸上疊著六條音軌。藍色波形和綠色音符片段分布在不同小節，可看出各聲部何時加入。](../media/6011d99e75e095416d967525e0721e2dc5e1f3d5927d772b3fc77a6969ba8a3b.png)
 
 > 用 iOS / Mac 的讀者們，可以打開你的 GarageBand 玩玩看 XD
 
@@ -124,7 +124,7 @@ session.startRow(1)
 
 Scribbletune 的作者 [Walmik Deshpande](https://github.com/walmik) 表示，這些音軌處理的功能，是他想要在 Scribbletune 中簡易的實現 [Ableton Live](https://www.ableton.com/en/trial/)。對數位音樂、DJ 混音、現場音軌處理有興趣的讀者也可以參考看看～
 
-[前往 Ableton Live 試用頁。畫面把音軌分欄排列，每一橫列對應一組可從最右側一起啟動的片段。](https://www.ableton.com/en/trial/)
+[![前往 Ableton Live 試用頁。畫面把音軌分欄排列，每一橫列對應一組可從最右側一起啟動的片段。](../media/c494d808498a3253e60b0379da04e2cfa46bef85107e4446933e7e9df59b25f3.png)](https://www.ableton.com/en/trial/)
 
 那麼 Scribbletune 就介紹到這邊，我們明天見！
 

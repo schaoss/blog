@@ -31,7 +31,7 @@ demos: []
 
 [Live Demo](https://webaudio.garyc.fyi/)
 
-> [指揮背對讀者舉起指揮棒，面前一整排坐著的管樂手正在吹奏。](<https://i.imgur.com/5oewowO.png>)
+![指揮背對讀者舉起指揮棒，面前一整排坐著的管樂手正在吹奏。](../media/bb0a1ab4af325983a45189fe901b6e82912fffe294e5d05408287befffa85fb3.png)
 
 我們一開始認識了 tonel 這個專注在樂理上的套件，tonel 強大的樂理計算能力，是許多套件中重要功能的基石。
 
