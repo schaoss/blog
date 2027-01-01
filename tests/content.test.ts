@@ -178,6 +178,20 @@ test('unlisted drafts are absent everywhere, including navigation, works and RSS
   assert.deepEqual(removed.catalog.collections, [])
 })
 
+test('reviewed repairs only change exact links, preserving labels, images and code', () => {
+  const fix = legacyLinks([], new Map([
+    ['https://old.example/page', 'https://new.example/guide#part'],
+    ['https://old.example/retired', null],
+  ]))
+  const image = '![圖說](../media/example.png)'
+  const unsafe = '[**原名稱**](https://old.example/retired)'
+  const untouched = '[原名稱](https://old.example/page?ref=1) `' + unsafe + '`'
+  assert.equal(fix(unsafe, base), '**原名稱**')
+  assert.equal(fix(untouched, base), untouched)
+  assert.equal(fix('[' + image + '](https://old.example/page "出處")', base),
+    '[' + image + '](https://new.example/guide#part "出處")')
+})
+
 test('source IDs relink citations without touching code, unrelated hosts, credits or private targets', () => {
   const post = audio('01')
   const remote = post.sources[0].url

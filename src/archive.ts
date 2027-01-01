@@ -13,7 +13,7 @@ import { basename, dirname, join, resolve } from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import { siteOrigin } from './address.ts'
 import { assertUnique, digest, formatPost, inspect, parsePost, type Article } from './content.ts'
-import { checkCatalog, independent } from './catalog.ts'
+import { checkCatalog, externalRepairs, independent } from './catalog.ts'
 import { ledger, replay } from './errata.ts'
 import { reviewed, replayReviews } from './review.ts'
 import { proofDraft, proofReviews, replayProofs } from './proof.ts'
@@ -129,7 +129,7 @@ export function compileArchive(mediumExport: string, audioRepo: string) {
   }
   const metas = imports.map((i) => i.meta)
   assertUnique(metas)
-  const relink = legacyLinks(metas)
+  const relink = legacyLinks(metas, externalRepairs)
   const items = imports.map((post) => inventory({ ...post, body: relink(post.body, post.meta) }))
   const rows = items.map((i) => i.row)
   const totals = {

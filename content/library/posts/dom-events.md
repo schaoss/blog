@@ -149,7 +149,7 @@ function eventHandler(e) {
 
 好啦跑題太久了，所以到底什麼是捕獲 & 冒泡？
 
-根據 [W3C 所定義的 Event Flow](https://www.w3.org/TR/DOM-Level-3-Events/#event-flow)：
+根據 [W3C 所定義的 Event Flow](https://www.w3.org/TR/2016/WD-uievents-20160804/#event-flow)：
 
 ![事件在捕獲階段從 Window 傳到目標元素，支援冒泡的事件沿原路返回。](../media/00cbd4cea779d1952fa33b1e81559149eb46201d8811d4049c87b2d75e2d22af.png)
 
@@ -272,4 +272,4 @@ content.addEventListener('click', capturingHandler, true)
 
 -   [MDN: DOM (Document Object Model)](https://developer.mozilla.org/zh-TW/docs/Web/API/Document_Object_Model)
 -   [MDN: Event​Target​.add​Event​Listener()](https://developer.mozilla.org/zh-TW/docs/Web/API/EventTarget/addEventListener)
--   [DOM 的事件傳遞機制：捕獲與冒泡](http://huli.logdown.com/posts/2223612-dom-event-capture-and-propagation)
+-   [DOM 的事件傳遞機制：捕獲與冒泡](https://blog.huli.tw/2017/08/27/dom-event-capture-and-propagation/)

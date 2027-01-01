@@ -81,7 +81,7 @@ yarn run serve
 - Adam：[網頁設計靠 Vue.js 轉前端 ](https://ithelp.ithome.com.tw/users/20111956/ironman/1784)
 - Alex：[Vue.js 手牽手，一起嗑光全家桶](https://ithelp.ithome.com.tw/users/20111576/ironman/1787)
 
-也可以來看看我們 **[浪流連九程式匠自然產生的佛系碼農專區](https://ithelp.ithome.com.tw/ironman/signup/team/41)** 中，有沒有其他讀者感興趣的主題，歡迎一併訂閱追蹤喔！
+也可以來看看我們 **[浪流連九程式匠自然產生的佛系碼農專區](https://ithelp.ithome.com.tw/2019ironman/signup/team/41)** 中，有沒有其他讀者感興趣的主題，歡迎一併訂閱追蹤喔！
 
 第一天就先這樣，明天就要進入正題囉！
 

@@ -25,17 +25,17 @@
     {
       "id": "codewars",
       "source": "library",
-      "sha256": "453a1ab1bf200029f74b4ab8a13afe3d0dbd523f053ef96ea30841d5b92062f0"
+      "sha256": "c805480940de2bf573a8a249eac97dc601c7c26391f0005c2ba22f801030ec68"
     },
     {
       "id": "dom-events",
       "source": "library",
-      "sha256": "96c0e4cc3624c9681372f9a2545ee62faa341208f908d30ea5d151f073fe69d7"
+      "sha256": "f8a87baee496c85737809cefb417a3a0cba5049ef3ab109a3b0c53550e7d84ac"
     },
     {
       "id": "frontend-interviews-2019",
       "source": "library",
-      "sha256": "0315b5320ba05485179e75205a65c4183182f1b53f45b7377b9aced8e12b0d62"
+      "sha256": "e00a32a7129ec42991c560bee8be8dc3e193c02e3aee30de985d4d91a7f02192"
     },
     {
       "id": "human-debugging-ai",
@@ -45,7 +45,7 @@
     {
       "id": "javascript-prototype",
       "source": "library",
-      "sha256": "648205e05b1c5730d7e28f26d4a16329ab6fa142aa2adf2156178f55ac3cbe8e"
+      "sha256": "258acd00ea2442e03ef9a9326675178dfac1e2d6fcbc60c70367852102a90507"
     },
     {
       "id": "local-ssl",
@@ -70,7 +70,7 @@
     {
       "id": "web-audio-01",
       "source": "library",
-      "sha256": "6c1df201afab5a18a338bb341838fbf7ac34835bbc5da68b99b43ca32408b380"
+      "sha256": "5cbe5c3eb74e9c19e142a2712fb3894c7bdb3c931184075c82a3982c490ad51d"
     },
     {
       "id": "web-audio-02",
@@ -95,17 +95,17 @@
     {
       "id": "web-audio-06",
       "source": "library",
-      "sha256": "70d0adaf1de3874f954d724c1879a9658f6ee00e1bace2995d72efc034a75c3d"
+      "sha256": "88f02455173ed8b3311ab2634322c643efe0f4bc7c5783a79479084c2da45e76"
     },
     {
       "id": "web-audio-07",
       "source": "library",
-      "sha256": "976995eff464022ff126007a8df4d62a3e3d2863db270bee113ef14a195f75b3"
+      "sha256": "091af430bb186dc0c739f6443cfbd9ae943106dc3cf99dca6cfadce784740cf8"
     },
     {
       "id": "web-audio-08",
       "source": "library",
-      "sha256": "efba530370e7d61fef14260bf10bff91884a2a8d9eebc44de24330d25087e5bf"
+      "sha256": "f2906be98a06de6475d4bf4909ac2c966a9a9a7de0fe49ead2f942a08a6caa8c"
     },
     {
       "id": "web-audio-09",
@@ -115,7 +115,7 @@
     {
       "id": "web-audio-10",
       "source": "library",
-      "sha256": "b5832790d8ce2a88622000e61d3d012687d7848bf888732d9de6b23da4423acd"
+      "sha256": "451f84787890730b8530f3dc78ad9a7026ca9543a34b357bbf66c19e54b6e190"
     },
     {
       "id": "web-audio-11",
@@ -145,12 +145,12 @@
     {
       "id": "web-audio-16",
       "source": "library",
-      "sha256": "bfc19012f41341eceb6065270ff15886e240307ab10ebb52d98b3cc98a6d8edf"
+      "sha256": "47a0d49fbe52956dda096c82f5199855ccbc8b7669cd6988f59afbfa0880e377"
     },
     {
       "id": "web-audio-17",
       "source": "library",
-      "sha256": "e434b186a8c2a798d5816862bd392e830e78ff50ce8f2665f7c3719565c80a5c"
+      "sha256": "ad24cd9995e69a99ca543ce4a64bee08d429a58382606c4d8ffd1d8d3ccc4ac5"
     },
     {
       "id": "web-audio-18",
@@ -165,12 +165,12 @@
     {
       "id": "web-audio-20",
       "source": "library",
-      "sha256": "70fb9420768ae63f257ce2a79804ba945086b5909e0462e1cd9d6f024412d558"
+      "sha256": "b405ef4196c0bdb5c6f413e68a1e2c0c27685809191157dd05d4bd67f9408ab8"
     },
     {
       "id": "web-audio-21",
       "source": "library",
-      "sha256": "a13a62dade81bc120c1ba94bd705d3bf75a0b6482c73c5c1365996d219652b53"
+      "sha256": "0079bde6cc9cd5ccad7ccfe0c1ce951679feb6e735eedbffe3dea844a0081ae5"
     },
     {
       "id": "web-audio-22",
@@ -215,12 +215,12 @@
     {
       "id": "web-audio-30",
       "source": "library",
-      "sha256": "4350ee1215a9a4c618a43463087ff88cc90a9ac4a3d0e2174d0cee2f30827d95"
+      "sha256": "54a042ae91f3488485fce166a06995ae55fab5bfe5c919680c93a6205af02cae"
     },
     {
       "id": "web-performance",
       "source": "library",
-      "sha256": "ddf3d5ac838229e1a03d148801ddc821eef3e7a5fc17cb133b78cbaa02e24891"
+      "sha256": "e7d6f976ae771e0ca6a65259e51da50f82ddbb55d458a7e98214ee7cd7859e84"
     }
   ]
 }

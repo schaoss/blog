@@ -98,7 +98,7 @@ console.log(typeof func2) // **function**
 
 `Function` 在 Javascript 中是很特別的存在，是個**有預設屬性、可呼叫、還會建立** [**執行環境**](https://stackoverflow.com/questions/9384758/what-is-the-execution-context-in-javascript-exactly) **的物件。**
 
-> _在_ [_之前關於閉包的文章中_](https://github.com/schaoss/blog/blob/master/doc/closure.md) _也有提到 Function 會建立執行環境的特性，還沒看過的讀者可以點過去看看，可以幫助你了解閉包及執行環境喔！_
+> _在_ [_之前關於閉包的文章中_](/posts/closures/) _也有提到 Function 會建立執行環境的特性，還沒看過的讀者可以點過去看看，可以幫助你了解閉包及執行環境喔！_
 
 例如前面舉例的 `func1`，他擁有 `name: "func1", length: 1` 等預設屬性，可以被執行，也會建立自己的執行環境；但要注意的是，透過 `new Function()` 建立的函式，EC 會建立在 Global EC 上：
 

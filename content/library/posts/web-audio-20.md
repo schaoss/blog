@@ -37,7 +37,7 @@ demos:
 
 ### getTransport()
 
-Tone.js 提供了 `getTransport()` 這個時間管理介面，我們可以將播放聲音的事件，註冊在 getTransport() 的特定時間點上，當時間到了，聲音自己就會播出來了。~~就跟我們的 [團隊](https://ithelp.ithome.com.tw/ironman/signup/team/41) 一樣呢！時間到了文章自然就會產出來了 XD~~
+Tone.js 提供了 `getTransport()` 這個時間管理介面，我們可以將播放聲音的事件，註冊在 getTransport() 的特定時間點上，當時間到了，聲音自己就會播出來了。~~就跟我們的 [團隊](https://ithelp.ithome.com.tw/2019ironman/signup/team/41) 一樣呢！時間到了文章自然就會產出來了 XD~~
 
 使用上也還算簡單好懂：
 
