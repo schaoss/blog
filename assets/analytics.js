@@ -6,7 +6,7 @@
   const beacon = document.createElement('script')
   beacon.type = 'module'
   beacon.src = src
-  // Public site identifier from the garyc.fyi Web Analytics embed snippet.
-  beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: 'd4254813f17047939b8ff885e544afb5', spa: false }))
+  // The manual reporting endpoint requires the blog's own public site identifier.
+  beacon.setAttribute('data-cf-beacon', JSON.stringify({ token: '695b112a4a7d4e39be54263a4fc03ca5', spa: false }))
   document.head.appendChild(beacon)
 })()
