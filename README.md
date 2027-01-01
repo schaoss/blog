@@ -18,7 +18,7 @@ npm run build
 
 ## 自動驗證
 
-[GitHub Actions](.github/workflows/ci.yml) 在 PR 及推送至 `master` 時執行型別檢查、單元測試、模擬發布與撤稿、Git 版文章及圖片檢查，最後建置靜態網站。工作流程只有讀取權限，無部署步驟，不上傳網站或預覽產物。私人審稿與校稿測試留在本機。
+[GitHub Actions](.github/workflows/ci.yml) 在 PR 及推送至 `master` 時執行型別檢查、單元測試、模擬發布與撤稿、Git 版文章及圖片檢查，最後建置靜態網站。驗證工作只有讀取權限，PR 不會部署或上傳網站及預覽產物。私人審稿與校稿測試留在本機。
 
 若要核對正式輸出，在完成上述安裝與測試後依序執行以下指令。最後一步會比對搜尋、文章與媒體清單、RSS、網站地圖、爬蟲及回應標頭設定。
 
@@ -28,6 +28,14 @@ npm run build:data
 npm run build
 node tests/output.mjs
 ```
+
+## 自動部署
+
+只有 `master` 推送通過驗證後，獨立的 GitHub Actions 工作才有權將 `workers-release` 快轉到同一筆提交。不要手動更新這個分支。Cloudflare 部署憑證留在 Workers Builds。GitHub 不保存建置產物或發布密鑰。
+
+[Workers Builds 設定](cloudflare-build.json) 只監看 `workers-release`。Cloudflare 依鎖檔重建、核對輸出，並在發布前確認兩個遠端分支仍與本次提交一致。只把 `dist/` 發布到 [blog Worker](cloudflare.config.ts)。初次上線前若清單仍空白且準備頁在線，只模擬打包。正式上線後撤下最後一篇文章也會重新發布。
+
+用 `node --test tests/deployment.mjs` 離線測試發布條件。GitHub 的推送工作代表交接完成，實際部署結果請查 Cloudflare 的 blog 建置紀錄並比對提交。失敗時先檢查最新一次建置，修正後由 `master` 重新驗證。必要時可回復同一 Worker 的上一個安全版本。
 
 ## 在本機閱讀 Git 版文章
 

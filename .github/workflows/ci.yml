@@ -28,6 +28,8 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Type-check and run unit tests
         run: npm run check
+      - name: Test the deployment conditions without publishing
+        run: node --test tests/deployment.mjs
       - name: Rehearse publishing and withdrawing a synthetic post
         run: npm run check:site
       - name: Validate the repository library and its preview
@@ -39,3 +41,33 @@ jobs:
           npm run build
       - name: Compare the public output with the approved catalog
         run: node tests/output.mjs
+
+  promote:
+    name: Send the tested master commit to Workers Builds
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master' && github.repository == 'schaoss/blog'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Fast-forward the release branch without checking out code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          refs="repos/$GITHUB_REPOSITORY/git"
+          latest=$(gh api "$refs/ref/heads/master" --jq .object.sha)
+          if [[ "$latest" != "$GITHUB_SHA" ]]; then
+            echo "A newer master commit is being checked. Skipping this release."
+            exit 0
+          fi
+          branch=workers-release
+          current=$(gh api "$refs/matching-refs/heads/$branch" --jq '.[] | select(.ref == "refs/heads/workers-release") | .object.sha')
+          if [[ -z "$current" ]]; then
+            gh api --silent --method POST "$refs/refs" -f ref="refs/heads/$branch" -f sha="$GITHUB_SHA"
+          elif [[ "$current" != "$GITHUB_SHA" ]]; then
+            gh api --silent --method PATCH "$refs/refs/heads/$branch" -f sha="$GITHUB_SHA" -F force=false
+          fi
+          test "$(gh api "$refs/ref/heads/$branch" --jq .object.sha)" = "$GITHUB_SHA"
