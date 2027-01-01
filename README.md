@@ -16,6 +16,19 @@ npm run build
 
 建置結果在 `dist/`。沒有核准文章時，站內搜尋、RSS 和文章清單都會是空的。建置不會部署網站。`doc/` 是早期文件，不會被建置成網頁。
 
+## 自動驗證
+
+[GitHub Actions](.github/workflows/ci.yml) 在 PR 及推送至 `master` 時執行型別檢查、單元測試、模擬發布與撤稿、Git 版文章及圖片檢查，最後建置靜態網站。工作流程只有讀取權限，無部署步驟，不上傳網站或預覽產物。私人審稿與校稿測試留在本機。
+
+若要核對正式輸出，在完成上述安裝與測試後依序執行以下指令。最後一步會比對搜尋、文章與媒體清單、RSS、網站地圖、爬蟲及回應標頭設定。
+
+```sh
+npm run check:library
+npm run build:data
+npm run build
+node tests/output.mjs
+```
+
 ## 在本機閱讀 Git 版文章
 
 `content/library/posts/` 裡的 Markdown 和 `content/library/media/` 裡的配圖在 GitHub 上公開可讀。安裝依賴後，執行 `npm run preview:library`，開啟 [本機預覽](http://127.0.0.1:4330/)。只要檢查文章和產生預覽頁面，執行 `npm run check:library` 即可。兩者都不需要私人匯出檔或審查紀錄。
