@@ -1,0 +1,12 @@
+{
+  "repo": "blog",
+  "branch": ["workers-release"],
+  "root": "/",
+  "build": "test \"$WORKERS_CI_BRANCH\" = workers-release && npm ci --ignore-scripts --no-audit --no-fund && npm run verify && npm run build:data && npm run build && node tests/output.mjs",
+  "deploy": "node scripts/deploy.mjs",
+  "caching": false,
+  "vars": {
+    "NODE_VERSION": "24.13.0",
+    "SKIP_DEPENDENCY_INSTALL": "true"
+  }
+}
