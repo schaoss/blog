@@ -48,8 +48,8 @@ demos: []
 
 -   [104](https://www.104.com.tw/)：僅開啟履歷，被動接收面試邀約
 -   [LinkedIn](https://www.linkedin.com/)：與獵人頭溝通聯繫，少量搜索職缺
--   [Himelight](https://himelight.com/)：製作履歷
--   [CakeResume](https://www.cakeresume.com/)：製作履歷，搜索職缺
+-   Himelight：製作履歷
+-   [CakeResume](https://www.cake.me/)：製作履歷，搜索職缺
 -   [Wanted](https://tw.wanted.jobs/)：搜索職缺
 -   [Meet.jobs](https://meet.jobs/)：搜索職缺，偏海外
 -   [JECHO](https://jecho.me/)：搜索職缺，偏科技業

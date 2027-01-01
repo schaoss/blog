@@ -95,7 +95,7 @@ this.stereoPanner.pan.value = this.pan
 
 ### 3D 空間音源計算：PannerNode
 
-PannerNode 的參數就多得多了，可以設定音源位置、指向、移動速度、最大傳遞距離、衰減演算法等等，可以參考 **[這裡](https://webaudio.github.io/web-audio-api/#pannernode)**
+PannerNode 的參數就多得多了，可以設定音源位置、指向、移動速度、最大傳遞距離、衰減演算法等等，可以參考 **[這裡](https://webaudio.github.io/web-audio-api/#PannerNode)**
 
 既然可以指定音源的座標，那聆聽者的座標也就變成必備資訊了；可以透過 `context.listener` 來取得 AudioListener，進而設定位置、移動方向、速度等資訊。
 

@@ -35,7 +35,7 @@ demos: []
 
 ## 緣起
 
-在 [Chrome 59 的更新內容](https://developers.google.com/web/updates/2017/04/devtools-release-notes?hl=zh-tw) 中，新增了程式使用率面版；我注意到這個更新後，第一時間便馬上查看當時手上專案的使用率：
+在 [Chrome 59 的更新內容](https://developer.chrome.com/blog/new-in-devtools-59) 中，新增了程式使用率面版；我注意到這個更新後，第一時間便馬上查看當時手上專案的使用率：
 
 ![模擬首次載入 2 MB，Chrome Coverage 顯示已使用 17%，尚未使用 83%。最大的 JavaScript 檔案約有九成未用。](../media/a0482d65b52dc029111ef145154d4cdca7f1ea81e415c5e9daf6a360bfd9188a.png)
 

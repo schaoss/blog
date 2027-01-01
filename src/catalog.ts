@@ -11,6 +11,18 @@ function local(name: string, fallback: unknown): unknown {
   return JSON.parse(readFileSync(path, 'utf8'))
 }
 
+// Only reviewed, exact destinations may override imported Markdown links.
+const replacement = z.union([
+  z.url({ protocol: /^https$/ }).refine((href) => {
+    const url = URL.parse(href)
+    return url && !url.username && !url.password && !/[\s()<>"\\]/.test(href)
+  }),
+  z.string().regex(/^\/posts\/[a-z0-9-]+\/$/),
+])
+export const externalRepairs = new Map(
+  Object.entries(z.record(z.httpUrl(), replacement.nullable()).parse(local('external-links.local.json', {}))),
+)
+
 export const entries = z
   .array(
     z.strictObject({

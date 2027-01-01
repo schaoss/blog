@@ -69,7 +69,7 @@ analyser.fftSize = 1024
 
 ![灰框選出一段紅色取樣訊號，經 FFT 後得到下方的藍色頻譜，幾個明顯高峰代表較強的頻率成分。](../media/bfacb26316560c01090f447fd491a80e44e74e931207a4e3f67351f948cf7bb6.png)
 
-> 圖片摘自 [演算法筆記](http://www.csie.ntnu.edu.tw/~u91029/Audio.html)
+> 圖片摘自 [演算法筆記](https://web.ntnu.edu.tw/~algo/Audio.html)
 
 在串流處理函式內，將麥克風與 AnalyserNode 透過 `connect` 連接：
 

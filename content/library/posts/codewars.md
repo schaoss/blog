@@ -214,7 +214,7 @@ function MagicFunction(...argu) {
 
 ### 更熟悉語言原生特性
 
-在與陣列有關的地方，我發現自己變得非常喜歡用原本不太熟悉的 `array.reduce` 來解決事情，能夠繞完一圈就把資料全部整理乾淨，真的很方便！另外也對於 `Function.prototype`、函式中的 `arguments` 等特性有了更多認識，並且趁機搞懂了 [前端面試最愛問的 Javascript apply、bind、call](https://github.com/schaoss/blog/blob/master/doc/apply_bind_call.md)。
+在與陣列有關的地方，我發現自己變得非常喜歡用原本不太熟悉的 `array.reduce` 來解決事情，能夠繞完一圈就把資料全部整理乾淨，真的很方便！另外也對於 `Function.prototype`、函式中的 `arguments` 等特性有了更多認識，並且趁機搞懂了 [前端面試最愛問的 Javascript apply、bind、call](/posts/apply-bind-call/)。
 
 還有一般寫程式時會被要求盡量避免甚至禁止的 `eval`，在特定的情況也會有奇效；能夠把字串處理後的結果轉回程式再執行，又是一種完全不同的思考方向。還有像前面提到的一般相等、絕對相等之間的差異，自動轉型的運作機制，也都是在解題過程中逐步摸索出來的。
 

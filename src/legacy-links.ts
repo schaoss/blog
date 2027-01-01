@@ -6,7 +6,7 @@ import { parser, type Article } from './content.ts'
 type Entry = Pick<Article, 'slug' | 'sources' | 'series'>
 
 // Match imported source IDs, never titles or an arbitrary URL containing an ID.
-export function legacyLinks(catalog: Entry[]) {
+export function legacyLinks(catalog: Entry[], repairs: ReadonlyMap<string, string | null> = new Map()) {
   const sources = new Map(
     catalog.flatMap((post) => post.sources.map((s) => [s.platform + ':' + s.sourceId, post] as const)),
   )
@@ -62,12 +62,17 @@ export function legacyLinks(catalog: Entry[]) {
       if (start === undefined || end === undefined) throw new Error('Missing link location')
       const raw = body.slice(start, end)
       const label = raw.slice(1, raw.lastIndexOf(']('))
-      const href = resolve(node.url, from, toString(node))
-      if (!href) return
+      const repair = repairs.get(node.url)
+      const href = repair === undefined ? resolve(node.url, from, toString(node)) : repair
+      if (href === undefined) return
       const suffix = '](' + node.url + (node.title ? ' "' + node.title + '"' : '') + ')'
       if (!raw.startsWith('[') || !raw.endsWith(suffix)) throw new Error('Review link syntax in ' + from.slug)
+      if (href === null) {
+        edits.push({ start, end, value: label })
+        return
+      }
       const title = node.title && node.title !== node.url ? ' "' + node.title + '"' : ''
-      const text = label.replace(/_medium\.com$/, '_blog.garyc.fyi')
+      const text = repair === undefined ? label.replace(/_medium\.com$/, '_blog.garyc.fyi') : label
       edits.push({ start, end, value: '[' + text + '](' + href + title + ')' })
     })
     for (const { start, end, value } of edits.reverse()) body = body.slice(0, start) + value + body.slice(end)

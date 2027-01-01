@@ -92,7 +92,7 @@ Audio Tag 的部分，先建立 html 元素：
 </div>
 ```
 
-接著，利用 Vue 的 [watch](https://vuejs.org/v2/api/#watch)，對 `sourceType` 這個變數做監聽，當改變時便自動觸發：
+接著，利用 Vue 的 [watch](https://v2.vuejs.org/v2/api/#watch)，對 `sourceType` 這個變數做監聽，當改變時便自動觸發：
 
 ```javascript lineStart=1
 watch: {
