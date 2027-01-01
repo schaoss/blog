@@ -5,9 +5,9 @@ slug: web-audio-05
 title: 05. 吉他定音器 - Part.2
 summary: 把頻率換算接上操作介面，移動滑桿調整基準音，切換標準調弦、Drop D 或開放調弦，逐弦聽聽差在哪裡。
 publishedAt: 2018-10-21
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

@@ -5,9 +5,9 @@ slug: codewars
 title: 工程師們刷題刷起來 — CodeWars 刷題心得分享
 summary: 把 Codewars 當遊戲玩到一千分，我從四連環的勝負判斷、可以一直呼叫的加法函式，練到平常工作少碰的 JavaScript 特性。
 publishedAt: 2019-05-16
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Codewars
   - JavaScript

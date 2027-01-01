@@ -5,9 +5,9 @@ slug: web-audio-20
 title: 20. Tone.js - 排程
 summary: 用 Tone.js 排定節拍和迴圈，讓音符在一輪內隨機出現，再把最近幾個音交給 tonal 辨認和弦。
 publishedAt: 2018-11-05
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

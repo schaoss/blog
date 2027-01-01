@@ -5,9 +5,9 @@ slug: web-audio-16
 title: 16. tonal
 summary: 用 tonal 算音程、查音階與順階和弦，再搭配 Tone.js，把樂理計算用在線上作曲工具裡。
 publishedAt: 2018-11-01
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

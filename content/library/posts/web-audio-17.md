@@ -5,9 +5,9 @@ slug: web-audio-17
 title: 17. Tone.js
 summary: 想讓網頁發出一個音，得先接好多少節點？用 Tone.js 的合成器試一次，再看看混音器和音序機能做什麼。
 publishedAt: 2018-11-02
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

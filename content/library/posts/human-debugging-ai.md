@@ -5,9 +5,9 @@ slug: human-debugging-ai
 title: 人類 debug 中：當我問 AI，我會被它取代嗎？
 summary: 本來只想問 ChatGPT，前端工程師會不會被取代。聊著聊著，我想起以前站在教室裡，和學生說自己為什麼喜歡當工程師。
 publishedAt: 2025-04-12
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - AI
   - Blog

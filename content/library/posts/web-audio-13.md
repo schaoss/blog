@@ -5,9 +5,9 @@ slug: web-audio-13
 title: 13. Web Audio API - 處理結點
 summary: 如果現成的音效節點都不合用，能不能直接動手改聲音？從讀寫音訊緩衝區開始，看看一個個取樣值和原始波形的關係。
 publishedAt: 2018-10-29
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

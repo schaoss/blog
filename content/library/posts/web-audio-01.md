@@ -5,9 +5,9 @@ slug: web-audio-01
 title: 01. 基礎建設
 summary: 替每天的 Web Audio 實驗搭個舞台。從 Vue CLI 3 建立專案、確認開發伺服器啟動，到用 Vue Router 切換每天的範例。
 publishedAt: 2018-10-17
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

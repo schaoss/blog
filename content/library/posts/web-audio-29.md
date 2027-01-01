@@ -5,9 +5,9 @@ slug: web-audio-29
 title: 29. Javascript 套件選集 - 總整理
 summary: 從樂理查詢、聲音排程到音序機和波形播放器，按想做的功能找回系列後半段的教學與示範。
 publishedAt: 2018-11-14
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

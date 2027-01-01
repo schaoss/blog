@@ -3,7 +3,6 @@ import {
   existsSync,
   lstatSync,
   mkdirSync,
-  readFileSync,
   writeFileSync,
   renameSync,
   readdirSync,
@@ -89,7 +88,8 @@ export async function generate(input: Snapshot) {
     (proof && !preview) || (library && (!preview || proof)) ||
     posts.some((p) =>
       preview
-        ? p.meta.status !== 'draft' || (p.meta.series?.key === 'frontend-30') !== proof
+        ? (p.meta.status !== 'draft' && (!library || p.meta.rights !== 'cleared' || p.meta.media !== 'cleared')) ||
+          (p.meta.series?.key === 'frontend-30') !== proof
         : p.meta.status !== 'published' || p.meta.rights !== 'cleared' || p.meta.media !== 'cleared',
     )
   )
@@ -158,20 +158,18 @@ export async function generate(input: Snapshot) {
 
 export async function production() {
   const {
-    catalog: { siteName, posts, pages, assets },
+    catalog: { siteName, posts, pages },
+    mediaFiles,
     rss,
     sitemap,
     robots,
   } = readRelease()
   const media: Media = new Map()
-  for (const file of assets)
-    media.set(
-      '/media/' + file,
-      await measure('/media/' + file, readFileSync(join(root, 'content', 'media', file))),
-    )
+  for (const [file, bytes] of mediaFiles)
+    media.set('/media/' + file, await measure('/media/' + file, bytes))
   const dir = await generate({ siteName, posts, pages, media: [...media], preview: false })
-  if (assets.length) mkdirSync(join(dir, 'media'))
-  for (const file of assets) copyFileSync(join(root, 'content', 'media', file), join(dir, 'media', file))
+  if (mediaFiles.size) mkdirSync(join(dir, 'media'))
+  for (const [file, bytes] of mediaFiles) writeFileSync(join(dir, 'media', file), bytes)
   for (const [name, body] of Object.entries({
     'robots.txt': robots,
     'rss.xml': rss,
@@ -179,6 +177,6 @@ export async function production() {
     _headers: headers,
   }))
     writeFileSync(join(dir, name), body)
-  console.log({ published: posts.length, media: assets.length, output: 'dist' })
+  console.log({ published: posts.length, media: mediaFiles.size, output: 'dist' })
 }
 if (import.meta.main) await production()

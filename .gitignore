@@ -12,7 +12,7 @@ medium-export-*/
 
 .astro/
 
-# Track only reviewed sources and site artwork. Release inputs stay local.
+# Track the public library and its series index. Keep private mappings and originals local.
 /content/*
 !/content/release.json
 !/content/library/
@@ -24,6 +24,7 @@ medium-export-*/
 /content/library/media/*
 /data/*
 !/data/_headers
+!/data/web-audio.json
 /assets/*
 !/assets/base.css
 !/assets/site.css

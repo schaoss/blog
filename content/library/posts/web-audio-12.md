@@ -5,9 +5,9 @@ slug: web-audio-12
 title: 12. 吉他調音器 Part.2
 summary: 知道麥克風收到了幾 Hz，離調準吉他還差一步。把頻率換成最接近的音名，再用音分告訴你這個音偏高或偏低多少。
 publishedAt: 2018-10-28
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

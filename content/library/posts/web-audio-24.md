@@ -5,9 +5,9 @@ slug: web-audio-24
 title: 24. Scribbletune
 summary: 用 Scribbletune 把和弦與節奏寫成短短幾段字串，看看如何在瀏覽器播放，或匯出 MIDI 繼續編曲。
 publishedAt: 2018-11-09
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

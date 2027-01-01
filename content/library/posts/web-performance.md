@@ -5,9 +5,9 @@ slug: web-performance
 title: 網站效能優化實錄
 summary: 首頁載了 2 MB，實際只用到 17%。從拆分 Webpack 套件到調整伺服器取資料的路徑，我們把首頁的第一屏回應時間從 3.2 秒縮到 0.7 秒。
 publishedAt: 2019-06-10
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Front End Development
   - Vue

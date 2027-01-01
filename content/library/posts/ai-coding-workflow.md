@@ -6,9 +6,9 @@ title: 如何從寫 Code 走到說得一嘴好 Code
 subtitle: 從 ChatGPT 到 omp，聊聊這兩年我怎麼用 AI 寫程式
 summary: 從把程式碼貼進 ChatGPT，到交給多個 agent 分工，做 Wall Go 和立法誌的經驗讓我發現，最該花時間想清楚的，往往是自己到底要什麼。
 publishedAt: 2026-12-31
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Ai Coding
   - Software Engineering

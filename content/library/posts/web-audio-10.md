@@ -5,9 +5,9 @@ slug: web-audio-10
 title: 10. Web Audio API - 分析結點
 summary: 怎麼把麥克風收到的聲音畫成會跳動的頻譜？用 AnalyserNode 分析 1,024 個取樣，再把 512 個頻率區間畫到網頁上。
 publishedAt: 2018-10-26
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

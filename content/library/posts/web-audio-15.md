@@ -5,9 +5,9 @@ slug: web-audio-15
 title: 15. Web Audio API - 總整理
 summary: 走到旅程的一半，從節點串接回看音源、空間音效和頻譜分析，再挑一個定音器、調音器或變聲器動手玩。
 publishedAt: 2018-10-31
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

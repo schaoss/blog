@@ -5,9 +5,9 @@ slug: web-audio-26
 title: 26. Scribbletune - 音軌處理
 summary: 把鼓和貝斯各自排成一條音軌，再用 Scribbletune 的 Session 同時切換兩條軌道上的片段。
 publishedAt: 2018-11-11
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

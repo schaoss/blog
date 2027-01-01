@@ -5,9 +5,9 @@ slug: web-audio-14
 title: 14. 變聲器
 summary: 想讓自己的聲音高八度，直接加快播放會遇到什麼問題？試著用 Hann 窗、線性插值與片段重疊，把一段段變調後的聲音接起來。
 publishedAt: 2018-10-30
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

@@ -5,9 +5,9 @@ slug: web-audio-06
 title: 06. Web Audio API - 立體音效
 summary: 戴上耳機，拖動一條滑桿，讓同一個音從左耳移到右耳。用 StereoPannerNode 試試兩聲道能做出什麼效果。
 publishedAt: 2018-10-22
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

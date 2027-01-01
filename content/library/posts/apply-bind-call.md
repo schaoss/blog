@@ -5,9 +5,9 @@ slug: apply-bind-call
 title: 一次搞懂前端面試最愛問的 apply、bind、call
 summary: 面試常問的 apply、bind、call 差在哪？用一個加法函式和一串數字，試試綁住 this、預填參數，還有向陣列借用 map。
 publishedAt: 2019-04-27
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - JavaScript
   - Function

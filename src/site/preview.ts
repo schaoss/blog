@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { readFileSync, readdirSync } from 'node:fs'
 import { archiveDir, assertDir, readRegular, verifyArchive } from '../archive.ts'
 import { digest, inspect, parsePost } from '../content.ts'
-import { readRelease } from '../release.ts'
+import { readReleaseConfig } from '../release.ts'
 import { reviewed } from '../review.ts'
 import { ledger } from '../errata.ts'
 import { proofReviews } from '../proof.ts'
@@ -74,7 +74,7 @@ export async function preview(proof = false) {
     }
   }
   const dir = await generate({
-    siteName: readRelease().catalog.siteName,
+    siteName: readReleaseConfig().siteName,
     posts,
     pages: [],
     media: [...media],

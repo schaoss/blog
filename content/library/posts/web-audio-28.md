@@ -5,9 +5,9 @@ slug: web-audio-28
 title: 28 Rythm.js
 summary: 讓網頁跟著音樂動起來。從 Rythm.js 的低、中、高頻樣式開始，再指定頻段和自己想要的視覺效果。
 publishedAt: 2018-11-13
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

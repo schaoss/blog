@@ -5,9 +5,9 @@ slug: web-audio-09
 title: 09. Web Audio API - 音源 Part.2
 summary: 網頁取得麥克風權限後，聲音怎麼變成一串數字？把麥克風接進音源選單，也一起處理切換音源和離開頁面時的收音。
 publishedAt: 2018-10-25
-status: draft
-rights: pending
-media: pending
+status: published
+rights: cleared
+media: cleared
 topics:
   - Web Audio
   - JavaScript

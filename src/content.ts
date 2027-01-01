@@ -108,6 +108,7 @@ export function parsePost(text: string): Post {
 }
 
 export const parser = unified().use(remarkParse).use(remarkGfm)
+export const localFile = /^\/media\/[a-f0-9]{64}\.(png|jpg|gif|webp)$/
 export const adPattern =
   /9789864347452|TR6HJrclBPQjXlO5|本系列文已經重新編校|喜歡我文章內容的讀者們，歡迎您前往購買|好評販售中/
 export function inspect(body: string) {

@@ -1,6 +1,6 @@
 import type { Nodes } from 'mdast'
 import { toString } from 'mdast-util-to-string'
-import { inspect, parser } from '../content.ts'
+import { inspect, localFile, parser } from '../content.ts'
 import { caption, figureImage } from '../figures.ts'
 
 export const esc = (s: string) =>
@@ -10,7 +10,7 @@ export const esc = (s: string) =>
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;')
-export const localFile = /^\/media\/[a-f0-9]{64}\.(png|jpg|gif|webp)$/
+export { localFile }
 export type MediaEntry = { src: string; width: number; height: number } | null
 export type Media = Map<string, MediaEntry>
 
