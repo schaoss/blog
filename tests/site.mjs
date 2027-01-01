@@ -21,7 +21,13 @@ try {
   const dir = fixture.path
   const path = (name) => join(dir, name)
   const read = (name) => readFileSync(path('dist/' + name), 'utf8')
-  const run = () => execFileSync(process.execPath, ['src/site/build.ts'], { cwd: dir, stdio: 'inherit' })
+  // Exercise the CI output check with a non-empty catalog and again after withdrawal.
+  const run = () => {
+    for (const script of ['src/build.ts', 'src/site/build.ts', 'tests/output.mjs'])
+      execFileSync(process.execPath, [script], { cwd: dir, stdio: 'inherit' })
+  }
+  mkdirSync(path('tests'))
+  cpSync(join(root, 'tests/output.mjs'), path('tests/output.mjs'))
   for (const file of ['src', 'data', 'assets', 'package.json'])
     cpSync(join(root, file), path(file), { recursive: true })
   mkdirSync(path('content/media'), { recursive: true })

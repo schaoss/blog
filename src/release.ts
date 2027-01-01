@@ -109,6 +109,7 @@ export function release(
     id: m.id,
     slug: m.slug,
     title: m.title,
+    publishedAt: m.publishedAt,
     summary: m.summary,
     topics: m.topics,
     text: inspect(body).paragraphs.join('\n'),
