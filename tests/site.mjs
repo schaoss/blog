@@ -67,6 +67,13 @@ try {
   configure([{ id: meta.id, sha256: digest(raw) }])
   run()
   const homepage = domino.createDocument(read('index.html'))
+  const policy = read('_headers')
+  assert.ok(policy.includes("script-src 'self' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/;"))
+  assert.ok(policy.includes("connect-src 'self';"))
+  assert.ok(homepage.querySelector('footer [popovertarget="privacy"]'))
+  assert.ok(homepage.querySelector('#privacy').textContent.includes('Cloudflare Web Analytics'))
+  // Cloudflare injects one beacon at the edge. Never bundle a second copy.
+  assert.equal(homepage.querySelector('script[src*="cloudflareinsights"]'), null)
   const structured = 'script[type="application/ld+json"]'
   assert.equal(homepage.querySelectorAll(structured).length, 1)
   const website = JSON.parse(homepage.querySelector(structured).textContent)
