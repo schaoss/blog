@@ -1,0 +1,45 @@
+---
+import type {Post} from '../content.ts'
+import {series} from '../content.ts'
+import {markdown} from '../site/markdown.ts'
+import {icon} from '../site/art.ts'
+import type {Data} from '../site/build.ts'
+interface Props{data:Data;post:Post}
+const {data,post}=Astro.props
+const {meta:m,body}=post
+const paths=new Map<string,string>()
+for(const {meta} of data.posts){
+  for(const source of meta.sources) paths.set(source.url,'/posts/'+meta.slug+'/')
+}
+const {html,headings}=markdown(body,new Map(data.media),paths)
+const sequence=m.series?data.posts.filter(p=>p.meta.series?.key===m.series?.key).sort((a,b)=>a.meta.series!.order-b.meta.series!.order):[]
+const i=sequence.indexOf(post)
+const prev=sequence[i-1]?.meta
+const next=sequence[i+1]?.meta
+const minutes=Math.max(1,Math.ceil(body.replace(/https?:\/\/\S+/g,'').length/480))
+---
+<article class="reading wrap">
+  <header>
+    <a class="back" href={m.series?'/series/':'/archive/'}>←　{m.series?series[m.series.key].title:'所有文章'}</a>
+    <h1>{m.title}</h1>
+    {m.subtitle&&<p class="sub">{m.subtitle}</p>}
+    <p class="byline"><a href="https://garyc.fyi/">Gary Chu</a><time datetime={m.publishedAt}>{m.publishedAt}</time><span>約 {minutes} 分鐘</span>{m.updatedAt&&<span>更新於 {m.updatedAt}</span>}</p>
+  </header>
+  {headings.length>1&&<aside>
+    <details open>
+      <summary>文章目錄</summary>
+      <nav aria-label="文章目錄">{headings.map(h=><a href={'#'+h.id}>{h.label}</a>)}</nav>
+    </details>
+  </aside>}
+  <div class="prose" set:html={html}/>
+  <footer>
+    {m.demos.length>0&&<section class="demos"><h2>動手玩玩看</h2>
+      {m.demos.map(d=><p><a href={d.url}>{d.name} <Fragment set:html={icon('out')}/></a>
+      {d.needs.includes('microphone')&&<span>需開啟麥克風</span>}{d.needs.includes('headphones')&&<span>建議戴耳機</span>}</p>)}</section>}
+    {m.sources.length>0&&<p class="sources">原文刊於 {m.sources.map(s=><a href={s.url}>{s.platform==='medium'?'Medium':'iT 邦幫忙'} <Fragment set:html={icon('out')}/></a>)}</p>}
+    {m.series&&<nav class="siblings" aria-label="系列文章">
+      {prev&&<a href={'/posts/'+prev.slug+'/'}><span>上一篇</span>{prev.title}</a>}
+      {next&&<a href={'/posts/'+next.slug+'/'}><span>下一篇</span>{next.title}</a>}
+    </nav>}
+  </footer>
+</article>

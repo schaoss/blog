@@ -1,0 +1,54 @@
+{
+  "name": "gary-blog",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "import": "node src/import.ts",
+    "check": "tsc --noEmit && node --test tests/*.test.ts",
+    "verify": "node src/verify.ts",
+    "build:data": "node src/build.ts",
+    "media": "node src/media.ts",
+    "new": "node src/editor.ts new",
+    "review": "node src/editor.ts review",
+    "report": "node src/report.ts",
+    "apply:review": "node src/apply-reviews.ts",
+    "build": "node src/site/build.ts",
+    "preview:private": "node src/site/preview.ts",
+    "preview:proof": "node src/site/preview.ts --proof",
+    "check:ui": "node tests/browser.mjs",
+    "check:proof": "node tests/proof.mjs",
+    "check:site": "node tests/site.mjs",
+    "correct": "node src/correct.ts"
+  },
+  "dependencies": {
+    "@mixmark-io/domino": "2.3.0",
+    "astro": "7.5.8",
+    "mdast-util-to-string": "4.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-parse": "11.0.0",
+    "sharp": "0.35.6",
+    "turndown": "7.2.5",
+    "unified": "11.0.6",
+    "unist-util-visit": "5.2.0",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/mdast": "4.0.4",
+    "@types/node": "24.19.5",
+    "@types/turndown": "5.0.6",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2"
+  }
+}
