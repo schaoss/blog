@@ -1,0 +1,58 @@
+---
+import {siteOrigin} from '../address.ts'
+interface Props { slug: string; portrait: boolean }
+const {slug,portrait}=Astro.props
+---
+<section id="discussion" hidden data-nosnippet data-site={siteOrigin} data-path={'/posts/'+slug+'/'}
+  data-portrait={portrait?'/assets/gary-curls-mist.svg':''} aria-labelledby="chat-title">
+  <div class="chat-head">
+    <h2 id="chat-title">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6q0-2 2-2h14q2 0 2 2v10q0 2-2 2H9l-5 3v-3q-1 0-1-2zM7 9h10M7 13h6"/></svg>
+      聊聊這篇
+    </h2>
+    <button id="open-chat" aria-controls="chat-panel" aria-expanded="false">查看留言</button>
+  </div>
+  <div id="chat-panel" hidden>
+    <p id="chat-loading" role="status">正在讀取留言…</p>
+    <div id="chat-editor" hidden>
+      <p>看完有什麼想法？有哪裡寫錯了，也歡迎跟我說。</p>
+      <div id="chat-target" hidden><strong></strong><button type="button">取消回覆</button></div>
+      <div class="chat-box">
+        <textarea rows="3" id="chat-text" placeholder="想補充什麼，或是哪裡還看不懂？"
+          aria-label="留言內容" aria-describedby="chat-counter chat-policy chat-error"></textarea>
+        <div class="chat-picker">
+          <button id="emoji-toggle" aria-expanded="false" aria-controls="emoji-menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M8 14q4 5 8 0 M8.5 9h.2 M15.5 9h.2"/></svg>
+            表情
+          </button>
+          <div class="chat-arrows" hidden>
+            <button aria-controls="emoji-menu" aria-label="向左捲動表情">‹</button>
+            <button aria-controls="emoji-menu" aria-label="向右捲動表情">›</button>
+          </div>
+        </div>
+        <div id="emoji-menu" role="group" aria-label="插入表情" hidden></div>
+        <div class="chat-actions">
+          <input id="chat-name" type="text" placeholder="暱稱（選填）" aria-label="暱稱（選填）" autocomplete="off" aria-describedby="chat-error"/>
+          <span id="chat-counter">0 / 500</span>
+          <button id="chat-send" disabled>送出留言</button>
+        </div>
+        <div id="chat-check" hidden>
+          <button id="chat-cancel">取消驗證</button>
+          <div id="chat-widget"></div>
+        </div>
+        <p id="chat-error" role="alert"></p>
+      </div>
+      <div class="chat-notes">
+        <span id="chat-policy">免登入，審核後公開。</span>
+        <details><summary>留言須知</summary>
+          <p>請圍繞文章討論，避免留下個人資料。每則最多 500 字，同一 IP 每 60 秒可送出一次。暱稱留白會顯示「路過的讀者」。</p>
+          <p>送出即同意本站保存及審核留言，通過後公開文字、暱稱與時間。Cloudflare Turnstile 協助驗證，系統會記錄 IP 並通知站長。詳見頁尾的隱私說明。</p>
+        </details>
+      </div>
+    </div>
+    <p id="chat-status" role="status" tabindex="-1"></p>
+    <div id="chat-list"></div>
+    <p id="chat-feedback" role="status"></p>
+    <button id="chat-more" hidden>載入更多留言</button>
+  </div>
+</section>

@@ -1,6 +1,6 @@
 ---
 import {icon,portrait} from '../site/art.ts'
-import {siteOrigin} from '../address.ts'
+import {commentsEnabled,siteOrigin} from '../address.ts'
 import {websiteScript} from '../seo.ts'
 import type {Data} from '../site/build.ts'
 interface Props {
@@ -37,6 +37,7 @@ const nav=[['/archive/','文章'],['/series/','系列'],['/works/','作品']]
   <script is:inline src="/assets/mode.js"></script>
   <link rel="stylesheet" href="/assets/base.css" is:inline/>
   <link rel="stylesheet" href="/assets/site.css" is:inline/>
+  {!preview&&page&&commentsEnabled&&<link rel="stylesheet" href="/assets/comments.css" is:inline/>}
   <script is:inline src="/assets/site.js" defer></script>
   {!preview&&<script is:inline src="/assets/analytics.js" defer></script>}
 </head>
@@ -72,6 +73,7 @@ const nav=[['/archive/','文章'],['/series/','系列'],['/works/','作品']]
       同意使用 Google Analytics 分析瀏覽行為
     </label>
     <p>勾選後才會載入 Google Analytics，使用 Cookie 統計文章瀏覽與流量來源。隨時可以取消勾選。</p>
+    {commentsEnabled&&<p>展開留言後才會連到留言服務。送出時由 Cloudflare Turnstile 驗證，Workers 和 D1 處理與保存留言、暱稱、時間及 IP，以供審核和防止濫用。Resend 會把留言通知寄給站長。審核通過後公開留言、暱稱和時間。需要移除或檢舉，請附上文章網址和留言時間，<a href="mailto:contact@garyc.fyi">聯絡 Gary</a>。</p>}
     <button type="button" popovertarget="privacy" popovertargetaction="hide">關閉</button>
   </section>}
   <dialog id="finder" aria-label="搜尋文章">

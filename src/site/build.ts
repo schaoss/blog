@@ -66,7 +66,7 @@ function siteAssets(preview: boolean) {
   const dir = join(root, 'assets')
   assertDir(dir)
   const assets = ['base.css', 'site.css', 'mode.js', 'site.js']
-  if (!preview) assets.push('analytics.js')
+  if (!preview) assets.push('analytics.js', 'comments.js', 'comments.css')
   function group(files: string[]) {
     const found = files.filter((file) => existsSync(join(dir, file)))
     if (!found.length) return false

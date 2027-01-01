@@ -4,6 +4,8 @@ import {series} from '../content.ts'
 import {markdown} from '../site/markdown.ts'
 import {icon} from '../site/art.ts'
 import type {Data} from '../site/build.ts'
+import {commentsEnabled} from '../address.ts'
+import Discussion from './Discussion.astro'
 interface Props{data:Data;post:Post}
 const {data,post}=Astro.props
 const {meta:m,body}=post
@@ -42,4 +44,5 @@ const minutes=Math.max(1,Math.ceil(body.replace(/https?:\/\/\S+/g,'').length/480
       {next&&<a href={'/posts/'+next.slug+'/'}><span>下一篇</span>{next.title}</a>}
     </nav>}
   </footer>
+  {!data.preview&&commentsEnabled&&<Discussion slug={m.slug} portrait={data.portraits}/>}
 </article>
